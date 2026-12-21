@@ -38,12 +38,6 @@ jobs:
     name: Build and Lint
     runs-on: ubuntu-latest
 
-    # Use custom build agent container for consistent build environment
-    # This container includes Node.js, pnpm, and documentation build tools
-    # Image: ghcr.io/the-running-dev/build-agent:latest
-    container:
-      image: ghcr.io/the-running-dev/build-agent:latest
-    
     # ================================================================
     # EXECUTION CONDITIONS
     # ================================================================
@@ -74,14 +68,32 @@ jobs:
       # ================================================================
       # STEP 2: INSTALL DEPENDENCIES
       # ================================================================
+      # Standard runner toolchain instead of the custom build-agent container,
+      # so the gate does not depend on a private image being pullable.
+      - name: Set Up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Set Up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
 
       # ================================================================
-      # STEP 3: BUILD PROJECT
+      # STEP 3: TEST, BUILD AND VALIDATE
       # ================================================================
-      - name: Build Project
+      # build:prod converts YAML, runs post-build steps, then validates the
+      # emitted JSON with the site's schemas. Any failure fails this job, so
+      # nothing below (or in the Deploy job) can run on invalid data.
+      - name: Test
+        run: pnpm test
+
+      - name: Build and Validate Project
         run: pnpm run build:prod
         env:
-          # Ensure proper environment for build
           NODE_ENV: production
