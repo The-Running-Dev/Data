@@ -12,6 +12,9 @@ export class Build {
 
   private setup(): void {
     try {
+      // Start from an empty directory so a stale artifact can never pass validation
+      fs.rmSync(DATA_DIR, { recursive: true, force: true });
+
       // Ensure data directory exists
       if (!fs.existsSync(DATA_DIR)) {
         console.log(`[INFO] Creating Data Directory: ${DATA_DIR}`);
@@ -22,6 +25,8 @@ export class Build {
       console.error(
         `[ERROR] Failed to Setup Configuration: ${error instanceof Error ? error.message : String(error)}`
       );
+
+      throw error;
     }
   }
 
@@ -34,7 +39,7 @@ export class Build {
   private postBuild() {
     const { execSync } = require('child_process');
 
-    glob.sync('**/post-build.ts').forEach(file => {
+    glob.sync('**/post-build.ts', { ignore: ['node_modules/**', 'artifacts/**'] }).forEach(file => {
       execSync(`npx tsx ${file}`, { stdio: 'inherit' });
     });
   }
@@ -52,11 +57,18 @@ export class Build {
       console.error(
         `[ERROR] Build Process Failed: ${error instanceof Error ? error.message : String(error)}`
       );
+
+      throw error;
     }
   }
 }
 
 // Only run if invoked directly, not imported
 if (process.argv[1] && process.argv[1].endsWith('build.ts')) {
-  new Build().process();
+  try {
+    new Build().process();
+  } catch {
+    // Already logged; a failed build must never look successful to CI.
+    process.exit(1);
+  }
 }

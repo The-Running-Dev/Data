@@ -8,8 +8,7 @@ export class PreBuild {
   private setVersion(): void {
     // Set version property in version.json to today's date in YYYY.MM.DD format
     if (!fs.existsSync(VERSION_PATH)) {
-      console.error(`[ERROR] version.json not Found at ${VERSION_PATH}`);
-      return;
+      throw new Error(`version.json not Found at ${VERSION_PATH}`);
     }
 
     try {
@@ -29,6 +28,8 @@ export class PreBuild {
       console.log(`[INFO] Version Updated: ${versionData.version}`);
     } catch (error) {
       console.error(`[ERROR] Failed to Update Version: ${error instanceof Error ? error.message : String(error)}`);
+
+      throw error;
     }
   }
 
@@ -43,11 +44,17 @@ export class PreBuild {
       console.error(
         `[ERROR] Post Build Process Failed: ${error instanceof Error ? error.message : String(error)}`
       );
+
+      throw error;
     }
   }
 }
 
 // Only run if invoked directly, not imported
 if (process.argv[1] && process.argv[1].endsWith('build.ts')) {
-  new PreBuild().process();
+  try {
+    new PreBuild().process();
+  } catch {
+    process.exit(1);
+  }
 }
