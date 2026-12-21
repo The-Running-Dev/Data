@@ -844,7 +844,7 @@
   subCategories:
     - name: Engines & Tooling
       projects:
-        - title: "GodComplex: Consequences"
+        - title: "SubZeroDev.GameEngine (GodComplex: Consequences)"
           link: https://github.com/The-Running-Dev/SubZeroDev.GameEngine
           lastModified: 2026-12-21T11:15:41Z
           summary: "A deterministic TypeScript engine for interactive rules, decisions and consequences, so mechanics are built once and reused across games. It provides a story and world graph, a simulation runtime, versioned state with migrations, save and restore, and replay, with specs, a campaign export format and a Vitest suite. Releases are tagged, currently v0.19.5."
@@ -883,7 +883,7 @@
             - Deterministic Simulation
             - Offline Play
 
-        - title: "Hollow Moon"
+        - title: "SubZeroDev.HollowMoon"
           link: https://github.com/The-Running-Dev/SubZeroDev.HollowMoon.Releases/releases/latest
           lastModified: 2026-12-14T21:47:44Z
           summary: "A gothic action-adventure game with browser-based gameplay and a Windows desktop edition that hosts the game in WPF and WebView2. It keeps a persistent campaign and saves, and ships through public Windows releases as an installer, an MSI and a portable build, with an update feed for application updates. Recent releases (currently 0.1.5, preview) added painted monsters and weightier combat, and animation, movement, combat and graphics keep improving. Licensing is on hold, so everything is available without activation. The source is private, and no public browser address is listed yet."
@@ -920,7 +920,7 @@
             - Replay
             - Agentic Engineering
 
-        - title: "Sun Trap"
+        - title: "SubZeroDev.SunTrap"
           link: https://github.com/The-Running-Dev/SubZeroDev.SunTrap
           lastModified: 2026-12-16T14:41:48Z
           summary: "A satirical resort-management simulation, currently design and implementation planning only. Nothing is built or played yet; the MVP exists to find out which parts of the design are wrong."
@@ -930,7 +930,7 @@
             - Simulation
             - Design
 
-        - title: "Life in the Fast Lane"
+        - title: "SubZeroDev.GameOfLife (Life in the Fast Lane)"
           link: https://github.com/The-Running-Dev/SubZeroDev.GameOfLife
           lastModified: 2026-12-16T17:06:54Z
           summary: "The game specs for a satirical weekly life simulation, written as the flagship simulation game for the GodComplex engine. Specs only; no playable version yet."

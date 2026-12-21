@@ -257,7 +257,7 @@ projects:
     tech: Docusaurus, React, TypeScript, YAML, JSON, GitHub Actions, Docker
     year: 2021 – 2026
 
-  - title: 'GodComplex: Consequences'
+  - title: 'SubZeroDev.GameEngine (GodComplex: Consequences)'
     link: https://github.com/The-Running-Dev/SubZeroDev.GameEngine
     description: >-
       Deterministic story and simulation engine with versioned state, migrations, save and restore, and replay; the base for
@@ -400,7 +400,7 @@ timelineProjects:
     focus: Platforms, Game Systems, Agentic Engineering, Delivery Automation
     projects:
       - Portfolio and Data (runtime-published CV and portfolio)
-      - GodComplex engine and SubZeroDev.Adventures (deterministic game systems)
+      - SubZeroDev.GameEngine (GodComplex) and SubZeroDev.Adventures (deterministic game systems)
       - SubZeroDev.Platform, SubZeroDev.ServiceContract, SubZeroDev.PluginContract and SubZeroDev.PluginKit (application platform, cross-runtime plugins)
       - SubZeroDev.WindowManager (extensible Windows desktop environment, in development) and SubZeroDev.Licensing
       - SubZeroDev.Infra, SubZeroDev.Dashboard and SubZeroDev.Journal (private infrastructure and portfolio tooling; public technical writing)
