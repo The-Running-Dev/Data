@@ -4,7 +4,7 @@ import * as fs from 'fs';
 import * as os from 'os';
 import * as path from 'path';
 import { test } from 'node:test';
-import { absoluteLinks, checkLinks, validatePitchBytes, ReadPitchDeck } from '../validate-pitch';
+import { absoluteLinks, checkLinks, validatePitchBytes, withholdPitch, ReadPitchDeck } from '../validate-pitch';
 import { fetchPinned, FilePin } from '../scripts/fetch-schemas';
 
 // These cover this repository's gate: missing and empty files, handing the exact bytes to the
@@ -104,4 +104,13 @@ test('fetchPinned fails when the file cannot be retrieved', async () => {
   const fake = (async () => new Response('', { status: 404 })) as unknown as typeof fetch;
 
   await assert.rejects(fetchPinned(pin, fake), /HTTP 404/);
+});
+
+test('withholdPitch deletes the emitted pitch artifact so it cannot be uploaded', () => {
+  const file = tmpFile(new Uint8Array([123, 125]));
+
+  assert.equal(withholdPitch(file), true);
+  assert.equal(fs.existsSync(file), false);
+  assert.equal(fs.existsSync(path.dirname(file)), false);
+  assert.equal(withholdPitch(file), false);
 });

@@ -5,12 +5,16 @@
  * It validates the serialized bytes, not the YAML, because those are what visitors fetch.
  * Size, UTF-8, BOM, JSON and shape rules all belong to readPitchDeck and are not repeated here.
  *
+ * Until the validator pin is set (website slice S29 unmerged) nothing can validate the deck, so the
+ * emitted pitch artifact is deleted and the Pages upload carries no pitch file at all. An unvalidated
+ * deck is therefore never published. Once the pin is set, every failure below is fatal.
+ *
  * Run with: node --conditions=import --import tsx validate-pitch.ts [file]
- * Exits nonzero on any failure, including an unset validator pin.
  */
 import * as crypto from 'crypto';
 import * as fs from 'fs';
 import * as path from 'path';
+import { PITCH_DECK } from './scripts/fetch-schemas';
 
 export type PitchFault = { readonly path: string; readonly message: string };
 export type PitchResult =
@@ -103,8 +107,26 @@ export async function checkLinks(
   return errors;
 }
 
+/** Removes the emitted pitch artifact so it cannot be uploaded unvalidated. */
+export function withholdPitch(file: string): boolean {
+  const dir = path.dirname(file);
+  const existed = fs.existsSync(dir);
+
+  fs.rmSync(dir, { recursive: true, force: true });
+
+  return existed;
+}
+
 async function main(): Promise<void> {
   const file = process.argv[2] ?? PITCH_FILE;
+
+  if (!PITCH_DECK) {
+    withholdPitch(file);
+    console.warn('[WARN] No pitch-deck validator pin is set (website S29 not merged): the pitch deck was NOT validated and is withheld from the Pages artifact');
+
+    return;
+  }
+
   const validatorFile = path.join(__dirname, 'vendor', 'subzerodev-com', 'pitch-deck.ts');
 
   if (!fs.existsSync(validatorFile)) {
