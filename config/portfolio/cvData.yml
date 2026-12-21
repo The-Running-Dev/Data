@@ -72,20 +72,27 @@ roles:
       - Owned technical delivery end-to-end: architecture, implementation, deployment, and long-term maintainability
       - Designed and implemented a modular application platform with identity, versioned service contracts, reusable UI, and
         independently deployable content and services
-      - Developed Windows desktop applications and the shared plugin, signed-update and offline licensing infrastructure
-        behind them, with explicit isolation and release acceptance boundaries
+      - >-
+        Developed Windows desktop applications and the shared infrastructure behind them, including a cross-runtime (.NET and Node.js)
+        plugin kit with package verification and process isolation, signed updates, and a self-hosted licensing authority with
+        signed activation evidence that verifies offline
+      - Building WindowManager, an extensible Windows 11 desktop environment and shell inspired by LiteStep, with plugins,
+        themes and layouts; installs and shell lifecycle are qualified in disposable virtual machines, and qualification is
+        still in progress
       - Architected a deterministic game and simulation engine with versioned state, migrations, save and restore, and
         replay; applied it to a browser game, authoring tools and content publishing
       - Developed a contract-driven agentic engineering workflow (brief, design, executable slices, bounded implementation,
         independent review, test evidence and acceptance gates), with supporting tools and local-inference experiments
-      - Built reusable CI/CD, GitHub policy automation, self-hosted runner infrastructure and declarative service
-        deployment using PowerShell, Bash, containers and OpenTofu
+      - Built reusable CI/CD, GitHub repository governance, self-hosted runner infrastructure and declarative service
+        deployment (OpenTofu, Portainer, Cloudflare) using PowerShell, Bash and containers
+      - Built a private engineering-portfolio dashboard (PostgreSQL, immutable assessment snapshots, dependency graphs and
+        a nightly morning brief) and the Journal, a public technical blog at blog.subzerodev.com
       - Built reproducible install, launch and uninstall acceptance tests for Windows applications in disposable Hyper-V
         virtual machines
       - Assisted clients in optimizing and modernizing digital workflows; delivered cloud and microservices architectures
       - 'Open-source contributions: Microsoft winget-pkgs (91 merged PRs), Chocolatey community packages (~12), Doplarr PR,
-        Docker-Webhooks, Castopod ops support, ImageEventProcessor demo, Thum.io client/CLI'
-    tech: .NET 10, C#, TypeScript, React, Node.js, PostgreSQL, SQLite, GitHub Actions, OpenTofu, Docker, PowerShell, Bash, MCP,
+        Castopod ops support, ImageEventProcessor demo, Thum.io client/CLI'
+    tech: .NET 10, C#, TypeScript, React, Node.js, PostgreSQL, SQLite, GitHub Actions, OpenTofu, Docker, PowerShell, Bash, MCP, plugin architectures,
       contract-driven design, automated acceptance, deterministic state, agentic workflows, AWS, Microservices
 
   - company: BlueLionHeart
@@ -162,6 +169,8 @@ roles:
         packaged AWS Lambda and SNS notification service, integrating Zabbix, Salesforce and application telemetry
       - Designed containerized and serverless delivery using Docker and ECS task definitions, TeamCity, Octopus Deploy and
         the Serverless Framework
+      - NetAssure was commercial work; a historical copy is public and was reviewed again in a 2026 Throwback Thursdays
+        article
     tech: .NET, .NET Core, Angular, AWS, Azure, Bash, Docker, Octopus Deploy, TeamCity, Node.js, TypeScript, MySQL,
       Microservices
 
@@ -240,7 +249,7 @@ education:
 projectsTitle: 🚀 Recent Projects & Open Source
 projects:
   - title: 'Portfolio and Data: From Manual Development to Agentic Engineering'
-    link: https://portfolio.subzerodev.com
+    link: https://portfolio.subzerodev.com/
     description: >-
       This portfolio and CV, evolved through three generations of development: hand-written implementation, AI assistance on
       individual tasks, and contract-driven agentic development. Content and presentation deploy independently: the Data
@@ -307,29 +316,38 @@ projects:
   - title: Docker-BuildAgent
     link: https://github.com/The-Running-Dev/Docker-BuildAgent
     description: >-
-      Dockerized build environment embedding Nuke build pipelines and common toolchains for reusable CI/CD workflows.
-    tech: Docker, Nuke, GitHub Actions, CI/CD, PowerShell, Angular, Node.js
-    year: 2025
+      Container image carrying the toolchains to build JavaScript and TypeScript, Node.js, Angular, .NET (SDKs 8, 9 and 10) and
+      PowerShell projects, with one build command that runs a standard pipeline in five build types. Used from GitHub Actions,
+      pinned by digest by sites including this portfolio, versioned and documented at build-agent.subzerodev.com.
+    tech: Docker, Nuke, GitHub Actions, CI/CD, PowerShell, .NET, Node.js
+    year: 2025 – 2026
 
   - title: DockerWatchDog
     link: https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog
     description: >-
-      Container monitoring + health check orchestration with restart / rollback patterns and notifications.
-    tech: Docker, Node.js, TypeScript, Monitoring, Automation, REST API
-    year: 2025
+      Keeps Docker Compose projects up to date on a schedule (pull, recreate changed projects, wait for health, prune), restarts
+      containers that turn unhealthy and their dependents, and offers a web UI, API and Uptime Kuma webhooks. Published as a
+      container image. It does not claim rollback of failed updates.
+    tech: Docker, Node.js, TypeScript, NestJS, React, Monitoring, REST API
+    year: 2025 – 2026
 
-  - title: Docker-Webhooks
-    link: https://github.com/The-Running-Dev/Docker-Webhooks
+  - title: Licensing and Desktop Distribution
+    link: https://github.com/AbsoluteZeroDev/SubZeroDev.Licensing.Server
     description: >-
-      Self-hosted webhook service enabling GitHub-triggered container updates and automation for local Docker stacks.
-    tech: Node.js, Express, Docker, TypeScript, Webhooks, GitHub Actions
-    year: 2025
+      Self-hosted licensing authority with ECDSA-signed activation evidence that applications verify offline, a .NET client
+      and operator tooling, and PostgreSQL storage; alongside signed Windows updates (Velopack and GitHub Releases) and public
+      installer and portable releases. The public repository holds the deployment definition and operator guide.
+    tech: .NET 10, ECDSA, PostgreSQL, Docker, Velopack, GitHub Releases
+    year: 2026
 
-  - title: QuickSync
-    link: https://github.com/The-Running-Dev/QuickSync
-    description: Windows desktop utility for comparing and synchronizing folders using CRC32 checksums
-    tech: .NET, C#, WinForms, File Management
-    year: 2025
+  - title: WindowManager
+    link: https://github.com/The-Running-Dev/SubZeroDev.WindowManager
+    description: >-
+      Extensible Windows 11 desktop environment and shell, inspired by LiteStep: a plugin host with themes, layouts and
+      palettes that runs alongside Explorer or can replace it, with managed install, upgrade, recovery and shell registration.
+      Qualified in disposable Windows virtual machines; still in development, with real-shell acceptance gates open.
+    tech: .NET 10, C#, WPF, plugins, Hyper-V qualification
+    year: 2026
 
 openSourceTitle: 🌟 Open Source Contributions
 openSource:
@@ -354,7 +372,7 @@ openSource:
     tech: Docker, Discord, Servarr Ecosystem
 
   - title: Castopod
-    link: https://github.com/ad-aures/castopod-docker
+    link: https://castopod.org
     description: Community support focused on Docker deployment and operational troubleshooting (non-code).
     impact: Improves deployment success and reliability for users self-hosting Castopod.
     tech: Docker, Ops, Troubleshooting
@@ -377,7 +395,9 @@ timelineProjects:
     projects:
       - Portfolio and Data (runtime-published CV and portfolio)
       - GodComplex engine and Adventures (deterministic game systems)
-      - Platform, ServiceContract and PluginKit (application platform)
+      - Platform, ServiceContract, PluginContract and PluginKit (application platform, cross-runtime plugins)
+      - WindowManager (extensible Windows desktop environment, in development) and Licensing
+      - Infra, Dashboard and Journal (private infrastructure and portfolio tooling; public technical writing)
       - AgentKit and MemoryKit (agentic engineering tooling)
       - FileManager, Cleaner, HotCorners and Media (Windows and cross-platform desktop)
       - GitHub automation, Runners and Docker-BuildAgent (CI/CD)
@@ -393,16 +413,19 @@ timelineProjects:
   - period: 2017 - 2018 (Inventive Group Era)
     focus: Full-Stack Development & MVPs
     projects:
-      - NetAssure Platform (Angular/Node.js/Docker, AWS Lambda notification service)
+      - NetAssure Platform (commercial work; Angular, Node.js, Docker, AWS Lambda notification service)
 
   - period: Throwback Thursdays (2015 - 2025)
-    focus: Engineering exercises, built with more structure than anyone asked for. Not professional work.
+    focus: Engineering exercises and interview assignments, built with more structure than anyone asked for. Not professional work, and written before generative AI.
     projects:
-      - Patient Viewer (.NET & Angular interview exercise)
-      - Menu Creator (60-minute ASP.NET Core exercise)
-      - Shopping Service Microservice (.NET Core/AWS take-home)
-      - Rock Paper Scissors Lizard Spock (Angular)
-      - Image Event Processor (.NET WebAPI on AWS Lambda)
+      - Enterprise FizzBuzz (2015 interview exercise, reviewed in 2026)
+      - Shopping Service Microservice (2017 take-home interview exercise, AWS Lambda and Angular)
+      - Patient Viewer (2019 NHS job exercise, .NET and Angular)
+      - Menu Creator (2019 timed Derivco interview exercise)
+      - Derivco probation starter tasks (2019, preceded the later division pipeline work)
+      - Rock Paper Scissors Lizard Spock (2019 independent Angular exercise)
+      - Image Event Processor (2025 interview exercise, .NET on AWS Lambda)
+      - Retrospectives are published at blog.subzerodev.com; NetAssure is commercial work, reviewed there but not an exercise
 
   - period: 2014 - 2016 (Early Career)
     focus: Automation & Build Tools

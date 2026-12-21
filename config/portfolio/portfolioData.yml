@@ -376,7 +376,7 @@ projects:
 
   - category: Business Intelligence
     icon: 📊
-    description: Business intelligence interfaces and data analysis tooling
+    description: Business intelligence interfaces, engineering portfolio intelligence and data analysis tooling
     subCategories:
       - name: Business Intelligence
         description: Dashboards and analysis tools
@@ -384,7 +384,7 @@ projects:
 
   - category: Infrastructure
     icon: ☁️
-    description: Docker containerization, Kubernetes, CI/CD pipelines, cloud deployments (Azure, AWS), and automation solutions
+    description: Docker containerization, declarative infrastructure (OpenTofu), CI/CD pipelines, cloud deployments (Azure, AWS), and automation solutions
     subCategories:
       - name: Azure & DevOps
         description: Azure cloud services and DevOps solutions
@@ -403,7 +403,7 @@ stats:
   - number: 25+
     label: Technologies
 
-  - number: 86
+  - number: 90
     label: Catalogue Entries
 
   - number: 10+
