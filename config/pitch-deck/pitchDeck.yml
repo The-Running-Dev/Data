@@ -80,7 +80,7 @@ sections:
           - "Initiated and contributed to a reusable software delivery framework."
           - "Helped standardize delivery across approximately 430 projects, eight teams and 60 engineers."
       - title: "EnsembleVideo"
-        text: "Product architecture and engineering leadership for a commercial video platform."
+        text: "Product architecture and engineering leadership for Symphony Video's commercial video platform."
         points:
           - "Directed software engineering for the flagship product."
           - "Contributed to product architecture, installation and upgrade automation."
@@ -89,6 +89,11 @@ sections:
         points:
           - "Combined monitoring, operational alerts and support workflows."
           - "Delivered an integrated software product addressing operational needs."
+      - title: "Granted US Patent — 9,262,545 B2"
+        text: "Named co-inventor on a granted United States patent, \"Distributed video content management and sharing system\", granted in 2016. The patent is cited as prior professional work and is held by its assignee."
+        links:
+          - label: "Professional portfolio"
+            href: "https://portfolio.subzerodev.com/"
     closing:
       - "These examples represent previous professional experience, not client engagements undertaken by SubZeroDev."
 
@@ -184,9 +189,9 @@ sections:
         links:
           - label: "SubZeroDev.AgentKit"
             href: "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
-      - title: "Creation and simulation"
+      - title: "Creation ecosystem"
         status: preview
-        text: "Reusable technology for building interactive worlds, campaigns and simulation-driven experiences."
+        text: "A deterministic engine, creator tooling for authoring campaigns and a browser player for finished content, together forming the foundation for interactive worlds and simulation-driven experiences. The engine, the authoring tools and the player are at different stages."
         links:
           - label: "SubZeroDev.GodComplex Engine"
             href: "https://github.com/The-Running-Dev/SubZeroDev.GameEngine"
@@ -270,19 +275,20 @@ sections:
         status: proposed
       - label: "Validated game content"
       - label: "Playable experience"
+        status: available
     items:
       - title: "Existing creation tooling"
         status: preview
         text: "Studio provides a foundation for authoring, editing and balancing interactive campaigns."
       - title: "Natural-language creation"
         status: proposed
-        text: "Explore workflows that allow creators to turn their ideas into structured, editable and reusable interactive content."
+        text: "Explore workflows that allow creators to turn their ideas into structured, editable and reusable interactive content, so that AI-assisted authoring can generate, refine and validate content that then plays through the same deterministic creation ecosystem."
       - title: "AI interoperability"
         status: proposed
         text: "Enable compatible external AI agents and model providers to participate in the creation workflow, including through MCP-compatible integrations."
       - title: "Independent playback"
-        status: proposed
-        text: "Once content has been created and validated, ordinary gameplay should not depend on continually generating new content through an AI service."
+        status: available
+        text: "Interactive experiences already execute independently of continual AI generation: authored campaign content plays deterministically in the browser without calling an AI service during play."
       - title: "Flexible AI services"
         status: proposed
         text: "Explore optional bring-your-own-key integrations and managed AI services for creators who prefer different authoring arrangements."
@@ -364,7 +370,7 @@ sections:
             href: "https://github.com/The-Running-Dev/SubZeroDev.HotCorners.Releases"
       - title: "SubZeroDev.WindowManager"
         status: in-development
-        text: "An extensible desktop environment exploring alternative ways to organize and interact with the Windows desktop."
+        text: "An extensible desktop environment exploring alternative ways to organize and interact with the Windows desktop. Public builds are virtual-machine acceptance prereleases, not a finished desktop environment."
         links:
           - label: "Explore WindowManager"
             href: "https://github.com/The-Running-Dev/SubZeroDev.WindowManager"
@@ -376,16 +382,18 @@ sections:
             href: "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
       - title: "SubZeroDev.MemoryKit"
         status: preview
-        text: "Persistent, inspectable memory for software applications and AI-assisted workflows."
+        text: "Persistent, inspectable memory for software applications and AI-assisted workflows, currently available for evaluation through the public source repository. A published package is not yet available."
         links:
           - label: "Explore MemoryKit"
             href: "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit"
       - title: "SubZeroDev.Workspace"
         status: preview
-        text: "Reusable tooling for preparing and managing AI-assisted software development environments."
+        text: "Reusable tooling for preparing and managing AI-assisted software development environments, distributed as a public container image with published setup documentation."
         links:
           - label: "Explore Workspace"
             href: "https://github.com/The-Running-Dev/SubZeroDev.Workspace"
+          - label: "Setup documentation"
+            href: "https://workspace.subzerodev.com/"
       - title: "SubZeroDev.Platform"
         status: preview
         text: "Reusable application foundations supporting the development of multiple software products."
@@ -394,7 +402,7 @@ sections:
             href: "https://github.com/The-Running-Dev/SubZeroDev.Platform"
       - title: "Engineering automation"
         status: preview
-        text: "Reusable engineering tooling for development workflows, software distribution and application verification."
+        text: "Reusable engineering tooling for development workflows, software distribution and application verification, available as public source rather than a packaged release."
         links:
           - label: "Explore Automation"
             href: "https://github.com/The-Running-Dev/SubZeroDev.Automation"
