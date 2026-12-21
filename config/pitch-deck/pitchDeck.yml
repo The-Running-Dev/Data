@@ -1,0 +1,494 @@
+schemaVersion: 1
+
+title: "SubZeroDev — Investor Introduction"
+
+description: "An independent software engineering consultancy and product studio, exploring commercial opportunities across software platforms, games, interactive experiences and AI-assisted creation."
+
+reviewedOn: "2026-12-21"
+
+sections:
+  - id: introduction
+    layout: title
+    label: "SubZeroDev"
+    heading: "Architecture. Engineering. Delivery."
+    lead:
+      - "An independent, AI-assisted software engineering consultancy and product studio."
+      - "More than two decades of engineering experience, combined with a growing ecosystem of independently developed software, platforms and creation tools."
+    items:
+      - title: "Consultancy"
+        text: "Hands-on architecture, engineering, technical leadership and software delivery."
+      - title: "Product Studio"
+        text: "Building independent software products and exploring new commercial opportunities."
+      - title: "Creation Ecosystem"
+        text: "Reusable technology for games, simulations and interactive experiences."
+    links:
+      - label: "Explore the opportunity"
+        href: "#opportunity"
+      - label: "Explore the portfolio"
+        href: "https://portfolio.subzerodev.com/"
+
+  - id: opportunity
+    layout: columns
+    label: "The Opportunity"
+    heading: "Build useful software. Make the next product easier to build."
+    lead:
+      - "SubZeroDev brings together professional engineering experience, independently developed products and reusable technology."
+    items:
+      - title: "Engineering for businesses"
+        text: "Organizations need maintainable systems, modern delivery practices and experienced engineers who can move from architecture to implementation."
+        points:
+          - "Software modernization"
+          - "New product development"
+          - "Engineering and delivery improvements"
+          - "Experienced technical leadership"
+      - title: "Technology for creators and developers"
+        text: "Independent creators and developers need accessible tools that make sophisticated software and interactive experiences easier to build."
+        points:
+          - "Reusable software platforms"
+          - "Game and simulation technology"
+          - "Content creation tools"
+          - "AI-assisted development and creation"
+    closing:
+      - "Both opportunities benefit from a common foundation of practical engineering and reusable technology."
+
+  - id: founder
+    layout: statement
+    label: "The Founder"
+    heading: "Experience across products, platforms and engineering teams."
+    lead:
+      - "Founder and Principal Software Architect."
+      - "More than 20 years of software engineering, architecture and technical leadership experience across startups, SMEs and enterprise environments."
+    points:
+      - "Director of Software Engineering"
+      - "Principal Engineer"
+      - "Principal Software Architect"
+      - "Technical Lead"
+      - "Hands-on software and platform development"
+      - "Engineering standards, automation and delivery"
+    links:
+      - label: "Professional CV and portfolio"
+        href: "https://portfolio.subzerodev.com/"
+
+  - id: commercial-track-record
+    layout: cards
+    label: "Commercial Track Record"
+    heading: "Commercial delivery before SubZeroDev."
+    items:
+      - title: "Derivco Sports"
+        text: "Enterprise engineering delivery and technical leadership."
+        points:
+          - "Initiated and contributed to a reusable software delivery framework."
+          - "Helped standardize delivery across approximately 430 projects, eight teams and 60 engineers."
+      - title: "EnsembleVideo"
+        text: "Product architecture and engineering leadership for Symphony Video's commercial video platform."
+        points:
+          - "Directed software engineering for the flagship product."
+          - "Contributed to product architecture, installation and upgrade automation."
+      - title: "Inventive Group / NetAssure"
+        text: "Architecture and implementation of a commercial network-assurance application."
+        points:
+          - "Combined monitoring, operational alerts and support workflows."
+          - "Delivered an integrated software product addressing operational needs."
+      - title: "Granted US Patent — 9,262,545 B2"
+        text: "Named co-inventor on a granted United States patent, \"Distributed video content management and sharing system\", granted in 2016. The patent is cited as prior professional work and is held by its assignee."
+        links:
+          - label: "Professional portfolio"
+            href: "https://portfolio.subzerodev.com/"
+    closing:
+      - "These examples represent previous professional experience, not client engagements undertaken by SubZeroDev."
+
+  - id: consultancy
+    layout: columns
+    label: "Consultancy"
+    heading: "Hands-on engineering, from discovery to delivery."
+    lead:
+      - "An independent engineering consultancy connecting strategic technical decisions with practical implementation."
+      - "Engagements can be structured around a specific technical challenge, a product delivery initiative or an ongoing engineering partnership."
+    items:
+      - title: "Build"
+        points:
+          - "Custom software and product development"
+          - "Desktop software and distribution"
+          - "Stateful and simulation systems"
+      - title: "Improve"
+        points:
+          - "Software architecture and modernization"
+          - "Integration and automation"
+          - "AI-assisted engineering"
+      - title: "Deliver"
+        points:
+          - "Platform and delivery engineering"
+          - "Technical leadership"
+          - "Engineering practices and delivery automation"
+    closing:
+      - "Engagement opportunities include focused technical assessments, project delivery, embedded senior engineering, fractional architecture and ongoing technical partnerships."
+      - "Both direct client relationships and partnerships with existing development agencies are within scope."
+
+  - id: product-studio
+    layout: cards
+    label: "Product Studio"
+    heading: "Independent products, with shared engineering behind them."
+    lead:
+      - "SubZeroDev develops software across several complementary product families. The studio approach is to build functioning products, reuse proven capabilities and evaluate which opportunities merit wider distribution and commercialization."
+    items:
+      - title: "Games and interactive creation"
+        text: "Game engines, creator tooling, interactive campaigns and original games."
+        points:
+          - "SubZeroDev.GodComplex"
+          - "SubZeroDev.Studio"
+          - "SubZeroDev.Adventures"
+          - "Project Air"
+          - "SubZeroDev.HollowMoon"
+      - title: "Desktop software"
+        text: "Applications addressing everyday software, media and productivity needs."
+        points:
+          - "SubZeroDev.FileManager"
+          - "SubZeroDev.Cleaner"
+          - "SubZeroDev.Media"
+          - "SubZeroDev.HotCorners"
+          - "SubZeroDev.WindowManager"
+      - title: "Developer tooling"
+        text: "Software and reusable infrastructure supporting engineering teams and AI-assisted development."
+        points:
+          - "SubZeroDev.AgentKit"
+          - "SubZeroDev.MemoryKit"
+          - "SubZeroDev.Workspace"
+          - "SubZeroDev.Platform"
+          - "Development and release automation"
+    closing:
+      - "The studio also provides a possible vehicle for developing software with founders and commercial partners, rather than exclusively building first-party products."
+    links:
+      - label: "Explore the complete project catalogue"
+        href: "https://portfolio.subzerodev.com/"
+
+  - id: shared-technology
+    layout: cards
+    label: "Shared Technology"
+    heading: "Reusable foundations, not isolated experiments."
+    lead:
+      - "A product studio becomes more sustainable when each new product can benefit from engineering work already completed."
+    items:
+      - title: "Application foundations"
+        status: preview
+        text: "Reusable application capabilities covering identity, user access, application infrastructure and shared components."
+        links:
+          - label: "SubZeroDev.Platform"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.Platform"
+      - title: "Software distribution"
+        status: in-development
+        text: "Shared foundations for software releases, installation, updating and licensing."
+      - title: "Engineering automation"
+        status: preview
+        text: "Reusable development workflows, automated delivery processes and software acceptance tooling."
+        links:
+          - label: "Development automation"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.Automation"
+      - title: "AI-assisted engineering"
+        status: available
+        text: "Structured engineering workflows that combine architectural decisions, implementation automation, independent review and verification."
+        links:
+          - label: "SubZeroDev.AgentKit"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
+      - title: "Creation ecosystem"
+        status: preview
+        text: "A deterministic engine, creator tooling for authoring campaigns and a browser player for finished content, together forming the foundation for interactive worlds and simulation-driven experiences. The engine, the authoring tools and the player are at different stages."
+        links:
+          - label: "SubZeroDev.GodComplex Engine"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.GameEngine"
+    closing:
+      - "Reuse is intended to reduce duplicated engineering and shorten the path from an idea to verifiable software delivery."
+      - "These foundations are at different stages of development. Product-level economics and commercial scalability remain areas for validation."
+
+  - id: godcomplex
+    layout: cards
+    label: "GodComplex"
+    heading: "Build worlds that respond to decisions."
+    lead:
+      - "SubZeroDev.GodComplex is a reusable game and simulation engine designed around interactive rules, decisions and their consequences."
+      - "It forms the foundation of an ecosystem connecting content creation, simulation and gameplay."
+    steps:
+      - label: "Creator"
+      - label: "Studio"
+        status: preview
+      - label: "Campaign content"
+      - label: "SubZeroDev.Adventures"
+        status: available
+    items:
+      - title: "SubZeroDev.GodComplex Engine"
+        status: available
+        text: "Reusable game and simulation technology that allows interactive rules and mechanics to be developed once and used across different experiences."
+        links:
+          - label: "Explore the engine"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.GameEngine"
+      - title: "SubZeroDev.Studio"
+        status: preview
+        text: "Creator-oriented tooling for authoring, editing and balancing interactive campaigns, including AI-assisted authoring capabilities."
+        links:
+          - label: "Explore Studio"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.Studio"
+      - title: "SubZeroDev.Adventures"
+        status: available
+        text: "A browser-based player demonstrating how independently created campaigns can become playable interactive experiences."
+        links:
+          - label: "Explore Adventures"
+            href: "https://adventures.subzerodev.com/"
+    closing:
+      - "The long-term opportunity extends beyond building individual games: it is to provide technology that enables other people to create, publish and experience interactive worlds."
+
+  - id: interactive-experiences
+    layout: cards
+    label: "Interactive Experiences"
+    heading: "Create once. Explore more ways to play and publish."
+    lead:
+      - "The existing creation ecosystem provides a foundation for exploring additional delivery channels and commercial applications."
+    items:
+      - title: "Interactive publishing"
+        status: proposed
+        text: "Enable writers, game designers and independent creators to publish original scenarios, campaigns and interactive stories."
+      - title: "Embedded experiences"
+        status: proposed
+        text: "Allow interactive experiences to become part of third-party websites, applications and digital products."
+      - title: "Developer integrations"
+        status: proposed
+        text: "Explore integration opportunities for game developers and simulation developers who want to build on reusable interactive technology."
+      - title: "White-label experiences"
+        status: proposed
+        text: "Explore branded interactive experiences for publishers, media companies, educators and other organizations."
+      - title: "Creator distribution"
+        status: proposed
+        text: "Enable creators to share, distribute and export their authorized original work."
+      - title: "Education and simulation"
+        status: concept
+        text: "Explore interactive learning, training exercises, decision-based scenarios and industry-specific simulations."
+    closing:
+      - "These are potential extensions of the existing technology, not claims of deployed integrations, established partnerships or an existing marketplace."
+
+  - id: ai-assisted-creation
+    layout: columns
+    label: "AI-Assisted Creation"
+    heading: "AI as a creative tool, not a requirement for play."
+    lead:
+      - "The proposed expansion of the creation ecosystem is to let people describe, develop and refine interactive experiences using compatible AI tools alongside traditional authoring."
+    steps:
+      - label: "Creative idea"
+      - label: "AI-assisted authoring"
+        status: proposed
+      - label: "Validated game content"
+      - label: "Playable experience"
+        status: available
+    items:
+      - title: "Existing creation tooling"
+        status: preview
+        text: "Studio provides a foundation for authoring, editing and balancing interactive campaigns."
+      - title: "Natural-language creation"
+        status: proposed
+        text: "Explore workflows that allow creators to turn their ideas into structured, editable and reusable interactive content, so that AI-assisted authoring can generate, refine and validate content that then plays through the same deterministic creation ecosystem."
+      - title: "AI interoperability"
+        status: proposed
+        text: "Enable compatible external AI agents and model providers to participate in the creation workflow, including through MCP-compatible integrations."
+      - title: "Independent playback"
+        status: available
+        text: "Interactive experiences already execute independently of continual AI generation: authored campaign content plays deterministically in the browser without calling an AI service during play."
+      - title: "Flexible AI services"
+        status: proposed
+        text: "Explore optional bring-your-own-key integrations and managed AI services for creators who prefer different authoring arrangements."
+    closing:
+      - "The objective is to make AI useful within a creative ecosystem, rather than making gameplay dependent on a particular model provider."
+      - "Traditional manual authoring remains a first-class part of the creation experience."
+
+  - id: games
+    layout: cards
+    label: "Games and Interactive Products"
+    heading: "More than one game."
+    lead:
+      - "SubZeroDev is exploring multiple genres and interaction models through independently developed games and interactive products."
+    items:
+      - title: "Project Air"
+        status: preview
+        text: "A browser-based basketball game featuring dunk contests, three-point competitions, multiple play modes and replays."
+        points:
+          - "Playable browser experience."
+          - "Mobile interaction continues to be refined."
+        links:
+          - label: "Play Project Air"
+            href: "https://projectair.subzerodev.com/"
+      - title: "SubZeroDev.HollowMoon"
+        status: preview
+        text: "A gothic action-adventure game focused on combat, exploration and persistent campaigns."
+        links:
+          - label: "Explore Windows preview releases"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.HollowMoon.Releases/releases/latest"
+      - title: "SubZeroDev.Adventures"
+        status: available
+        text: "A collection and player of interactive, decision-driven campaigns powered by SubZeroDev.GodComplex."
+        links:
+          - label: "Explore Adventures"
+            href: "https://adventures.subzerodev.com/"
+      - title: "Ogre in the Slow Lane"
+        status: preview
+        text: "A playable satirical life simulation exploring everyday decisions, personal development and the absurdities of modern life."
+        links:
+          - label: "Explore the game"
+            href: "https://ogrelife.subzerodev.com/"
+      - title: "Original games and creator platform"
+        status: concept
+        text: "Explore a broader ecosystem of original games, reusable creation tools and independently published creator content."
+    closing:
+      - "These products demonstrate different approaches to gameplay, interaction and software creation."
+      - "A wider game distribution and creator ecosystem remains a future opportunity, not an established commercial storefront."
+
+  - id: desktop-and-developer-tools
+    layout: cards
+    label: "Desktop and Developer Tools"
+    heading: "A wider portfolio of reusable software and tools."
+    lead:
+      - "The product ecosystem extends beyond games into desktop software, productivity tools, application infrastructure and engineering automation."
+    items:
+      - title: "SubZeroDev.FileManager"
+        status: preview
+        text: "A modern file-management experience for organizing and working with files."
+        links:
+          - label: "Preview releases"
+            href: "https://github.com/AbsoluteZeroDev/SubZeroDev.FileManager.Releases"
+      - title: "SubZeroDev.Cleaner"
+        status: preview
+        text: "A Windows disk cleanup and review utility emphasizing visibility and user-controlled removal."
+        links:
+          - label: "Preview releases"
+            href: "https://github.com/AbsoluteZeroDev/SubZeroDev.Cleaner.Releases"
+      - title: "SubZeroDev.Media"
+        status: preview
+        text: "A cross-platform media browser for exploring, organizing and working with digital media."
+        links:
+          - label: "Preview releases"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.Media.Releases"
+      - title: "SubZeroDev.HotCorners"
+        status: preview
+        text: "A Windows desktop productivity utility that associates screen corners with configurable actions."
+        links:
+          - label: "Preview releases"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.HotCorners.Releases"
+      - title: "SubZeroDev.WindowManager"
+        status: in-development
+        text: "An extensible desktop environment exploring alternative ways to organize and interact with the Windows desktop. Public builds are virtual-machine acceptance prereleases, not a finished desktop environment."
+        links:
+          - label: "Explore WindowManager"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.WindowManager"
+      - title: "SubZeroDev.AgentKit"
+        status: available
+        text: "A structured approach to AI-assisted software engineering, connecting design decisions, implementation and verification."
+        links:
+          - label: "Explore AgentKit"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
+      - title: "SubZeroDev.MemoryKit"
+        status: preview
+        text: "Persistent, inspectable memory for software applications and AI-assisted workflows, currently available for evaluation through the public source repository. A published package is not yet available."
+        links:
+          - label: "Explore MemoryKit"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit"
+      - title: "SubZeroDev.Workspace"
+        status: preview
+        text: "Reusable tooling for preparing and managing AI-assisted software development environments, distributed as a public container image with published setup documentation."
+        links:
+          - label: "Explore Workspace"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.Workspace"
+          - label: "Setup documentation"
+            href: "https://workspace.subzerodev.com/"
+      - title: "SubZeroDev.Platform"
+        status: preview
+        text: "Reusable application foundations supporting the development of multiple software products."
+        links:
+          - label: "Explore the platform"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.Platform"
+      - title: "Engineering automation"
+        status: preview
+        text: "Reusable engineering tooling for development workflows, software distribution and application verification, available as public source rather than a packaged release."
+        links:
+          - label: "Explore Automation"
+            href: "https://github.com/The-Running-Dev/SubZeroDev.Automation"
+    closing:
+      - "Individual desktop applications, reusable platforms and developer tooling offer distinct potential paths to wider distribution and commercialization."
+    links:
+      - label: "Complete project catalogue"
+        href: "https://portfolio.subzerodev.com/"
+
+  - id: emerging-opportunities
+    layout: cards
+    label: "Emerging Opportunities"
+    heading: "Future directions, grounded in existing interests and technology."
+    lead:
+      - "Beyond the current product portfolio, SubZeroDev is exploring additional opportunities that may benefit from its existing engineering capabilities."
+    items:
+      - title: "Real-world social connections"
+        status: concept
+        text: "An offline-first social platform centered on meeting people through conversation, shared interests and real-world activities."
+      - title: "AI development coordination"
+        status: concept
+        text: "Software for coordinating engineering tasks, AI-assisted development workflows, implementation evidence and collaboration between developers and agents."
+      - title: "Desktop operating environment"
+        status: concept
+        text: "Explore a broader desktop operating environment built around reusable desktop software and a customizable user experience."
+      - title: "Original games and creative experiences"
+        status: concept
+        text: "Develop additional original games and explore reusable creation workflows that allow creators to produce and distribute their own interactive content."
+      - title: "Industry-specific interactive systems"
+        status: concept
+        text: "Explore applying interactive and simulation technology to education, training, decision-making and specialized business scenarios."
+    closing:
+      - "These directions are exploratory. They are not additional launched businesses, customer commitments or promises of future delivery."
+
+  - id: commercial-pathways
+    layout: columns
+    label: "Commercial Pathways"
+    heading: "From capability to commercial validation."
+    lead:
+      - "The consultancy and product ecosystem create several complementary commercial opportunities. Each requires its own validation of audience, demand, distribution and product readiness."
+    items:
+      - title: "Consultancy and product development"
+        text: "Potential customers and partners include startups, established businesses, engineering organizations and development agencies."
+        points:
+          - "Technical assessments and architecture engagements"
+          - "Custom software and product development"
+          - "Embedded senior engineering and technical leadership"
+          - "Ongoing engineering partnerships"
+          - "Joint product development with founders"
+      - title: "Games, creators and interactive experiences"
+        text: "Potential audiences include game developers, independent creators, publishers, educators and players."
+        points:
+          - "Game and engine licensing"
+          - "Creator tooling subscriptions"
+          - "Authorized premium interactive content"
+          - "Creator marketplaces and publishing services"
+          - "Optional AI-assisted creation services"
+          - "White-label and embedded experiences"
+      - title: "Desktop and engineering platforms"
+        text: "Potential audiences include consumers, IT professionals, software developers and engineering organizations."
+        points:
+          - "Individual software licensing"
+          - "Desktop application bundles"
+          - "Developer tooling and integration services"
+          - "Commercial application platform licensing"
+          - "Hosted software services"
+    closing:
+      - "The next commercial milestones are customer discovery, focused pilot engagements, product demonstrations, distribution experiments and validation of which offerings customers value."
+      - "These are potential routes to commercialization, not statements of existing revenue, profitability, traction or implemented commercial services."
+
+  - id: invitation
+    layout: close
+    label: "The Invitation"
+    heading: "Let's explore what SubZeroDev could become."
+    lead:
+      - "SubZeroDev combines a substantial foundation of engineering experience with an evolving independent product ecosystem."
+      - "We are interested in conversations with prospective clients, commercial partners and investors who see opportunities in the technology, products and engineering capabilities presented here."
+    items:
+      - title: "Clients"
+        text: "Explore a software engineering, modernization or product development engagement."
+      - title: "Commercial partners"
+        text: "Explore shared product opportunities, integrations and collaborative development."
+      - title: "Investors"
+        text: "Explore the commercial potential of individual products, the creation ecosystem or the broader product studio."
+    closing:
+      - "Explore the work. Discuss a specific opportunity. See where a partnership could lead."
+    links:
+      - label: "Professional portfolio and project catalogue"
+        href: "https://portfolio.subzerodev.com/"

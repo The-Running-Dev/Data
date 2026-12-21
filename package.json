@@ -16,7 +16,8 @@
     "fetch:schemas": "tsx scripts/fetch-schemas.ts",
     "validate": "node --conditions=import --import tsx validate.ts",
     "test": "pnpm run fetch:schemas && node --conditions=import --import tsx --test test/*.test.ts",
-    "build:prod": "pnpm run fetch:schemas && tsx build.ts && pnpm run validate"
+    "build:prod": "pnpm run fetch:schemas && tsx build.ts && pnpm run validate && pnpm run validate:pitch",
+    "validate:pitch": "node --conditions=import --import tsx validate-pitch.ts"
   },
   "devDependencies": {
     "glob": "^11.0.3",
