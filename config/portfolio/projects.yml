@@ -16,6 +16,78 @@
             - File Management
             - CRC32
 
+        - title: "FileManager"
+          link: https://github.com/AbsoluteZeroDev/SubZeroDev.FileManager.Releases
+          lastModified: 2026-12-19T13:50:37Z
+          summary: "A Windows-first file manager with desktop and browser clients backed by one authorized .NET host and shared file-operation contracts. Preview installers are published on the Releases page; the source is private."
+          tags:
+            - Preview
+            - WinUI 3
+            - React
+            - .NET
+            - Windows
+            - Desktop
+
+        - title: "Cleaner"
+          link: https://github.com/AbsoluteZeroDev/SubZeroDev.Cleaner.Releases
+          lastModified: 2026-12-16T17:33:50Z
+          summary: "A Windows disk cleanup and review utility with plugin-based coverage, where nothing is removed without the user's approval. Preview installers are published on the Releases page; the source is private."
+          tags:
+            - Preview
+            - Windows
+            - Desktop
+            - Plugins
+            - Utility
+
+        - title: "HotCorners"
+          link: https://github.com/The-Running-Dev/SubZeroDev.HotCorners.Releases
+          lastModified: 2026-12-16T11:28:16Z
+          summary: "A Windows tray utility that runs configured actions when the pointer dwells in a screen corner. Preview installers are published on the Releases page; the source is private."
+          tags:
+            - Preview
+            - Windows
+            - Desktop
+            - Tray
+            - Utility
+            - Automation
+
+        - title: "Media"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Media.Releases
+          lastModified: 2026-12-14T20:29:22Z
+          summary: "A cross-platform photo and media browser with bundled codecs and plugins, plus a background agent that exposes API, MCP and web surfaces. Preview builds are published on the Releases page; the source is private."
+          tags:
+            - Preview
+            - Uno
+            - .NET
+            - MCP
+            - Desktop
+            - Cross Platform
+
+        - title: "WindowManager"
+          link: https://github.com/The-Running-Dev/SubZeroDev.WindowManager
+          lastModified: 2026-12-18T09:44:01Z
+          summary: "An extensible Windows 11 desktop environment and shell, with plugins, themes and layouts, that runs alongside Explorer or replaces it. Installation and behavior are verified in disposable Hyper-V virtual machines. Still being qualified."
+          tags:
+            - In Development
+            - Windows
+            - Shell
+            - Plugins
+            - Hyper-V
+            - Desktop
+
+        - title: "WinGet"
+          link: https://github.com/The-Running-Dev/SubZeroDev.WinGet
+          lastModified: 2026-12-19T09:39:45Z
+          summary: "A C# client library for the WinGet COM API, the same in-process API winget.exe is built on. It searches, installs, upgrades, uninstalls, downloads and repairs packages without parsing console output, and exposes no COM or WinRT types in its public surface."
+          tags:
+            - Preview
+            - "C#"
+            - .NET
+            - WinGet
+            - COM
+            - Windows
+            - Library
+
 - category: Frontend
   subCategories:
     - name: Angular
@@ -48,11 +120,12 @@
             - Production
             - Enterprise
 
-        - title: NetAssure Client
+        - title: "NetAssure Client"
           link: https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/web-client/src
           lastModified: 2019-07-03T21:23:00Z
-          summary: A project for a network hardware company that aims to manage and expose device data hosted in Zabbix, with the users being managed in Salesforce. This project used Docker and Docker Compose for managing the app code and infrastructure, and TeamCity as the build server, on top of CentOS.
+          summary: "Commercial client work (Inventive Group, 2017 to 2018), one of three parts of the NetAssure network-assurance system. The Angular 5 client for managing and showing device data held in Zabbix, with users and support cases in Salesforce. Delivered with Docker, Docker Compose and TeamCity."
           tags:
+            - Commercial
             - Angular
             - TypeScript
             - Frontend
@@ -61,24 +134,18 @@
             - TeamCity
             - Zabbix
             - Salesforce
-            - Network
-            - Hardware
-            - CentOS
-            - Linux
-            - Infrastructure
-            - DevOps
 
-        - title: PatientViewer.NG
+        - title: "PatientViewer.NG"
           link: https://github.com/The-Running-Dev/Demo-PatientVIewer.NG
           lastModified: 2019-07-03T22:35:00Z
-          summary: A project to showcase my Angular skills. It's a simple application that displays a list of patients. The README in the repository documents the structure and implementation.
+          summary: "Exercise, 2019. The Angular half of a patient-list interview exercise, with the layering I would use in a larger application. Across both repositories there are six projects and 36 declared tests, counted from the source rather than from a test run. An interview exercise, not professional work."
           tags:
+            - Exercise
             - Angular
             - TypeScript
             - Frontend
-            - Healthcare
+            - Interview
             - Demo
-            - Skills Showcase
 
         - title: Repairs
           link: https://github.com/The-Running-Dev/Contec-Repairs
@@ -94,39 +161,45 @@
             - Production
             - Enterprise
 
-        - title: Rock Paper Scissors
+        - title: "Rock Paper Scissors"
           link: https://github.com/The-Running-Dev/Demo-RockPaperScissors
           lastModified: 2019-07-04T22:25:00Z
-          summary: An Angular implementation of the classic rock paper scissors game, with a twist.
+          summary: "Exercise, 2019. An Angular 8 implementation of rock paper scissors lizard spock with RxJS and Angular Material, written to see how much structure a trivial game can carry. A practice project, not professional work."
           tags:
+            - Exercise
             - Angular
             - TypeScript
-            - Frontend
+            - RxJS
+            - Material
             - Game
             - Demo
-            - Interactive
 
     - name: React
       projects:
-        - title: Portfolio
+        - title: "Portfolio"
           link: https://github.com/The-Running-Dev/Portfolio
-          lastModified: 2023-10-01T12:00:00Z
-          summary: My personal portfolio showcasing a curated selection of professional, open source, and demo projects. Built with React and Docusaurus, it highlights my experience in frontend, backend, automation, and infrastructure, and demonstrates my skills in TypeScript, documentation, and modern web development. The site is designed for clarity, maintainability, and easy navigation, serving as both a resume and a living showcase of my work.
+          lastModified: 2026-12-21T11:19:36Z
+          summary: "My portfolio and CV site, and a case study in how my development method changed. It began in 2021 as a hand-maintained Markdown catalogue, became a Docusaurus and React web app in 2025 with AI help on individual tasks, and was then rebuilt around written contracts with agentic development, independent review and automated acceptance. Content and presentation are published separately: the Data project serves the CV, overview and project data as JSON that the site fetches at runtime, so a content change goes live without rebuilding the site. The site now ships as a container behind portfolio.subzerodev.com. The reusable renderer, Platform.UI.Portfolio, is a separate project that the live site does not use yet."
           tags:
+            - Released
             - React
             - TypeScript
             - Frontend
             - Docusaurus
             - Portfolio
-            - GitHub Pages
+            - Docker
+            - GitHub Actions
+            - Agentic Engineering
+            - AI-Assisted Development
             - SSG
             - Markdown
 
-        - title: Docusaurus Template
-          link: https://github.com/The-Running-Dev/Docusaurus-Template
-          lastModified: 2025-08-16T00:00:00Z
-          summary: A reusable Docusaurus 3.8.1 template with TypeScript, designed for professional documentation sites. Features advanced theming, commenting, and project badging systems, with automated pre-build scripts for markdown and navbar generation. Includes dynamic theme switching, GitHub integration, and support for Docker-based workflows. Ideal for maintainable, scalable, and visually appealing documentation projects.
+        - title: "Docs-Template"
+          link: https://github.com/The-Running-Dev/Docs-Template
+          lastModified: 2026-12-21T10:26:47Z
+          summary: "The shared Docusaurus and TypeScript template behind my documentation and portfolio sites. It provides theming, the CV, portfolio and projects pages, runtime data loading with schema validation, GitHub integration and pre-build automation, and it is baked into the Docker-BuildAgent image so that sites share one build."
           tags:
+            - Released
             - React
             - Docusaurus
             - TypeScript
@@ -175,34 +248,30 @@
           - Automation
           - Build Tools
 
-      - title: Image Event Processor
+      - title: "Image Event Processor"
         link: https://github.com/The-Running-Dev/Demo-ImageEventProcessor
         lastModified: 2025-01-23T14:23:00Z
-        summary: A .NET WebAPI hosted in AWS Lambda, with an Angular UI, as a demo for processing images.
+        summary: "Exercise, 2025. A .NET WebAPI hosted on AWS Lambda for processing images, with NUnit and FluentAssertions tests and CI. I also built an Angular UI that nobody had asked for, with its own tests. A practice project, not professional work."
         tags:
+          - Exercise
           - .NET
-          - C#
           - AWS Lambda
           - Angular
-          - WebAPI
-          - Image Processing
           - Serverless
-          - Cloud
-          - AWS
+          - NUnit
+          - Demo
 
-      - title: Menu Creator
+      - title: "Menu Creator"
         link: https://github.com/The-Running-Dev/Demo-MenuCreator
         lastModified: 2019-07-03T18:23:00Z
-        summary: A simple menu creator on top of .NET Core 2.2. This application is a coding exercise I was given and expected to complete in 60 minutes. The README in the repository documents the structure and implementation.
+        summary: "Exercise, 2019. A recursive menu hierarchy on .NET Core 2.2, split across three projects and written against a 60-minute limit. It shows how I structure work under that limit, and its limits too: the tests are incomplete and some contain no assertions."
         tags:
+          - Exercise
+          - .NET
+          - "C#"
           - .NET Core
-          - C#
-          - ASP.NET Core
-          - API
           - Coding Exercise
-          - Menu
           - Demo
-          - Timed Challenge
 
       - title: OctopusDeploy-CruiseControlTray
         link: https://github.com/The-Running-Dev/OctopusDeploy-CruiseControlTray
@@ -221,20 +290,19 @@
           - Build Tools
           - Automation
 
-      - title: PatientViewer.NET
+      - title: "PatientViewer.NET"
         link: https://github.com/The-Running-Dev/Demo-PatientViewer.NET
         lastModified: 2019-11-30T17:44:00Z
-        summary: A project to showcase my .NET skills. It's a simple ASP.NET MVC/WebAPI application that displays a list of patients. The README in the repository documents the structure and implementation.
+        summary: "Exercise, 2019. The .NET half of a patient-list interview exercise, deliberately split into API, repository and caching boundaries with build automation. Together with the Angular repository it has six projects and 36 declared tests, counted from the source rather than from a test run. An interview exercise, not professional work."
         tags:
+          - Exercise
           - .NET
-          - C#
+          - "C#"
           - ASP.NET
-          - ASP.NET MVC
           - WebAPI
-          - API
-          - Healthcare
+          - Caching
+          - Interview
           - Demo
-          - Skills Showcase
 
       - title: Refactoring Exercise
         link: https://github.com/The-Running-Dev/Demo-RefactoringExercise
@@ -288,7 +356,7 @@
     projects:
       - title: BarStrad-Bot
         link: https://github.com/The-Running-Dev/BarStrad-Bot
-        lastModified: 
+        lastModified: 2025-08-07T17:23:05Z
         summary: A TypeScript-based Discord bot for restaurants and bars, featuring multilingual support, order management, and containerized deployment.
         tags:
           - Node.JS
@@ -313,46 +381,64 @@
           - Cloudflare
           - Webhooks
 
-      - title: NetAssure API
+      - title: "NetAssure API"
         link: https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/web-client/server
         lastModified: 2019-04-16T21:23:00Z
-        summary: A project for a network hardware company that aims to manage and expose device data hosted in Zabbix. This is the web API, written on top of Node.JS with Express and hosted on CentOS. This project used Docker and Docker Compose for managing the app code and infrastructure, and TeamCity as the build server, on top of CentOS.
+        summary: "Commercial client work (Inventive Group, 2017 to 2018), one of three parts of the NetAssure network-assurance system. The Express and TypeScript API behind the Angular client, with MariaDB through TypeORM, Swagger-documented REST operations and JWT authentication, integrating Zabbix and Salesforce. Delivered with Docker, Docker Compose and TeamCity."
         tags:
+          - Commercial
           - Node.JS
           - Express
+          - TypeScript
           - API
+          - MariaDB
+          - TypeORM
+          - Swagger
+          - JWT
           - Docker
           - TeamCity
           - Zabbix
-          - CentOS
-          - Linux
-          - Networking
+          - Salesforce
 
-      - title: NetAssure Notification Service
+      - title: "NetAssure Notification Service"
         link: https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/NotificationService
         lastModified: 2019-04-16T21:23:00Z
-        summary: A project that triggers sending notifications to an user when certain conditions are met. Made to be hosted as a micro-service on AWS Lambda.
+        summary: "Commercial client work (Inventive Group, 2017 to 2018), one of three parts of the NetAssure network-assurance system. A separately packaged AWS Lambda and SNS service that sends notifications when configured conditions are met, so alerting runs apart from the API."
         tags:
+          - Commercial
           - Node.JS
           - AWS Lambda
+          - SNS
           - Serverless
           - AWS
           - Microservices
           - Notifications
 
-      - title: Shopping Service
+      - title: "Shopping Service"
         link: https://github.com/The-Running-Dev/Demo-ShoppingService
         lastModified: 2017-07-19T00:07:00Z
-        summary: A demo application as a micro service I created as a take home project for a company I interviewed with. It takes the user’s ZIP code, calls an external API to get the weather for that service, and then suggest the appropriate clothing to buy. It comes with a simple Angular UI to be able to test the application locally without constructing the initial API call yourself. The UI demo no longer functions as the underlying weather API has changed.
+        summary: "Exercise, 2017. A serverless take-home project on AWS Lambda and API Gateway: give it a ZIP code, it looks up the weather and suggests clothing. It comes with an Angular 4 demo UI, an npm client library and 27 declared backend tests, counted from the source rather than from a test run. The demo UI no longer works because the weather API changed."
         tags:
+          - Exercise
           - Node.JS
+          - AWS Lambda
+          - Serverless
           - Angular
           - REST API
-          - API
           - Microservices
-          - External API
-          - Weather
           - Demo
+
+      - title: "BibleStudy"
+        link: https://github.com/The-Running-Dev/SubZeroDev.BibleStudy
+        lastModified: 2026-12-12T12:22:05Z
+        summary: "A study app for a small group, installable on phones as a PWA: shared narrated reading, questions during the week, and solo study. A TypeScript server on Node.js with PostgreSQL, run in Docker."
+        tags:
+          - Preview
+          - Node.JS
+          - TypeScript
+          - PostgreSQL
+          - PWA
+          - Docker
 
 - category: Automation
   subCategories:
@@ -399,11 +485,21 @@
             - Automation
             - Package Management
 
+        - title: "PSGenerator"
+          link: https://github.com/The-Running-Dev/SubZeroDev.PSGenerator
+          lastModified: 2026-12-16T14:42:31Z
+          summary: "Generates a PowerShell module from a container image and a description of the commands it should expose, so users run Invoke-Thing -Message hello instead of remembering a docker run line. Version 1 of the generator, the container packaging contract and the documentation is complete; the first published package is still pending."
+          tags:
+            - Preview
+            - PowerShell
+            - Docker
+            - Code Generation
+
     - name: GitHub Actions
       projects:
         - title: Sidequest EasyInstaller
           link: https://github.com/The-Running-Dev/Winget-Updates/actions/workflows/sidequest.easyinstaller.yml
-          lastModified: ''
+          lastModified: 2024-07-17T21:15:58Z
           summary: GitHub Actions workflow for automating updates of SideQuest Easy Installer.
           tags:
             - GitHub Actions
@@ -414,7 +510,7 @@
 
         - title: XYplorer
           link: https://github.com/The-Running-Dev/Winget-Updates/actions/workflows/xyplorer.yml
-          lastModified: 
+          lastModified: 2024-07-17T21:15:58Z
           summary: GitHub Actions workflow for automating updates of XYplorer.
           tags:
             - GitHub Actions
@@ -425,7 +521,7 @@
 
         - title: XYplorer Portable
           link: https://github.com/The-Running-Dev/Winget-Updates/actions/workflows/xyplorer.portable.yml
-          lastModified: 
+          lastModified: 2024-07-17T21:15:58Z
           summary: GitHub Actions workflow for automating updates of XYplorer Portable.
           tags:
             - GitHub Actions
@@ -434,13 +530,63 @@
             - YAML
             - DevOps
 
+        - title: "GitHub-ActionTemplates"
+          link: https://github.com/The-Running-Dev/GitHub-ActionTemplates
+          lastModified: 2026-12-21T11:54:15Z
+          summary: "Reusable GitHub Actions workflows and composite actions for building, testing, versioning and publishing projects. A consuming repository's workflow is a few lines that call a template, and every decision (version, publish or not, image name) is made the same way in every repository."
+          tags:
+            - Released
+            - GitHub Actions
+            - CI/CD
+            - Automation
+            - YAML
+            - DevOps
+            - Reusable Workflows
+
+        - title: "SubZeroDev.GitHub"
+          link: https://github.com/The-Running-Dev/SubZeroDev.GitHub
+          lastModified: 2026-12-20T17:44:36Z
+          summary: "Every managed repository under The-Running-Dev and AbsoluteZeroDev gets the same settings and the same Main ruleset, defined once in OpenTofu. A new project is created with one command, and each part is documented on a published site."
+          tags:
+            - Released
+            - OpenTofu
+            - GitHub
+            - Infrastructure as Code
+            - Automation
+            - DevOps
+            - Governance
+
+        - title: "Runners"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Runners
+          lastModified: 2026-12-09T18:37:17Z
+          summary: "Self-hosted GitHub Actions runners on one Windows PC with Docker Desktop, shared by SubZeroDev projects. GitHub keeps triggers, logs, checks, secrets and artifacts; the jobs execute here."
+          tags:
+            - Preview
+            - GitHub Actions
+            - Self-Hosted Runners
+            - Docker
+            - Windows
+            - CI/CD
+
+        - title: "Automation"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Automation
+          lastModified: 2026-12-21T00:29:11Z
+          summary: "Install, launch and uninstall acceptance tests for Windows apps in a disposable Hyper-V VM. One shared runner restores a checkpointed VM, runs each step under the configured guest accounts and collects the results. The repository also holds shared release tooling for setting up signing keys."
+          tags:
+            - Preview
+            - PowerShell
+            - Hyper-V
+            - Acceptance Testing
+            - GitHub Actions
+            - Windows
+
 - category: Open Source
   subCategories:
     - name: Open Source
       projects:
         - title: WinGet-Packages
           link: https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3AThe-Running-Dev
-          lastModified: 
+          lastModified: 2026-12-02T18:12:10Z
           summary: Contributions to the Windows Package Manager community repository, including 91 merged pull requests for package manifests and version updates under CI and moderator review.
           tags:
             - WinGet
@@ -450,7 +596,7 @@
   
         - title: WinGet-Create
           link: https://github.com/microsoft/winget-create/pulls?q=is%3Apr+author%3AThe-Running-Dev
-          lastModified:
+          lastModified: 2025-10-29T12:24:35Z
           summary: |
             Contributions to Microsoft's WinGet-Create tool, which automates and validates the creation of Windows Package Manager manifests.
             Work includes pull requests improving package creation workflows and tooling used by the WinGet community.
@@ -464,7 +610,7 @@
         
         - title: Chocolatey Packages
           link: https://github.com/chocolatey-community/chocolatey-packages/pulls?q=is%3Apr+author%3AThe-Running-Dev
-          lastModified: 
+          lastModified: 2019-11-20T18:12:48Z
           summary: Core community repository for Chocolatey packages. Contributed approximately a dozen packages, including widely used developer and productivity tools.
           tags:
             - Chocolatey
@@ -595,11 +741,12 @@
             - Security
             - Privacy
 
-        - title: Docker-BuildAgent
+        - title: "Docker-BuildAgent"
           link: https://github.com/The-Running-Dev/Docker-BuildAgent
-          lastModified: 2025-06-04T08:11:00Z
-          summary: Pre-configured Docker image designed to serve as a build agent for CI/CD pipelines. It comes with Node.js, Angular CLI, TypeScript, Docker, and PowerShell pre-installed, making it ideal for building, testing, and deploying JavaScript/TypeScript and Angular applications in automated environments.
+          lastModified: 2026-12-21T11:06:22Z
+          summary: "A container image that carries the tooling to build JavaScript and TypeScript, Node.js, Angular, .NET and PowerShell projects, with one build command that runs a standard pipeline. Sites pin it by digest, including this portfolio, and it is documented at build-agent.subzerodev.com. Releases are versioned, currently v2.6.0."
           tags:
+            - Released
             - Docker
             - CI/CD
             - Node.JS
@@ -609,11 +756,12 @@
             - Build Tools
             - DevOps
 
-        - title: Docker-Watchdog
-          link: https://github.com/The-Running-Dev/Docker-Watchdog
-          lastModified: 2025-06-05T03:57:00Z
-          summary: A robust, containerized management and automation tool for Docker Compose environments. It automatically keeps your containers up-to-date, monitors their health, and provides a RESTful API for integration with monitoring tools like Uptime Kuma. It is designed for self-hosters and DevOps engineers who want hands-off, reliable, and observable Docker operations.
+        - title: "DockerWatchDog"
+          link: https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog
+          lastModified: 2026-12-12T16:22:43Z
+          summary: "Keeps the Docker Compose projects on a host up to date, restarts containers that turn unhealthy, and offers a small web UI and API to inspect and restart them. On a schedule it pulls images, recreates changed projects, waits for health and prunes. It also watches Docker events and restarts dependent containers when one recovers. Published as a container image."
           tags:
+            - Released
             - Docker
             - Automation
             - Monitoring
@@ -648,3 +796,337 @@
             - Shell Scripts
             - Automation
             - Setup Scripts
+
+
+- category: Games & Simulation
+  subCategories:
+    - name: Engines & Tooling
+      projects:
+        - title: "GodComplex: Consequences"
+          link: https://github.com/The-Running-Dev/SubZeroDev.GameEngine
+          lastModified: 2026-12-21T11:15:41Z
+          summary: "A deterministic TypeScript engine for interactive rules, decisions and consequences, so mechanics are built once and reused across games. It provides a story and world graph, a simulation runtime, versioned state with migrations, save and restore, and replay, with specs, a campaign export format and a Vitest suite. Releases are tagged, currently v0.19.5."
+          tags:
+            - Released
+            - TypeScript
+            - Game Engine
+            - Deterministic Simulation
+            - State Versioning
+            - Replay
+            - Vitest
+
+        - title: "Studio"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Studio
+          lastModified: 2026-12-17T10:05:00Z
+          summary: "Content tooling for GodComplex campaigns: a visual editor, balancing tools and an AI authoring assistant. Desktop releases are published on GitHub and the app checks for a newer release each time it starts."
+          tags:
+            - Preview
+            - Content Tooling
+            - Visual Editor
+            - Desktop
+            - AI Authoring
+            - Game Engine
+
+    - name: Games
+      projects:
+        - title: "Adventures"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Adventures
+          lastModified: 2026-12-21T11:55:16Z
+          summary: "A browser game that plays deterministic story campaigns built on the GodComplex engine."
+          tags:
+            - Released
+            - Game
+            - TypeScript
+            - Web
+            - Deterministic Simulation
+
+        - title: "Hollow Moon"
+          lastModified: 2026-12-14T21:47:44Z
+          summary: "A gothic action-adventure that can be played in the browser, with a Windows desktop edition that hosts the game in WebView2 and handles saves, packaging and updates. No public link yet."
+          tags:
+            - Preview
+            - Game
+            - Web
+            - WPF
+            - WebView2
+            - Windows
+
+        - title: "Ogre in the Slow Lane"
+          summary: "A game you can play online. No public link yet."
+          tags:
+            - Released
+            - Game
+            - Web
+
+        - title: "Project Air"
+          summary: "A basketball game prototype for Windows with keyboard and controller support, offline play and local saves. It is being finished now, and a public repository will follow."
+          tags:
+            - In Development
+            - Game
+            - Windows
+            - Prototype
+
+        - title: "Sun Trap"
+          link: https://github.com/The-Running-Dev/SubZeroDev.SunTrap
+          lastModified: 2026-12-16T14:41:48Z
+          summary: "A satirical resort-management simulation, currently design and implementation planning only. Nothing is built or played yet; the MVP exists to find out which parts of the design are wrong."
+          tags:
+            - Experiment
+            - Game
+            - Simulation
+            - Design
+
+        - title: "Life in the Fast Lane"
+          link: https://github.com/The-Running-Dev/SubZeroDev.GameOfLife
+          lastModified: 2026-12-16T17:06:54Z
+          summary: "The game specs for a satirical weekly life simulation, written as the flagship simulation game for the GodComplex engine. Specs only; no playable version yet."
+          tags:
+            - Experiment
+            - Game
+            - Simulation
+            - Design
+            - Game Engine
+
+    - name: Content
+      projects:
+        - title: "Adventures.Content"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Adventures.Content
+          lastModified: 2026-11-26T19:54:12Z
+          summary: "The published home of the campaign JSON that Adventures fetches at runtime, so campaign content can ship without redeploying the player. In progress."
+          tags:
+            - In Development
+            - JSON
+            - Content Publishing
+            - Game
+            - GitHub Pages
+
+- category: AI & Developer Tooling
+  subCategories:
+    - name: Agentic Engineering
+      projects:
+        - title: "AgentKit"
+          link: https://github.com/The-Running-Dev/SubZeroDev.AgentKit
+          lastModified: 2026-12-19T09:19:31Z
+          summary: "A contract-driven workflow for building software with coding agents. You design and the agent builds: interviews and briefs pin down the problem, the design phase writes the architecture and contract, planning cuts it into slices, and implementation, independent review and test evidence follow. Shared binding rules keep every repository that uses the kit consistent."
+          tags:
+            - Released
+            - Agentic Engineering
+            - AI-Assisted Development
+            - Workflow
+            - Contracts
+            - Claude Code
+            - Codex
+
+        - title: "SkyNetHR"
+          link: https://github.com/The-Running-Dev/SubZeroDev.SkyNetHR
+          lastModified: 2026-10-17T09:22:53Z
+          summary: "A self-hosted browser console for driving a coding-agent CLI that runs on the machine holding the code, for a small group of trusted operators. Built slice by slice against a written design."
+          tags:
+            - In Development
+            - AI Agents
+            - Self-Hosting
+            - Web
+
+    - name: Memory & Integration
+      projects:
+        - title: "MemoryKit"
+          link: https://github.com/The-Running-Dev/SubZeroDev.MemoryKit
+          lastModified: 2026-12-11T13:53:16Z
+          summary: "Durable, inspectable memory for applications and AI agents. One store keeps memories with identity, namespaces, a lifecycle and provenance in SQLite or managed Markdown, with Git history for revisions. It can be used embedded, from the command line, over HTTP and over MCP, with no database server or AI service required."
+          tags:
+            - Preview
+            - SQLite
+            - Markdown
+            - MCP
+            - Git
+            - CLI
+            - AI Agents
+            - Provenance
+
+        - title: "GitService"
+          link: https://github.com/The-Running-Dev/SubZeroDev.GitService
+          lastModified: 2026-10-17T09:22:06Z
+          summary: "A containerized service that gives agents and people controlled access to many Git repositories through one place, over MCP, an HTTP API and an operator console. The tool surface is the boundary: a client gets a fixed set of operations, each needing a named capability, and every action is audited."
+          tags:
+            - Preview
+            - MCP
+            - Git
+            - Docker
+            - Security
+            - AI Agents
+            - API
+
+        - title: "GitHub Plugin"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Plugins.GitHub
+          lastModified: 2026-12-16T12:41:23Z
+          summary: "A CLI-first GitHub integration plugin that turns repository data into provider-independent, versioned project models. It is the first plugin under the SubZeroDev plugin contract and the reference the others are scaffolded from."
+          tags:
+            - Preview
+            - Plugins
+            - GitHub
+            - CLI
+            - Contracts
+
+    - name: Developer Tools
+      projects:
+        - title: "Workspace"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Workspace
+          lastModified: 2026-12-16T14:30:41Z
+          summary: "Reusable PowerShell tooling that prepares a workstation for AI-assisted development with Codex and Claude Code, with published setup documentation, architecture flowcharts and operations guides for an optional local AI compute cluster."
+          tags:
+            - Preview
+            - PowerShell
+            - AI Agents
+            - Developer Tooling
+            - Documentation
+
+        - title: "Skills"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Skills
+          lastModified: 2026-11-07T17:10:50Z
+          summary: "Reusable agent skills for writing and publishing work. General workflows live in the repository and installation settings stay local; the journal skill turns conversation stories into blog posts in a chosen voice."
+          tags:
+            - Preview
+            - AI Agents
+            - Skills
+            - Writing
+
+- category: Platforms & Shared Libraries
+  subCategories:
+    - name: Platforms
+      projects:
+        - title: "Platform"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Platform
+          lastModified: 2026-12-20T17:44:00Z
+          summary: "The reusable application framework and hosting layer for SubZeroDev products: hosting, configuration, identity, authorization, tenancy, notifications, storage, events, observability and API and MCP conventions, implemented once and reused."
+          tags:
+            - Preview
+            - .NET
+            - Identity
+            - Hosting
+            - Architecture
+            - MCP
+
+    - name: Contracts & Libraries
+      projects:
+        - title: "Data"
+          link: https://github.com/The-Running-Dev/Data
+          lastModified: 2026-12-21T10:26:58Z
+          summary: "Publishes my CV, portfolio overview and project catalogue as JSON. The content is written as YAML, converted and checked against the same schemas the website uses, then published to GitHub Pages. Consuming sites fetch the JSON at runtime, so a content change needs no site rebuild, and a build that produces invalid data fails before anything is published."
+          tags:
+            - Released
+            - YAML
+            - JSON
+            - TypeScript
+            - Schema Validation
+            - GitHub Actions
+            - Content Publishing
+            - Data Contracts
+
+        - title: "Data.Json"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Data.Json
+          lastModified: 2026-10-17T09:21:49Z
+          summary: "A source-agnostic JSON loader for TypeScript, published as subzerodev-data-json. One call reads a named payload, and where it comes from (a bundled import, a file or an HTTP endpoint) and when it resolves (build time or runtime) are declared in configuration. Browser and server are co-equal consumers, and the package is read-only."
+          tags:
+            - Preview
+            - TypeScript
+            - npm
+            - JSON
+            - Data Loading
+            - Validation
+
+        - title: "ServiceContract"
+          link: https://github.com/The-Running-Dev/SubZeroDev.ServiceContract
+          lastModified: 2026-12-16T19:41:11Z
+          summary: "The versioned contract between SubZeroDev products that run as separate processes. It depends on nothing, so a Node product can consume it without depending on a .NET framework."
+          tags:
+            - Preview
+            - Contracts
+            - .NET
+            - TypeScript
+            - Versioning
+            - Architecture
+
+        - title: "PluginContract"
+          link: https://github.com/The-Running-Dev/SubZeroDev.PluginContract
+          lastModified: 2026-12-16T14:41:27Z
+          summary: "What a plugin is, what it must do at the process boundary and how to check that it does. Every plugin and the Automator depend on it, and it depends on nothing, so a plugin can pin a contract version."
+          tags:
+            - Preview
+            - Plugins
+            - Contracts
+            - Versioning
+            - Architecture
+
+        - title: "PluginKit"
+          link: https://github.com/AbsoluteZeroDev/SubZeroDev.PluginKit
+          lastModified: 2026-12-12T17:48:17Z
+          summary: "Reusable .NET packages for hosts and authors of PluginContract plugins: the contract model and JSON Schemas, passive discovery, package verification and process invocation for hosts, and a command-line surface and package builder for authors."
+          tags:
+            - Preview
+            - .NET
+            - NuGet
+            - Plugins
+            - JSON Schema
+            - Library
+
+    - name: Presentation
+      projects:
+        - title: "Platform.UI.Portfolio"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Platform.UI.Portfolio
+          lastModified: 2026-10-16T22:10:25Z
+          summary: "Validated, SSR-safe React and Vite components for portfolio, CV and projects pages, with deterministic projection from data to view models and an auditable static build and delivery process. A separate reusable package; the live portfolio site does not use it yet."
+          tags:
+            - Preview
+            - React
+            - Vite
+            - TypeScript
+            - SSR
+            - Agentic Engineering
+
+        - title: "Masthead"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Platform.UI.Masthead
+          lastModified: 2026-12-21T12:07:08Z
+          summary: "A general-purpose site masthead with injectable content and styles: a framework-free renderer, React bindings and a SubZeroDev preset in one package. Being implemented now."
+          tags:
+            - In Development
+            - React
+            - TypeScript
+            - Design System
+            - npm
+
+        - title: "LandingPage"
+          link: https://github.com/The-Running-Dev/SubZeroDev.Platform.UI.LandingPage
+          lastModified: 2026-12-16T20:12:09Z
+          summary: "A static landing-page toolkit for repositories: a README-driven home page, a changelog route, optional full CSS control and an auditable GitHub Pages deployment path."
+          tags:
+            - Preview
+            - npm
+            - CLI
+            - Static Sites
+            - GitHub Pages
+            - Documentation
+
+    - name: Distribution
+      projects:
+        - title: "Platform.Updater"
+          link: https://github.com/AbsoluteZeroDev/SubZeroDev.Platform.Updater
+          lastModified: 2026-12-14T20:36:47Z
+          summary: "UI-independent Windows x64 desktop updates for .NET 10, built on Velopack and public GitHub Releases. The host decides when to restart, preferences are stored atomically, and every installation needs explicit consent."
+          tags:
+            - Preview
+            - .NET
+            - Velopack
+            - Windows
+            - Auto Update
+            - GitHub Releases
+
+        - title: "Licensing"
+          link: https://github.com/AbsoluteZeroDev/SubZeroDev.Licensing.Server
+          lastModified: 2026-12-20T16:23:19Z
+          summary: "A self-hostable licensing authority for SubZeroDev desktop apps. The public repository holds the deployment definition for each release, with images pinned by digest, and the guide to running it yourself."
+          tags:
+            - Preview
+            - Licensing
+            - Self-Hosting
+            - Docker
+            - Security

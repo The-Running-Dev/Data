@@ -43,6 +43,15 @@ technologies:
           - Redis
           - Memcached
 
+      - name: Contracts & Messaging
+        subCategories:
+          - .NET 10
+          - NuGet
+          - JSON Schema
+          - Service Contracts
+          - MCP
+          - SSE
+
   - name: Frontend
     subCategories:
       - name: JavaScript
@@ -95,6 +104,21 @@ technologies:
 
       - name: VoltDB
 
+  - name: Desktop
+    subCategories:
+      - name: Windows
+        subCategories:
+          - WPF
+          - WinUI 3
+          - WebView2
+          - Electron
+          - MSI
+          - Velopack
+          - WinGet COM
+      - name: Cross Platform
+        subCategories:
+          - Uno
+
   - name: DevOps
     subCategories:
       - name: Docker
@@ -123,7 +147,21 @@ technologies:
           - CloudFormation
           - ARM Templates
           - Terraform
+          - OpenTofu
           - Bicep
+
+      - name: Self-Hosted Infrastructure
+        subCategories:
+          - Self-Hosted Runners
+          - Portainer
+          - Cloudflare Tunnel
+          - Gitea
+          - Uptime Kuma
+          - Hyper-V
+      - name: Acceptance Testing
+        subCategories:
+          - Reproducible Acceptance
+          - Fault Injection
 
       - name: Observability
         subCategories:
@@ -194,6 +232,30 @@ technologies:
           - SOLID
           - TDD
 
+      - name: Systems Design
+        subCategories:
+          - Deterministic Simulation
+          - State Versioning
+          - Replay
+          - Plugin and Process Boundaries
+          - Schema and Version Evolution
+
+  - name: AI & Developer Tooling
+    subCategories:
+      - name: Agentic Engineering
+        subCategories:
+          - Contract-Driven Development
+          - Agentic Workflows
+          - AI-Assisted Development
+          - Claude Code
+          - Codex
+      - name: Memory & Retrieval
+        subCategories:
+          - MCP
+          - Lexical Retrieval
+          - Provenance
+          - Local Inference Evaluation
+
   - name: Security
     subCategories:
       - name: AuthN/Z
@@ -201,6 +263,13 @@ technologies:
           - OAuth2 / OIDC
           - JWT
           - Azure AD (Entra ID)
+          - Keycloak
+
+      - name: Software Integrity
+        subCategories:
+          - Capability-Scoped Authorization
+          - Signed Artifacts
+          - Offline Licensing
 
   - name: Methodology
     subCategories:
@@ -213,7 +282,7 @@ technologies:
 projects:
   - category: Desktop
     icon: 🖥️
-    description: Windows desktop applications and utilities
+    description: Windows and cross-platform desktop applications, utilities and shell tools
     subCategories:
       - name: Windows
         description: Native Windows desktop applications
@@ -260,6 +329,59 @@ projects:
         description: Community contributions and open source projects
         projects: []
 
+  - category: Games & Simulation
+    icon: 🎮
+    description: Deterministic game systems, authoring tools and playable experiments
+    subCategories:
+      - name: Engines & Tooling
+        description: Engines and the tools that author content for them
+        projects: []
+      - name: Games
+        description: Playable games and prototypes
+        projects: []
+      - name: Content
+        description: Published campaign and game content
+        projects: []
+
+  - category: AI & Developer Tooling
+    icon: 🤖
+    description: Contract-driven engineering, memory, agent execution and development tooling
+    subCategories:
+      - name: Agentic Engineering
+        description: Workflows and tools for building software with coding agents
+        projects: []
+      - name: Memory & Integration
+        description: Persistent memory, repository access and integrations for agents
+        projects: []
+      - name: Developer Tools
+        description: Workstation setup and reusable agent skills
+        projects: []
+
+  - category: Platforms & Shared Libraries
+    icon: 🧩
+    description: Reusable application platforms, data contracts, plugin systems, presentation and release infrastructure
+    subCategories:
+      - name: Platforms
+        description: Shared hosting, identity and application framework
+        projects: []
+      - name: Contracts & Libraries
+        description: Versioned contracts, data loading and plugin libraries
+        projects: []
+      - name: Presentation
+        description: Reusable site and page components
+        projects: []
+      - name: Distribution
+        description: Updates and licensing for desktop applications
+        projects: []
+
+  - category: Business Intelligence
+    icon: 📊
+    description: Business intelligence interfaces and data analysis tooling
+    subCategories:
+      - name: Business Intelligence
+        description: Dashboards and analysis tools
+        projects: []
+
   - category: Infrastructure
     icon: ☁️
     description: Docker containerization, Kubernetes, CI/CD pipelines, cloud deployments (Azure, AWS), and automation solutions
@@ -281,17 +403,14 @@ stats:
   - number: 25+
     label: Technologies
 
-  - number: 50+
-    label: Projects Delivered
+  - number: 86
+    label: Catalogue Entries
 
   - number: 10+
     label: Languages & Frameworks
 
   - number: 3+
     label: Cloud Platforms
-
-  - number: 100+
-    label: CI/CD Automations
 
   - number: 7
     label: Leadership Roles
@@ -304,4 +423,4 @@ stats:
 
 seo:
   title: Welcome
-  description: Technical portfolio showcasing 20+ years of full-stack development, solution architecture, DevOps, cloud, and automation across .NET, TypeScript, React, Azure, AWS, and more.
+  description: Software architecture portfolio spanning 20+ years of full-stack development, application platforms, deterministic game systems, desktop applications, delivery automation and AI-assisted engineering across .NET, TypeScript, React, Azure, AWS and more.
