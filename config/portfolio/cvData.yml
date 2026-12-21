@@ -257,7 +257,7 @@ projects:
     tech: Docusaurus, React, TypeScript, YAML, JSON, GitHub Actions, Docker
     year: 2021 – 2026
 
-  - title: GodComplex - Consequences
+  - title: 'SubZeroDev.GameEngine (GodComplex: Consequences)'
     link: https://github.com/The-Running-Dev/SubZeroDev.GameEngine
     description: >-
       Deterministic story and simulation engine with versioned state, migrations, save and restore, and replay; the base for
@@ -265,7 +265,7 @@ projects:
     tech: TypeScript, Vitest, deterministic simulation, state versioning
     year: 2026
 
-  - title: SubZeroDev Platform
+  - title: SubZeroDev.Platform
     link: https://github.com/The-Running-Dev/SubZeroDev.Platform
     description: >-
       Reusable application framework and hosting layer: identity, authorization, tenancy, storage, events, observability and
@@ -273,7 +273,7 @@ projects:
     tech: .NET, service contracts, identity, MCP
     year: 2026
 
-  - title: AgentKit
+  - title: SubZeroDev.AgentKit
     link: https://github.com/The-Running-Dev/SubZeroDev.AgentKit
     description: >-
       Contract-driven workflow for building software with coding agents: brief, design, executable slices, independent
@@ -281,7 +281,7 @@ projects:
     tech: Agentic workflows, contract-driven design, Claude Code, Codex
     year: 2026
 
-  - title: MemoryKit
+  - title: SubZeroDev.MemoryKit
     link: https://github.com/The-Running-Dev/SubZeroDev.MemoryKit
     description: >-
       Durable, inspectable memory for applications and AI agents, held in SQLite or Markdown with Git history, reachable
@@ -289,7 +289,7 @@ projects:
     tech: SQLite, Markdown, Git, MCP, CLI
     year: 2026
 
-  - title: FileManager
+  - title: SubZeroDev.FileManager
     link: https://github.com/AbsoluteZeroDev/SubZeroDev.FileManager.Releases
     description: >-
       Windows-first file manager with desktop and browser clients backed by one authorized .NET host and shared
@@ -297,7 +297,7 @@ projects:
     tech: .NET 10, WinUI 3, React, service contracts
     year: 2026
 
-  - title: GitHub Automation, Runners and Acceptance
+  - title: SubZeroDev.GitHub, SubZeroDev.Runners and SubZeroDev.Automation
     link: https://github.com/The-Running-Dev/SubZeroDev.GitHub
     description: >-
       Declarative GitHub repository policy in OpenTofu, reusable CI/CD workflows, self-hosted runner pools, and Hyper-V
@@ -322,7 +322,7 @@ projects:
     tech: Docker, Nuke, GitHub Actions, CI/CD, PowerShell, .NET, Node.js
     year: 2025 – 2026
 
-  - title: DockerWatchDog
+  - title: SubZeroDev.DockerWatchDog
     link: https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog
     description: >-
       Keeps Docker Compose projects up to date on a schedule (pull, recreate changed projects, wait for health, prune), restarts
@@ -331,7 +331,7 @@ projects:
     tech: Docker, Node.js, TypeScript, NestJS, React, Monitoring, REST API
     year: 2025 – 2026
 
-  - title: Licensing and Desktop Distribution
+  - title: SubZeroDev.Licensing and SubZeroDev.Platform.Updater
     link: https://github.com/AbsoluteZeroDev/SubZeroDev.Licensing.Server
     description: >-
       Self-hosted licensing authority with ECDSA-signed activation evidence that applications verify offline, a .NET client
@@ -340,7 +340,7 @@ projects:
     tech: .NET 10, ECDSA, PostgreSQL, Docker, Velopack, GitHub Releases
     year: 2026
 
-  - title: WindowManager
+  - title: SubZeroDev.WindowManager
     link: https://github.com/The-Running-Dev/SubZeroDev.WindowManager
     description: >-
       Extensible Windows 11 desktop environment and shell, inspired by LiteStep: a plugin host with themes, layouts and
@@ -388,19 +388,25 @@ openSource:
     impact: Database deployment automation
     tech: SQL Server, Database Migration, .NET
 
+  - title: US Patent 9,262,545 B2
+    link: https://patents.google.com/patent/US9262545B2/en
+    description: Granted United States patent. The title, abstract and inventors are on the linked Google Patents page.
+    impact: Granted US patent
+    tech: Patent
+
 timelineProjectsTitle: 📈 Career Timeline & Key Projects
 timelineProjects:
   - period: 2023 - Present (SubZeroDev Era)
     focus: Platforms, Game Systems, Agentic Engineering, Delivery Automation
     projects:
       - Portfolio and Data (runtime-published CV and portfolio)
-      - GodComplex engine and Adventures (deterministic game systems)
-      - Platform, ServiceContract, PluginContract and PluginKit (application platform, cross-runtime plugins)
-      - WindowManager (extensible Windows desktop environment, in development) and Licensing
-      - Infra, Dashboard and Journal (private infrastructure and portfolio tooling; public technical writing)
-      - AgentKit and MemoryKit (agentic engineering tooling)
-      - FileManager, Cleaner, HotCorners and Media (Windows and cross-platform desktop)
-      - GitHub automation, Runners and Docker-BuildAgent (CI/CD)
+      - SubZeroDev.GameEngine (GodComplex) and SubZeroDev.Adventures (deterministic game systems)
+      - SubZeroDev.Platform, SubZeroDev.ServiceContract, SubZeroDev.PluginContract and SubZeroDev.PluginKit (application platform, cross-runtime plugins)
+      - SubZeroDev.WindowManager (extensible Windows desktop environment, in development) and SubZeroDev.Licensing
+      - SubZeroDev.Infra, SubZeroDev.Dashboard and SubZeroDev.Journal (private infrastructure and portfolio tooling; public technical writing)
+      - SubZeroDev.AgentKit and SubZeroDev.MemoryKit (agentic engineering tooling)
+      - SubZeroDev.FileManager, SubZeroDev.Cleaner, SubZeroDev.HotCorners and SubZeroDev.Media (Windows and cross-platform desktop)
+      - SubZeroDev.GitHub, SubZeroDev.Runners, SubZeroDev.Automation and Docker-BuildAgent (CI/CD)
 
   - period: 2019 – 2022 (Derivco Sports Era)
     focus: Enterprise Development, Trading Systems, Division Standards & CI/CD at Scale

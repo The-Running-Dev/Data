@@ -15,7 +15,7 @@
             - File Management
             - CRC32
 
-        - title: "FileManager"
+        - title: "SubZeroDev.FileManager"
           link: https://github.com/AbsoluteZeroDev/SubZeroDev.FileManager.Releases
           lastModified: 2026-12-19T13:50:37Z
           summary: "A Windows-first file manager with desktop and browser clients backed by one authorized .NET host and shared file-operation contracts. Preview installers are published on the Releases page; the source is private."
@@ -27,7 +27,7 @@
             - Windows
             - Desktop
 
-        - title: "Cleaner"
+        - title: "SubZeroDev.Cleaner"
           link: https://github.com/AbsoluteZeroDev/SubZeroDev.Cleaner.Releases
           lastModified: 2026-12-16T17:33:50Z
           summary: "A Windows disk cleanup and review utility with plugin-based coverage, where nothing is removed without the user's approval. Preview installers are published on the Releases page; the source is private."
@@ -38,7 +38,7 @@
             - Plugins
             - Utility
 
-        - title: "HotCorners"
+        - title: "SubZeroDev.HotCorners"
           link: https://github.com/The-Running-Dev/SubZeroDev.HotCorners.Releases
           lastModified: 2026-12-16T11:28:16Z
           summary: "A Windows tray utility that runs configured actions when the pointer dwells in a screen corner. Preview installers are published on the Releases page; the source is private."
@@ -50,7 +50,7 @@
             - Utility
             - Automation
 
-        - title: "Media"
+        - title: "SubZeroDev.Media"
           link: https://github.com/The-Running-Dev/SubZeroDev.Media.Releases
           lastModified: 2026-12-14T20:29:22Z
           summary: "A cross-platform photo and media browser with bundled codecs and plugins, plus a background agent that exposes API, MCP and web surfaces. Preview builds are published on the Releases page; the source is private."
@@ -62,7 +62,7 @@
             - Desktop
             - Cross Platform
 
-        - title: "WindowManager"
+        - title: "SubZeroDev.WindowManager"
           link: https://github.com/The-Running-Dev/SubZeroDev.WindowManager
           lastModified: 2026-12-18T09:44:01Z
           summary: "An extensible Windows 11 desktop environment and shell, inspired by LiteStep but not a copy of it. A small host runs most features as plugins on a published SDK, and appearance is set by themes, layouts, palettes and asset packs. It starts alongside Explorer and can replace it as the signed-in shell: shell registration records the previous setting and restores it, and installation, upgrade and recovery are managed by the app. Installs and behaviour are qualified in disposable Windows virtual machines. It is under active development: several real-shell acceptance gates are still open, so it is not production-ready and Explorer replacement is not claimed to be complete."
@@ -76,7 +76,7 @@
             - Desktop
             - Explorer Replacement
 
-        - title: "WinGet"
+        - title: "SubZeroDev.WinGet"
           link: https://github.com/The-Running-Dev/SubZeroDev.WinGet
           lastModified: 2026-12-19T09:39:45Z
           summary: "A C# client library for the WinGet COM API, the same in-process API winget.exe is built on. It searches, installs, upgrades, uninstalls, downloads and repairs packages without parsing console output, and exposes no COM or WinRT types in its public surface."
@@ -180,7 +180,7 @@
         - title: "Portfolio"
           link: https://portfolio.subzerodev.com/
           lastModified: 2026-12-21T11:19:36Z
-          summary: "My portfolio and CV site, and a case study in how my development method changed. It began in 2021 as a hand-maintained Markdown catalogue, became a Docusaurus and React web app in 2025 with AI help on individual tasks, and was then rebuilt around written contracts with agentic development, independent review and automated acceptance. Content and presentation are published separately: the Data project serves the CV, overview and project data as JSON that the site fetches at runtime and validates against schemas, so a content change goes live without rebuilding the site. The site ships as a container at portfolio.subzerodev.com. The reusable renderer, Platform.UI.Portfolio, is a separate project that the live site does not use yet. The source repository is private."
+          summary: "My portfolio and CV site, and a case study in how my development method changed. It began in 2021 as a hand-maintained Markdown catalogue, became a Docusaurus and React web app in 2025 with AI help on individual tasks, and was then rebuilt around written contracts with agentic development, independent review and automated acceptance. Content and presentation are published separately: the Data project serves the CV, overview and project data as JSON that the site fetches at runtime and validates against schemas, so a content change goes live without rebuilding the site. The site ships as a container at portfolio.subzerodev.com. The reusable renderer, SubZeroDev.Platform.UI.Portfolio, is a separate project that the live site does not use yet. The source repository is private."
           tags:
             - Released
             - React
@@ -431,7 +431,7 @@
           - Microservices
           - Demo
 
-      - title: "BibleStudy"
+      - title: "SubZeroDev.BibleStudy"
         link: https://github.com/The-Running-Dev/SubZeroDev.BibleStudy
         lastModified: 2026-12-12T12:22:05Z
         summary: "A study app for a small group, installable on phones as a PWA: shared narrated reading, questions during the week, and solo study. A TypeScript server on Node.js with PostgreSQL, run in Docker."
@@ -488,7 +488,7 @@
             - Automation
             - Package Management
 
-        - title: "PSGenerator"
+        - title: "SubZeroDev.PSGenerator"
           link: https://github.com/The-Running-Dev/SubZeroDev.PSGenerator
           lastModified: 2026-12-16T14:42:31Z
           summary: "Generates a PowerShell module from a container image and a description of the commands it should expose, so users run Invoke-Thing -Message hello instead of remembering a docker run line. Version 1 of the generator, the container packaging contract and the documentation is complete; the first published package is still pending."
@@ -559,7 +559,7 @@
             - DevOps
             - Governance
 
-        - title: "Runners"
+        - title: "SubZeroDev.Runners"
           link: https://github.com/The-Running-Dev/SubZeroDev.Runners
           lastModified: 2026-12-09T18:37:17Z
           summary: "Self-hosted GitHub Actions runners on a Windows PC with Docker Desktop, shared by SubZeroDev projects. GitHub keeps triggers, logs, checks, secrets and artifacts; the jobs execute here. A Windows runner runs natively and Linux runners run as containers on Docker-BuildAgent, with configurable slot counts. This describes the current single-host setup, not a completed migration."
@@ -571,7 +571,7 @@
             - Windows
             - CI/CD
 
-        - title: "Automation"
+        - title: "SubZeroDev.Automation"
           link: https://github.com/The-Running-Dev/SubZeroDev.Automation
           lastModified: 2026-12-21T00:29:11Z
           summary: "Install, launch and uninstall acceptance tests for Windows apps in a disposable Hyper-V VM. One shared runner restores a checkpointed VM, runs each step under the configured guest accounts and collects the results. The repository also holds shared release tooling for setting up signing keys."
@@ -692,6 +692,13 @@
             - Open Source
             - Migration
 
+        - title: "US Patent 9,262,545 B2"
+          link: https://patents.google.com/patent/US9262545B2/en
+          summary: "Granted United States patent. The title, abstract and inventors are on the linked Google Patents page."
+          tags:
+            - Patent
+            - Open Source
+
 - category: Business Intelligence
   subCategories:
     - name: Business Intelligence
@@ -773,7 +780,7 @@
             - Build Tools
             - DevOps
 
-        - title: "DockerWatchDog"
+        - title: "SubZeroDev.DockerWatchDog"
           link: https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog
           lastModified: 2026-12-12T16:22:43Z
           summary: "Keeps the Docker Compose projects on a host up to date and healthy. On a schedule it pulls images, recreates changed projects, waits for health and prunes unused images. It watches Docker events, restarts containers that turn unhealthy, and restarts their dependents once they recover. It also provides a web UI, an API, Uptime Kuma webhooks and Discord notifications. It is one Node.js process (a NestJS API serving a React UI), published as a container image. It restarts and recreates containers; it does not claim rollback of a failed update."
@@ -837,7 +844,7 @@
   subCategories:
     - name: Engines & Tooling
       projects:
-        - title: "GodComplex: Consequences"
+        - title: "SubZeroDev.GameEngine (GodComplex: Consequences)"
           link: https://github.com/The-Running-Dev/SubZeroDev.GameEngine
           lastModified: 2026-12-21T11:15:41Z
           summary: "A deterministic TypeScript engine for interactive rules, decisions and consequences, so mechanics are built once and reused across games. It provides a story and world graph, a simulation runtime, versioned state with migrations, save and restore, and replay, with specs, a campaign export format and a Vitest suite. Releases are tagged, currently v0.19.5."
@@ -850,7 +857,7 @@
             - Replay
             - Vitest
 
-        - title: "Studio"
+        - title: "SubZeroDev.Studio"
           link: https://github.com/The-Running-Dev/SubZeroDev.Studio
           lastModified: 2026-12-17T10:05:00Z
           summary: "Content tooling for GodComplex campaigns: a visual editor, balancing tools and an AI authoring assistant. Desktop releases are published on GitHub and the app checks for a newer release each time it starts."
@@ -864,7 +871,7 @@
 
     - name: Games
       projects:
-        - title: "Adventures"
+        - title: "SubZeroDev.Adventures"
           link: https://adventures.subzerodev.com/
           lastModified: 2026-12-21T11:55:16Z
           summary: "A deployed browser application for playing deterministic story campaigns, with offline play and saves. It is a player, not the engine: it consumes the GodComplex engine (a separate TypeScript library with versioned state, migrations and replay) and campaign content that is published separately and fetched at runtime. The source repository is github.com/The-Running-Dev/SubZeroDev.Adventures."
@@ -876,7 +883,7 @@
             - Deterministic Simulation
             - Offline Play
 
-        - title: "Hollow Moon"
+        - title: "SubZeroDev.HollowMoon"
           link: https://github.com/The-Running-Dev/SubZeroDev.HollowMoon.Releases/releases/latest
           lastModified: 2026-12-14T21:47:44Z
           summary: "A gothic action-adventure game with browser-based gameplay and a Windows desktop edition that hosts the game in WPF and WebView2. It keeps a persistent campaign and saves, and ships through public Windows releases as an installer, an MSI and a portable build, with an update feed for application updates. Recent releases (currently 0.1.5, preview) added painted monsters and weightier combat, and animation, movement, combat and graphics keep improving. Licensing is on hold, so everything is available without activation. The source is private, and no public browser address is listed yet."
@@ -913,7 +920,7 @@
             - Replay
             - Agentic Engineering
 
-        - title: "Sun Trap"
+        - title: "SubZeroDev.SunTrap"
           link: https://github.com/The-Running-Dev/SubZeroDev.SunTrap
           lastModified: 2026-12-16T14:41:48Z
           summary: "A satirical resort-management simulation, currently design and implementation planning only. Nothing is built or played yet; the MVP exists to find out which parts of the design are wrong."
@@ -923,7 +930,7 @@
             - Simulation
             - Design
 
-        - title: "Life in the Fast Lane"
+        - title: "SubZeroDev.GameOfLife (Life in the Fast Lane)"
           link: https://github.com/The-Running-Dev/SubZeroDev.GameOfLife
           lastModified: 2026-12-16T17:06:54Z
           summary: "The game specs for a satirical weekly life simulation, written as the flagship simulation game for the GodComplex engine. Specs only; no playable version yet."
@@ -936,7 +943,7 @@
 
     - name: Content
       projects:
-        - title: "Adventures.Content"
+        - title: "SubZeroDev.Adventures.Content"
           link: https://github.com/The-Running-Dev/SubZeroDev.Adventures.Content
           lastModified: 2026-11-26T19:54:12Z
           summary: "The published home of the campaign JSON that Adventures fetches at runtime, so campaign content can ship without redeploying the player. In progress."
@@ -951,7 +958,7 @@
   subCategories:
     - name: Agentic Engineering
       projects:
-        - title: "AgentKit"
+        - title: "SubZeroDev.AgentKit"
           link: https://github.com/The-Running-Dev/SubZeroDev.AgentKit
           lastModified: 2026-12-19T09:19:31Z
           summary: "A contract-driven workflow for building software with coding agents. You design and the agent builds: interviews and briefs pin down the problem, the design phase writes the architecture and contract, planning cuts it into slices, and implementation, independent review and test evidence follow. Shared binding rules keep every repository that uses the kit consistent."
@@ -964,7 +971,7 @@
             - Claude Code
             - Codex
 
-        - title: "SkyNetHR"
+        - title: "SubZeroDev.SkyNetHR"
           link: https://github.com/The-Running-Dev/SubZeroDev.SkyNetHR
           lastModified: 2026-10-17T09:22:53Z
           summary: "A self-hosted browser console for driving a coding-agent CLI that runs on the machine holding the code, for a small group of trusted operators. Built slice by slice against a written design."
@@ -976,7 +983,7 @@
 
     - name: Memory & Integration
       projects:
-        - title: "MemoryKit"
+        - title: "SubZeroDev.MemoryKit"
           link: https://github.com/The-Running-Dev/SubZeroDev.MemoryKit
           lastModified: 2026-12-11T13:53:16Z
           summary: "Durable, inspectable memory for applications and AI agents. One store keeps memories with identity, namespaces, a lifecycle and provenance in SQLite or managed Markdown, with Git history for revisions. It can be used embedded, from the command line, over HTTP and over MCP, with no database server or AI service required."
@@ -990,7 +997,7 @@
             - AI Agents
             - Provenance
 
-        - title: "GitService"
+        - title: "SubZeroDev.GitService"
           link: https://github.com/The-Running-Dev/SubZeroDev.GitService
           lastModified: 2026-10-17T09:22:06Z
           summary: "A containerized service that gives agents and people controlled access to many Git repositories through one place, over MCP, an HTTP API and an operator console. The tool surface is the boundary: a client gets a fixed set of operations, each needing a named capability, and every action is audited."
@@ -1003,7 +1010,7 @@
             - AI Agents
             - API
 
-        - title: "GitHub Plugin"
+        - title: "SubZeroDev.Plugins.GitHub"
           link: https://github.com/The-Running-Dev/SubZeroDev.Plugins.GitHub
           lastModified: 2026-12-16T12:41:23Z
           summary: "A CLI-first GitHub integration plugin that turns repository data into provider-independent, versioned project models. It is the first plugin under the SubZeroDev plugin contract and the reference the others are scaffolded from."
@@ -1016,7 +1023,7 @@
 
     - name: Developer Tools
       projects:
-        - title: "Workspace"
+        - title: "SubZeroDev.Workspace"
           link: https://github.com/The-Running-Dev/SubZeroDev.Workspace
           lastModified: 2026-12-16T14:30:41Z
           summary: "Reusable PowerShell tooling that prepares a workstation for AI-assisted development with Codex and Claude Code, with published setup documentation, architecture flowcharts and operations guides for an optional local AI compute cluster."
@@ -1027,7 +1034,7 @@
             - Developer Tooling
             - Documentation
 
-        - title: "Skills"
+        - title: "SubZeroDev.Skills"
           link: https://github.com/The-Running-Dev/SubZeroDev.Skills
           lastModified: 2026-11-07T17:10:50Z
           summary: "Reusable agent skills for writing and publishing work. General workflows live in the repository and installation settings stay local; the journal skill turns conversation stories into blog posts in a chosen voice."
@@ -1041,7 +1048,7 @@
   subCategories:
     - name: Platforms
       projects:
-        - title: "Platform"
+        - title: "SubZeroDev.Platform"
           link: https://github.com/The-Running-Dev/SubZeroDev.Platform
           lastModified: 2026-12-20T17:44:00Z
           summary: "The reusable application framework and hosting layer for SubZeroDev products: hosting, configuration, identity, authorization, tenancy, notifications, storage, events, observability and API and MCP conventions, implemented once and reused."
@@ -1069,7 +1076,7 @@
             - Content Publishing
             - Data Contracts
 
-        - title: "Data.Json"
+        - title: "SubZeroDev.Data.Json"
           link: https://github.com/The-Running-Dev/SubZeroDev.Data.Json
           lastModified: 2026-10-17T09:21:49Z
           summary: "A source-agnostic JSON loader for TypeScript, published as subzerodev-data-json. One call reads a named payload, and where it comes from (a bundled import, a file or an HTTP endpoint) and when it resolves (build time or runtime) are declared in configuration. Browser and server are co-equal consumers, and the package is read-only."
@@ -1081,7 +1088,7 @@
             - Data Loading
             - Validation
 
-        - title: "ServiceContract"
+        - title: "SubZeroDev.ServiceContract"
           link: https://github.com/The-Running-Dev/SubZeroDev.ServiceContract
           lastModified: 2026-12-16T19:41:11Z
           summary: "The versioned contract between SubZeroDev products that run as separate processes. It depends on nothing, so a Node product can consume it without depending on a .NET framework. Two boundaries live in it today: the Game Engine's session operations, generated from a single authored table and checked against the engine on every build, and the campaign documents that Adventures fetches at runtime. A public npm release is not published yet."
@@ -1093,7 +1100,7 @@
             - Versioning
             - Architecture
 
-        - title: "PluginContract"
+        - title: "SubZeroDev.PluginContract"
           link: https://github.com/The-Running-Dev/SubZeroDev.PluginContract
           lastModified: 2026-12-16T14:41:27Z
           summary: "The language-neutral contract for plugins: what a plugin is, what it must do at the process boundary, and how to check that it does. It holds normative JSON Schemas (manifest, result envelope, package descriptor), the app-extension profile, CLI conventions, a conformance suite and shared test corpora that every host implementation passes. Hosts and plugins depend on it, and it depends on nothing, so a plugin can pin a contract version. PluginKit is the reference implementation in .NET and Node.js."
@@ -1106,7 +1113,7 @@
             - Conformance
             - Architecture
 
-        - title: "PluginKit"
+        - title: "SubZeroDev.PluginKit"
           link: https://github.com/AbsoluteZeroDev/SubZeroDev.PluginKit
           lastModified: 2026-12-12T17:48:17Z
           summary: "Cross-runtime plugin hosting and authoring for the SubZeroDev plugin contract, in .NET and in Node.js. It ships as NuGet packages for .NET 10 and a published npm package for Node 22, in TypeScript, released from the same tag. Hosts and plugin authors in either runtime share one plugin contract model and JSON Schemas, and hosts in .NET and Node can share one plugin store under a store lock. It covers passive plugin discovery, package integrity verification (checked bytes and identity), immutable installs with an atomic lock, a full lifecycle from discovery to deactivation, and process isolation with one schema-valid envelope per invocation. Lifecycle tests run across platforms."
@@ -1126,7 +1133,7 @@
 
     - name: Presentation
       projects:
-        - title: "Platform.UI.Portfolio"
+        - title: "SubZeroDev.Platform.UI.Portfolio"
           link: https://github.com/The-Running-Dev/SubZeroDev.Platform.UI.Portfolio
           lastModified: 2026-10-16T22:10:25Z
           summary: "Validated, SSR-safe React and Vite components for portfolio, CV and projects pages, with deterministic projection from data to view models and an auditable static build and delivery process. A separate reusable package; the live portfolio site does not use it yet."
@@ -1138,7 +1145,7 @@
             - SSR
             - Agentic Engineering
 
-        - title: "Masthead"
+        - title: "SubZeroDev.Platform.UI.Masthead"
           link: https://github.com/The-Running-Dev/SubZeroDev.Platform.UI.Masthead
           lastModified: 2026-12-21T12:07:08Z
           summary: "A general-purpose site masthead with injectable content and styles: a framework-free renderer, React bindings and a SubZeroDev preset in one package. Being implemented now."
@@ -1149,7 +1156,7 @@
             - Design System
             - npm
 
-        - title: "Journal"
+        - title: "SubZeroDev.Journal"
           link: https://blog.subzerodev.com/
           lastModified: 2026-12-20T19:20:34Z
           summary: "A publishing project and a body of technical writing, at blog.subzerodev.com. It holds technical articles, architectural retrospectives, project documentation and narratives, with searchable content, Chronicles (curated reading paths), topics, full-screen diagrams and automated publishing, including an MCP tool for deterministic authoring steps. The writing includes the Throwback Thursdays retrospectives on earlier engineering exercises that are also referenced in the CV. Source: github.com/The-Running-Dev/SubZeroDev.Journal."
@@ -1175,7 +1182,7 @@
             - Exercise
             - Interview
 
-        - title: "LandingPage"
+        - title: "SubZeroDev.Platform.UI.LandingPage"
           link: https://github.com/The-Running-Dev/SubZeroDev.Platform.UI.LandingPage
           lastModified: 2026-12-16T20:12:09Z
           summary: "A static landing-page toolkit for repositories: a README-driven home page, a changelog route, optional full CSS control and an auditable GitHub Pages deployment path."
@@ -1189,7 +1196,7 @@
 
     - name: Distribution
       projects:
-        - title: "Platform.Updater"
+        - title: "SubZeroDev.Platform.Updater"
           link: https://github.com/AbsoluteZeroDev/SubZeroDev.Platform.Updater
           lastModified: 2026-12-14T20:36:47Z
           summary: "UI-independent Windows x64 desktop updates for .NET 10, built on Velopack and public GitHub Releases. The host decides when to restart, preferences are stored atomically, and every installation needs explicit consent."
@@ -1201,7 +1208,7 @@
             - Auto Update
             - GitHub Releases
 
-        - title: "Licensing"
+        - title: "SubZeroDev.Licensing"
           link: https://github.com/AbsoluteZeroDev/SubZeroDev.Licensing.Server
           lastModified: 2026-12-20T16:23:19Z
           summary: "A self-hosted licensing authority for desktop applications. The server issues and verifies licenses with ECDSA-signed activation evidence: an application activates a machine once, online, keeps the signed evidence, and verifies it offline on every start against a public verification key built into the application. A .NET client package and an operator command-line tool handle integration and administration, with PostgreSQL for storage, optional OpenID sign-in for operators and documented backup, restore and upgrade. Each release is a tag whose deployment definition pins its images by digest. Servers are enrolled once with a purchase key and then run offline. The public repository holds the deployment definition, terms and operator guide. First-party apps do not enforce it yet: Hollow Moon licensing is on hold."
