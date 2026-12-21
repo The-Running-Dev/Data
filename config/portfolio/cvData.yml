@@ -388,6 +388,12 @@ openSource:
     impact: Database deployment automation
     tech: SQL Server, Database Migration, .NET
 
+  - title: US Patent 9,262,545 B2
+    link: https://patents.google.com/patent/US9262545B2/en
+    description: Granted United States patent. The title, abstract and inventors are on the linked Google Patents page.
+    impact: Granted US patent
+    tech: Patent
+
 timelineProjectsTitle: 📈 Career Timeline & Key Projects
 timelineProjects:
   - period: 2023 - Present (SubZeroDev Era)

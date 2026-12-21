@@ -692,6 +692,13 @@
             - Open Source
             - Migration
 
+        - title: "US Patent 9,262,545 B2"
+          link: https://patents.google.com/patent/US9262545B2/en
+          summary: "Granted United States patent. The title, abstract and inventors are on the linked Google Patents page."
+          tags:
+            - Patent
+            - Open Source
+
 - category: Business Intelligence
   subCategories:
     - name: Business Intelligence
