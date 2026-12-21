@@ -257,7 +257,7 @@ projects:
     tech: Docusaurus, React, TypeScript, YAML, JSON, GitHub Actions, Docker
     year: 2021 – 2026
 
-  - title: GodComplex - Consequences
+  - title: 'GodComplex: Consequences'
     link: https://github.com/The-Running-Dev/SubZeroDev.GameEngine
     description: >-
       Deterministic story and simulation engine with versioned state, migrations, save and restore, and replay; the base for
@@ -265,7 +265,7 @@ projects:
     tech: TypeScript, Vitest, deterministic simulation, state versioning
     year: 2026
 
-  - title: SubZeroDev Platform
+  - title: Platform
     link: https://github.com/The-Running-Dev/SubZeroDev.Platform
     description: >-
       Reusable application framework and hosting layer: identity, authorization, tenancy, storage, events, observability and
@@ -297,7 +297,7 @@ projects:
     tech: .NET 10, WinUI 3, React, service contracts
     year: 2026
 
-  - title: GitHub Automation, Runners and Acceptance
+  - title: GitHub Governance, Runners and Acceptance Automation
     link: https://github.com/The-Running-Dev/SubZeroDev.GitHub
     description: >-
       Declarative GitHub repository policy in OpenTofu, reusable CI/CD workflows, self-hosted runner pools, and Hyper-V
@@ -331,7 +331,7 @@ projects:
     tech: Docker, Node.js, TypeScript, NestJS, React, Monitoring, REST API
     year: 2025 – 2026
 
-  - title: Licensing and Desktop Distribution
+  - title: Licensing and Platform.Updater
     link: https://github.com/AbsoluteZeroDev/SubZeroDev.Licensing.Server
     description: >-
       Self-hosted licensing authority with ECDSA-signed activation evidence that applications verify offline, a .NET client
@@ -400,7 +400,7 @@ timelineProjects:
       - Infra, Dashboard and Journal (private infrastructure and portfolio tooling; public technical writing)
       - AgentKit and MemoryKit (agentic engineering tooling)
       - FileManager, Cleaner, HotCorners and Media (Windows and cross-platform desktop)
-      - GitHub automation, Runners and Docker-BuildAgent (CI/CD)
+      - GitHub Governance, Runners, Acceptance Automation and Docker-BuildAgent (CI/CD)
 
   - period: 2019 – 2022 (Derivco Sports Era)
     focus: Enterprise Development, Trading Systems, Division Standards & CI/CD at Scale

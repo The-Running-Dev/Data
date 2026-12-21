@@ -546,7 +546,7 @@
             - DevOps
             - Reusable Workflows
 
-        - title: "SubZeroDev.GitHub"
+        - title: "GitHub Governance"
           link: https://github.com/The-Running-Dev/SubZeroDev.GitHub
           lastModified: 2026-12-20T17:44:36Z
           summary: "Centralized GitHub repository governance for The-Running-Dev and the AbsoluteZeroDev organization, defined in OpenTofu. Managed repositories get a standard set of settings and a Main ruleset, with per-repository definitions for differences and a recorded list of exclusions. A new project is created with one command, plan guards check changes before they are applied, and each part is documented on a published site."
@@ -571,7 +571,7 @@
             - Windows
             - CI/CD
 
-        - title: "Automation"
+        - title: "Acceptance Automation"
           link: https://github.com/The-Running-Dev/SubZeroDev.Automation
           lastModified: 2026-12-21T00:29:11Z
           summary: "Install, launch and uninstall acceptance tests for Windows apps in a disposable Hyper-V VM. One shared runner restores a checkpointed VM, runs each step under the configured guest accounts and collects the results. The repository also holds shared release tooling for setting up signing keys."
@@ -710,7 +710,7 @@
             - Web Interface
             - Analytics
 
-        - title: "SubZeroDev.Dashboard"
+        - title: "Dashboard"
           lastModified: 2026-12-11T12:37:06Z
           summary: "A private engineering portfolio intelligence app that restores each project's purpose, state, dependencies and next useful action. It tracks explicit purpose and goals, builds immutable assessment snapshots and interactive dependency graphs, and collects evidence from repositories and curated documents. A nightly, PostgreSQL-backed worker refreshes that evidence and assessments and produces a morning brief in which every suggestion shows its source and rationale. Access is limited to an allowlisted owner through OpenID sign-in. The source repository and the application are private; there is no public link."
           tags:
@@ -818,7 +818,7 @@
             - Automation
             - Setup Scripts
 
-        - title: "SubZeroDev.Infra"
+        - title: "Infra"
           lastModified: 2026-12-18T11:46:44Z
           summary: "Declarative infrastructure for SubZeroDev services, defined in OpenTofu and kept reproducible: service deployment and lifecycle through Portainer, Cloudflare Tunnel and Access, and GitHub integration. Application repositories hold only a narrow dispatch token for shipping their own image, while the deploy itself runs here, which keeps credentials out of every app repository. Operational security work includes host exposure audits, per-project network separation, signing-key tooling and a host firewall plan. The source repository is private and this entry deliberately describes the approach, not the topology."
           tags:
@@ -1003,7 +1003,7 @@
             - AI Agents
             - API
 
-        - title: "GitHub Plugin"
+        - title: "Plugins.GitHub"
           link: https://github.com/The-Running-Dev/SubZeroDev.Plugins.GitHub
           lastModified: 2026-12-16T12:41:23Z
           summary: "A CLI-first GitHub integration plugin that turns repository data into provider-independent, versioned project models. It is the first plugin under the SubZeroDev plugin contract and the reference the others are scaffolded from."
@@ -1138,7 +1138,7 @@
             - SSR
             - Agentic Engineering
 
-        - title: "Masthead"
+        - title: "Platform.UI.Masthead"
           link: https://github.com/The-Running-Dev/SubZeroDev.Platform.UI.Masthead
           lastModified: 2026-12-21T12:07:08Z
           summary: "A general-purpose site masthead with injectable content and styles: a framework-free renderer, React bindings and a SubZeroDev preset in one package. Being implemented now."
@@ -1175,7 +1175,7 @@
             - Exercise
             - Interview
 
-        - title: "LandingPage"
+        - title: "Platform.UI.LandingPage"
           link: https://github.com/The-Running-Dev/SubZeroDev.Platform.UI.LandingPage
           lastModified: 2026-12-16T20:12:09Z
           summary: "A static landing-page toolkit for repositories: a README-driven home page, a changelog route, optional full CSS control and an auditable GitHub Pages deployment path."
