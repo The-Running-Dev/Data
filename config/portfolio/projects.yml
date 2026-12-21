@@ -869,7 +869,7 @@
           lastModified: 2026-12-21T11:55:16Z
           summary: "A deployed browser application for playing deterministic story campaigns, with offline play and saves. It is a player, not the engine: it consumes the GodComplex engine (a separate TypeScript library with versioned state, migrations and replay) and campaign content that is published separately and fetched at runtime. The source repository is github.com/The-Running-Dev/SubZeroDev.Adventures."
           tags:
-            - Preview
+            - Released
             - Game
             - TypeScript
             - Web
