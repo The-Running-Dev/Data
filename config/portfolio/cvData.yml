@@ -1,5 +1,5 @@
 header:
-  title: Software Architect | Solution Architecture | Technical Leadership | OSS
+  title: Founder & Principal Software Architect | Hands-On Engineering | Technical Leadership | Platform & DevOps
   email: contact.mbowp@aleeas.com
   phone: Available Remote / International
   links:
@@ -11,14 +11,15 @@ header:
 about:
   title: '🧠 About Me'
   body: >
-    Entrepreneurial software architect and founder with 20 years of experience
-    launching and scaling digital products, building high-performing teams, and
-    delivering transformative solutions for SMEs and startups. Founder of SubZeroDev,
-    a consultancy and product studio blending technical innovation with business
-    impact. Proven at bridging the gap between vision and execution—reducing costs,
-    accelerating delivery, and creating sustainable platforms for growth. Active
-    open-source contributor and mentor who thrives on turning complex problems
-    into practical, elegant solutions.
+    Software architect, hands-on engineer and technical leader with over 20 years of
+    experience designing, modernizing and delivering software systems across startups,
+    SMEs and enterprise environments. Founder of SubZeroDev, an independent software
+    consultancy and product studio focused on software architecture, implementation,
+    engineering quality, developer productivity and delivery automation. Recent
+    independent development includes an interconnected ecosystem of application
+    platforms, deterministic game systems, desktop applications, AI-assisted
+    engineering tools and self-hosted infrastructure. Active open-source contributor
+    and mentor who thrives on turning complex problems into practical, elegant solutions.
 
 badges:
   - alt: C#
@@ -46,9 +47,10 @@ badges:
 
 chips:
   - Founder
-  - Principal Architect
+  - Principal Software Architect
   - Technical Lead
-  - DevOps Automator
+  - Platform & DevOps Architect
+  - Agentic Engineering
   - Open-Source Contributor
   - Package Maintainer
   - Technical Mentor
@@ -57,23 +59,41 @@ chips:
 timelineTitle: 💼 Professional Experience
 roles:
   - company: SubZeroDev
-    title: CEO & Founder
+    title: Founder & Principal Software Architect
     period: 2023 - Present
     location: Remote / International
     icon: faRocket
     website: https://subzerodev.com
     summary: >-
-      Founder and principal software architect delivering end-to-end system design, implementation, and automation as a solo
-      consultant for small businesses; focused on high-quality, maintainable, and salable solutions.
+      Founder and principal software architect of an independent consultancy and product studio, delivering end-to-end system
+      design, implementation and automation. Recent independent work covers application platforms, deterministic game
+      systems, desktop applications, agentic engineering tooling and self-hosted delivery infrastructure.
     achievements:
       - Owned technical delivery end-to-end: architecture, implementation, deployment, and long-term maintainability
-      - Designed, developed, and maintained web applications using Node.js, Docker, and .NET WebAPI
-      - Implemented DevOps automation using GitHub Workflows, PowerShell, Bash, and Docker
+      - Designed and implemented a modular application platform with identity, versioned service contracts, reusable UI, and
+        independently deployable content and services
+      - >-
+        Developed Windows desktop applications and the shared infrastructure behind them, including a cross-runtime (.NET and Node.js)
+        plugin kit with package verification and process isolation, signed updates, and a self-hosted licensing authority with
+        signed activation evidence that verifies offline
+      - Building WindowManager, an extensible Windows 11 desktop environment and shell inspired by LiteStep, with plugins,
+        themes and layouts; installs and shell lifecycle are qualified in disposable virtual machines, and qualification is
+        still in progress
+      - Architected a deterministic game and simulation engine with versioned state, migrations, save and restore, and
+        replay; applied it to a browser game, authoring tools and content publishing
+      - Developed a contract-driven agentic engineering workflow (brief, design, executable slices, bounded implementation,
+        independent review, test evidence and acceptance gates), with supporting tools and local-inference experiments
+      - Built reusable CI/CD, GitHub repository governance, self-hosted runner infrastructure and declarative service
+        deployment (OpenTofu, Portainer, Cloudflare) using PowerShell, Bash and containers
+      - Built a private engineering-portfolio dashboard (PostgreSQL, immutable assessment snapshots, dependency graphs and
+        a nightly morning brief) and the Journal, a public technical blog at blog.subzerodev.com
+      - Built reproducible install, launch and uninstall acceptance tests for Windows applications in disposable Hyper-V
+        virtual machines
       - Assisted clients in optimizing and modernizing digital workflows; delivered cloud and microservices architectures
       - 'Open-source contributions: Microsoft winget-pkgs (91 merged PRs), Chocolatey community packages (~12), Doplarr PR,
-        Docker-Webhooks, Castopod ops support, ImageEventProcessor demo, Thum.io client/CLI'
-    tech: .NET, C#, Node.js, WebAPI, Angular, AWS, PowerShell, Bash, TypeScript, Microservices, Docker, SQL Server, MySQL,
-      GitHub Workflows
+        Castopod ops support, ImageEventProcessor demo, Thum.io client/CLI'
+    tech: .NET 10, C#, TypeScript, React, Node.js, PostgreSQL, SQLite, GitHub Actions, OpenTofu, Docker, PowerShell, Bash, MCP, plugin architectures,
+      contract-driven design, automated acceptance, deterministic state, agentic workflows, AWS, Microservices
 
   - company: BlueLionHeart
     title: Co-Founder & Lead Engineer
@@ -121,8 +141,11 @@ roles:
     achievements:
       - Took ownership of existing processes; architected new projects and improved engineering practices
       - Coached developers on best practices and helped implement TDD and Agile/SCRUM
-      - Defined and rolled out standardized CI/CD architecture using Azure YAML pipelines across 8 teams (~60 engineers),
-        reducing delivery variance and improving release reliability
+      - Initiated and championed the division's move from GUI-configured CI/CD to version-controlled Azure DevOps YAML
+        pipelines, working with contributors on a reusable delivery framework
+      - Co-developed and dogfooded reusable templates for application, infrastructure, testing and operations workloads,
+        including internal integration and performance applications
+      - Helped standardize delivery across approximately 430 projects in the division and eight teams (~60 engineers)
     tech: .NET Core, ASP.NET (WebAPI/Razor Pages/MVC), Azure (ARM, Functions, ServiceBus, App Service), YAML, PowerShell,
       Bash, C#, JavaScript, Microservices, SQL Server, Dapper
 
@@ -140,6 +163,14 @@ roles:
       - Delivered an MVP that led to new customers and a new line of business
       - Implemented CI/CD with AWS, Bash, BitBucket, Docker, Octopus Deploy, and TeamCity to reduce time and cost
       - Built and maintained full-stack solutions using a broad set of languages and frameworks
+      - Independently architected and implemented NetAssure, a commercial network-assurance application integrating network
+        and device monitoring, reporting, alerts and support cases
+      - Built the Angular and TypeScript client, an Express and Node API on MariaDB with TypeORM, and an independently
+        packaged AWS Lambda and SNS notification service, integrating Zabbix, Salesforce and application telemetry
+      - Designed containerized and serverless delivery using Docker and ECS task definitions, TeamCity, Octopus Deploy and
+        the Serverless Framework
+      - NetAssure was commercial work; a historical copy is public and was reviewed again in a 2026 Throwback Thursdays
+        article
     tech: .NET, .NET Core, Angular, AWS, Azure, Bash, Docker, Octopus Deploy, TeamCity, Node.js, TypeScript, MySQL,
       Microservices
 
@@ -217,75 +248,106 @@ education:
 
 projectsTitle: 🚀 Recent Projects & Open Source
 projects:
+  - title: 'Portfolio and Data: From Manual Development to Agentic Engineering'
+    link: https://portfolio.subzerodev.com/
+    description: >-
+      This portfolio and CV, evolved through three generations of development: hand-written implementation, AI assistance on
+      individual tasks, and contract-driven agentic development. Content and presentation deploy independently: the Data
+      project publishes YAML as validated runtime JSON, so CV and portfolio updates need no website rebuild.
+    tech: Docusaurus, React, TypeScript, YAML, JSON, GitHub Actions, Docker
+    year: 2021 – 2026
+
+  - title: GodComplex - Consequences
+    link: https://github.com/The-Running-Dev/SubZeroDev.GameEngine
+    description: >-
+      Deterministic story and simulation engine with versioned state, migrations, save and restore, and replay; the base for
+      a browser game and authoring tools.
+    tech: TypeScript, Vitest, deterministic simulation, state versioning
+    year: 2026
+
+  - title: SubZeroDev Platform
+    link: https://github.com/The-Running-Dev/SubZeroDev.Platform
+    description: >-
+      Reusable application framework and hosting layer: identity, authorization, tenancy, storage, events, observability and
+      versioned service contracts shared by independently deployed products.
+    tech: .NET, service contracts, identity, MCP
+    year: 2026
+
+  - title: AgentKit
+    link: https://github.com/The-Running-Dev/SubZeroDev.AgentKit
+    description: >-
+      Contract-driven workflow for building software with coding agents: brief, design, executable slices, independent
+      review and test evidence, with acceptance gates rather than autonomous trust.
+    tech: Agentic workflows, contract-driven design, Claude Code, Codex
+    year: 2026
+
+  - title: MemoryKit
+    link: https://github.com/The-Running-Dev/SubZeroDev.MemoryKit
+    description: >-
+      Durable, inspectable memory for applications and AI agents, held in SQLite or Markdown with Git history, reachable
+      from a CLI, HTTP and MCP.
+    tech: SQLite, Markdown, Git, MCP, CLI
+    year: 2026
+
+  - title: FileManager
+    link: https://github.com/AbsoluteZeroDev/SubZeroDev.FileManager.Releases
+    description: >-
+      Windows-first file manager with desktop and browser clients backed by one authorized .NET host and shared
+      file-operation contracts. Public preview builds.
+    tech: .NET 10, WinUI 3, React, service contracts
+    year: 2026
+
+  - title: GitHub Automation, Runners and Acceptance
+    link: https://github.com/The-Running-Dev/SubZeroDev.GitHub
+    description: >-
+      Declarative GitHub repository policy in OpenTofu, reusable CI/CD workflows, self-hosted runner pools, and Hyper-V
+      based install, launch and uninstall acceptance tests for Windows apps.
+    tech: OpenTofu, GitHub Actions, PowerShell, Hyper-V, Docker
+    year: 2026
+
   - title: AzureDevOps-Templates
     link: https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates
-    description: Comprehensive collection of reusable Azure DevOps pipeline templates and infrastructure-as-code modules
+    description: >-
+      Reusable Azure DevOps pipeline templates and infrastructure-as-code modules, generalized from real delivery work, for
+      building, deploying and managing cloud-native solutions on Azure.
     tech: Azure DevOps, ARM Templates, YAML, IaC
     year: 2025
 
-  - title: BarStrad Restaurant System
-    link: https://github.com/The-Running-Dev/BarStrad-UI
-    description: Angular-based restaurant menu application with Discord integration and multilingual support
-    tech: Angular, TypeScript, Discord, i18n
-    year: 2025
-  
   - title: Docker-BuildAgent
     link: https://github.com/The-Running-Dev/Docker-BuildAgent
     description: >-
-      Dockerized build environment embedding Nuke build pipelines and common toolchains for reusable CI/CD workflows.
-    tech: Docker, Nuke, GitHub Actions, CI/CD, PowerShell, Angular, Node.js
-    year: 2025
-  
-  - title: Docker-DNSAtHome
-    link: https://github.com/The-Running-Dev/Docker-DNSAtHome
-    description: Containerized dnscrypt-proxy solution with encrypted DNS, blocklists, and automated monitoring
-    tech: Docker, DNS, dnscrypt-proxy, Security, Privacy
-    year: 2025
-  
-  - title: Docker-Webhooks
-    link: https://github.com/The-Running-Dev/Docker-Webhooks
+      Container image carrying the toolchains to build JavaScript and TypeScript, Node.js, Angular, .NET (SDKs 8, 9 and 10) and
+      PowerShell projects, with one build command that runs a standard pipeline in five build types. Used from GitHub Actions,
+      pinned by digest by sites including this portfolio, versioned and documented at build-agent.subzerodev.com.
+    tech: Docker, Nuke, GitHub Actions, CI/CD, PowerShell, .NET, Node.js
+    year: 2025 – 2026
+
+  - title: DockerWatchDog
+    link: https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog
     description: >-
-      Self-hosted webhook service enabling GitHub-triggered container updates and automation for local Docker stacks.
-    tech: Node.js, Express, Docker, TypeScript, Webhooks, GitHub Actions
-    year: 2025
+      Keeps Docker Compose projects up to date on a schedule (pull, recreate changed projects, wait for health, prune), restarts
+      containers that turn unhealthy and their dependents, and offers a web UI, API and Uptime Kuma webhooks. Published as a
+      container image. It does not claim rollback of failed updates.
+    tech: Docker, Node.js, TypeScript, NestJS, React, Monitoring, REST API
+    year: 2025 – 2026
 
-  - title: Docker-Watchdog
-    link: https://github.com/The-Running-Dev/Docker-Watchdog
+  - title: Licensing and Desktop Distribution
+    link: https://github.com/AbsoluteZeroDev/SubZeroDev.Licensing.Server
     description: >-
-      Container monitoring + health check orchestration with restart / rollback patterns and notifications.
-    tech: Docker, Node.js, TypeScript, Monitoring, Automation, REST API
-    year: 2025
-  
-  - title: Docusaurus Template
-    link: https://github.com/The-Running-Dev/Docusaurus-Template
-    description: Professional Docusaurus template with TypeScript, theming, and automated build scripts
-    tech: React, Docusaurus, TypeScript, Markdown, SSG
-    year: 2025
+      Self-hosted licensing authority with ECDSA-signed activation evidence that applications verify offline, a .NET client
+      and operator tooling, and PostgreSQL storage; alongside signed Windows updates (Velopack and GitHub Releases) and public
+      installer and portable releases. The public repository holds the deployment definition and operator guide.
+    tech: .NET 10, ECDSA, PostgreSQL, Docker, Velopack, GitHub Releases
+    year: 2026
 
-  - title: iCloudSync
-    link: https://github.com/The-Running-Dev/iCloudSync
-    description: PowerShell automation scripts for downloading and organizing iCloud media files
-    tech: PowerShell, File Management, Automation
-    year: 2023
-
-  - title: Image Event Processor
-    link: https://github.com/The-Running-Dev/Demo-ImageEventProcessor
-    description: .NET WebAPI hosted on AWS Lambda with Angular UI for processing images
-    tech: .NET, AWS Lambda, Angular, Serverless
-    year: 2025
-
-  - title: QuickSync
-    link: https://github.com/The-Running-Dev/QuickSync
-    description: Windows desktop utility for comparing and synchronizing folders using CRC32 checksums
-    tech: .NET, C#, WinForms, File Management
-    year: 2025
-    
-  - title: Thum.io Client & CLI
-    link: https://github.com/The-Running-Dev/Thum.io
-    description: API package and CLI for interacting with the Thum.io screenshot service.
-    impact: Streamlines automation around screenshot generation.
-    tech: CLI, API Client, Automation
-    year: 2025
+  - title: WindowManager
+    link: https://github.com/The-Running-Dev/SubZeroDev.WindowManager
+    description: >-
+      Extensible Windows 11 desktop environment and shell, inspired by LiteStep: a plugin host with themes, layouts and
+      palettes that runs alongside Explorer or can replace it, with managed install, upgrade, recovery and shell registration.
+      Qualified in disposable Windows virtual machines; still in development, with real-shell acceptance gates open.
+    tech: .NET 10, C#, WPF, plugins, Hyper-V qualification
+    year: 2026
 
 openSourceTitle: 🌟 Open Source Contributions
 openSource:
@@ -310,7 +372,7 @@ openSource:
     tech: Docker, Discord, Servarr Ecosystem
 
   - title: Castopod
-    link: https://github.com/ad-aures/castopod-docker
+    link: https://castopod.org
     description: Community support focused on Docker deployment and operational troubleshooting (non-code).
     impact: Improves deployment success and reliability for users self-hosting Castopod.
     tech: Docker, Ops, Troubleshooting
@@ -329,28 +391,41 @@ openSource:
 timelineProjectsTitle: 📈 Career Timeline & Key Projects
 timelineProjects:
   - period: 2023 - Present (SubZeroDev Era)
-    focus: Consulting, Delivery, Automation
+    focus: Platforms, Game Systems, Agentic Engineering, Delivery Automation
     projects:
-      - Docker-BuildAgent (CI/CD Management)
-      - Docker-Watchdog (Container Management)
-      - Docker-Webhooks (CI/CD Integration)
-      - AzureDevOps Templates (IaC)
-      - Docusaurus Template (Documentation)
+      - Portfolio and Data (runtime-published CV and portfolio)
+      - GodComplex engine and Adventures (deterministic game systems)
+      - Platform, ServiceContract, PluginContract and PluginKit (application platform, cross-runtime plugins)
+      - WindowManager (extensible Windows desktop environment, in development) and Licensing
+      - Infra, Dashboard and Journal (private infrastructure and portfolio tooling; public technical writing)
+      - AgentKit and MemoryKit (agentic engineering tooling)
+      - FileManager, Cleaner, HotCorners and Media (Windows and cross-platform desktop)
+      - GitHub automation, Runners and Docker-BuildAgent (CI/CD)
 
   - period: 2019 – 2022 (Derivco Sports Era)
     focus: Enterprise Development, Trading Systems, Division Standards & CI/CD at Scale
     projects:
     - Azure YAML pipeline standardization across 8 teams (~60 engineers)
+    - Reusable pipeline templates for application, infrastructure, testing and operations workloads
     - Shared delivery patterns and architecture guardrails
     - Coaching and engineering practice uplift (TDD, Agile/SCRUM)
 
   - period: 2017 - 2018 (Inventive Group Era)
     focus: Full-Stack Development & MVPs
     projects:
-      - Patient Viewer (.NET & Angular demos)
-      - Menu Creator (ASP.NET Core)
-      - NetAssure Platform (Angular/Node.js/Docker)
-      - Shopping Service Microservice (.NET Core/AWS)
+      - NetAssure Platform (commercial work; Angular, Node.js, Docker, AWS Lambda notification service)
+
+  - period: Throwback Thursdays (2015 - 2025)
+    focus: Engineering exercises and interview assignments, built with more structure than anyone asked for. Not professional work, and written before generative AI.
+    projects:
+      - Enterprise FizzBuzz (2015 interview exercise, reviewed in 2026)
+      - Shopping Service Microservice (2017 take-home interview exercise, AWS Lambda and Angular)
+      - Patient Viewer (2019 NHS job exercise, .NET and Angular)
+      - Menu Creator (2019 timed Derivco interview exercise)
+      - Derivco probation starter tasks (2019, preceded the later division pipeline work)
+      - Rock Paper Scissors Lizard Spock (2019 independent Angular exercise)
+      - Image Event Processor (2025 interview exercise, .NET on AWS Lambda)
+      - Retrospectives are published at blog.subzerodev.com; NetAssure is commercial work, reviewed there but not an exercise
 
   - period: 2014 - 2016 (Early Career)
     focus: Automation & Build Tools
