@@ -898,6 +898,7 @@
 
         - title: "Ogre in the Slow Lane"
           link: https://ogrelife.subzerodev.com
+          lastModified: 2026-11-22T00:00:00Z
           summary: "A playable satirical life simulation in the browser: a small game about a large inconvenience. You are an ogre living on a 60-hour weekly clock, walking a city map to earn money, get qualified, pay rent, buy food and keep your energy and happiness up, while a rival goose with a five-year plan does better than you. Cash, bank balance and debt, a life score and absurd humor drive each run. It started as a single-file experiment and is still being developed; it is playable now, with account sign-in and installable-app support in the page."
           tags:
             - In Development
