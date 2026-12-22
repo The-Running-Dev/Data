@@ -350,7 +350,7 @@ sections:
 
   - id: desktop-software
     layout: cards
-    visual: grid
+    visual: showcase
     label: "Desktop Software"
     heading: "A wider portfolio of reusable software and tools."
     lead:
@@ -389,7 +389,7 @@ sections:
 
   - id: developer-tools
     layout: cards
-    visual: grid
+    visual: layers
     label: "Developer Tools"
     heading: "Developer tooling."
     lead:
