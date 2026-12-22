@@ -2,7 +2,7 @@ schemaVersion: 1
 
 title: "SubZeroDev — Investor Introduction"
 
-description: "An independent software engineering consultancy and product studio, exploring commercial opportunities across software platforms, games, interactive experiences and AI-assisted creation."
+description: "An independent engineering consultancy and AI-assisted product studio, exploring three complementary commercial opportunities: engineering services, software products and a creation ecosystem."
 
 reviewedOn: "2026-12-21"
 
@@ -11,17 +11,17 @@ sections:
     layout: title
     visual: hero
     label: "SubZeroDev"
-    heading: "Architecture. Engineering. Delivery."
+    heading: "Three commercial opportunities, one independent studio."
     lead:
       - "An independent, AI-assisted software engineering consultancy and product studio."
-      - "More than two decades of engineering experience, combined with a growing ecosystem of independently developed software, platforms and creation tools."
+      - "More than two decades of engineering experience, a growing ecosystem of independently developed software and creation tools, and reusable technology, pointing to three complementary commercial opportunities."
     items:
-      - title: "Consultancy"
-        text: "Hands-on architecture, engineering, technical leadership and software delivery."
-      - title: "Product Studio"
-        text: "Building independent software products and exploring new commercial opportunities."
-      - title: "Creation Ecosystem"
-        text: "Reusable technology for games, simulations and interactive experiences."
+      - title: "Engineering Consultancy"
+        text: "The most direct route to paid engagements: architecture, modernization, delivery and embedded technical leadership."
+      - title: "AI-Assisted Product Studio"
+        text: "Opportunities to commercialize existing products and develop new ones, alone or with partners."
+      - title: "GodComplex Creation Ecosystem"
+        text: "A potential platform-scale opportunity within the broader product ecosystem, for creators, developers and publishers."
     links:
       - label: "Explore the opportunity"
         href: "#opportunity"
@@ -32,26 +32,30 @@ sections:
     layout: columns
     visual: paths
     label: "The Opportunity"
-    heading: "Build useful software. Make the next product easier to build."
+    heading: "Three opportunities, each with its own audience."
     lead:
-      - "SubZeroDev brings together professional engineering experience, independently developed products and reusable technology."
+      - "The opportunities are complementary and at different stages, and each needs its own validation."
     items:
-      - title: "Engineering for businesses"
-        text: "Organizations need maintainable systems, modern delivery practices and experienced engineers who can move from architecture to implementation."
+      - title: "Engineering Consultancy"
+        text: "The most direct prospective route to paid engagements, for businesses, engineering organizations and agencies."
         points:
-          - "Software modernization"
-          - "New product development"
-          - "Engineering and delivery improvements"
-          - "Experienced technical leadership"
-      - title: "Technology for creators and developers"
-        text: "Independent creators and developers need accessible tools that make sophisticated software and interactive experiences easier to build."
+          - "Assessments and architecture"
+          - "Modernization and delivery"
+          - "Embedded senior engineering"
+      - title: "AI-Assisted Product Studio"
+        text: "Opportunities to commercialize existing products and develop new ones, for founders, businesses and software users."
         points:
-          - "Reusable software platforms"
-          - "Game and simulation technology"
-          - "Content creation tools"
-          - "AI-assisted development and creation"
+          - "Desktop software and developer tooling"
+          - "Commissioned development and partnerships"
+          - "Licensing and distribution"
+      - title: "GodComplex Creation Ecosystem"
+        text: "A potential platform-scale opportunity within the product ecosystem, for developers, creators, publishers and educators."
+        points:
+          - "Engine and creator tooling"
+          - "Interactive content and publishing"
+          - "Embedded and white-label experiences"
     closing:
-      - "Both opportunities benefit from a common foundation of practical engineering and reusable technology."
+      - "Audiences, mechanisms and validation steps are set out under Commercial Pathways."
 
   - id: founder
     layout: statement
@@ -104,10 +108,10 @@ sections:
   - id: consultancy
     layout: columns
     visual: groups
-    label: "Consultancy"
+    label: "Engineering Consultancy"
     heading: "Hands-on engineering, from discovery to delivery."
     lead:
-      - "An independent engineering consultancy connecting strategic technical decisions with practical implementation."
+      - "An independent engineering consultancy connecting strategic technical decisions with practical implementation, and the most direct prospective route to paid engagements."
       - "Engagements can be structured around a specific technical challenge, a product delivery initiative or an ongoing engineering partnership."
     items:
       - title: "Build"
@@ -126,43 +130,31 @@ sections:
           - "Technical leadership"
           - "Engineering practices and delivery automation"
     closing:
-      - "Both direct client relationships and partnerships with existing development agencies are within scope."
-      - "Engagement opportunities include focused technical assessments, project delivery, embedded senior engineering, fractional architecture and ongoing technical partnerships."
+      - "Two parallel routes: subcontracting for agencies and other consultancies, and direct SubZeroDev client engagements."
+      - "Engagements include focused assessments, hands-on delivery, modernization, technical leadership, embedded senior engineering and fractional architecture."
 
   - id: product-studio
     layout: cards
     visual: families
-    label: "Product Studio"
-    heading: "Independent products, with shared engineering behind them."
+    label: "AI-Assisted Product Studio"
+    heading: "A repeatable way to build, validate and distribute software products."
     lead:
-      - "SubZeroDev develops software across several complementary product families. The studio approach is to build functioning products, reuse proven capabilities and evaluate which opportunities merit wider distribution and commercialization."
+      - "The studio builds working products, reuses engineering already completed, and evaluates which opportunities merit wider distribution and commercialization. Independently developed products already exist across games and interactive creation, desktop software and developer tooling."
     items:
-      - title: "Games and interactive creation"
-        text: "Game engines, creator tooling, interactive campaigns and original games."
+      - title: "Build"
+        text: "Develop products independently, or commission and co-develop them with founders and businesses."
         points:
-          - "SubZeroDev.GodComplex"
-          - "SubZeroDev.Studio"
-          - "SubZeroDev.Adventures"
-          - "Project Air"
-          - "SubZeroDev.HollowMoon"
-      - title: "Desktop software"
-        text: "Applications addressing everyday software, media and productivity needs."
-        points:
-          - "SubZeroDev.FileManager"
-          - "SubZeroDev.Cleaner"
-          - "SubZeroDev.Media"
-          - "SubZeroDev.HotCorners"
-          - "SubZeroDev.WindowManager"
-      - title: "Developer tooling"
-        text: "Software and reusable infrastructure supporting engineering teams and AI-assisted development."
-        points:
-          - "SubZeroDev.AgentKit"
-          - "SubZeroDev.MemoryKit"
-          - "SubZeroDev.Workspace"
-          - "SubZeroDev.Platform"
-          - "Development and release automation"
+          - "Games and interactive creation"
+          - "Desktop software"
+          - "Developer tooling and platforms"
+      - title: "Reuse"
+        text: "Shared engineering foundations are intended to shorten the path from an idea to a working product."
+      - title: "Validate"
+        text: "Test selected products with audiences through demonstrations, pilots and customer discovery."
+      - title: "Distribute and partner"
+        text: "Explore licensing, distribution and product partnerships for products that show promise."
     closing:
-      - "The studio also provides a possible vehicle for developing software with founders and commercial partners, rather than exclusively building first-party products."
+      - "The later slides show the products that ground this proposition."
     links:
       - label: "Explore the complete project catalogue"
         href: "https://portfolio.subzerodev.com/"
@@ -173,7 +165,7 @@ sections:
     label: "Shared Technology"
     heading: "Reusable foundations, not isolated experiments."
     lead:
-      - "A product studio becomes more sustainable when each new product can benefit from engineering work already completed."
+      - "Reusable engineering foundations are intended to shorten the path from an idea to a working product."
     items:
       - title: "Application foundations"
         status: preview
@@ -203,17 +195,15 @@ sections:
           - label: "SubZeroDev.GodComplex Engine"
             href: "https://github.com/The-Running-Dev/SubZeroDev.GameEngine"
     closing:
-      - "Reuse is intended to reduce duplicated engineering and shorten the path from an idea to verifiable software delivery."
-      - "These foundations are at different stages of development. Product-level economics and commercial scalability remain areas for validation."
+      - "Not every product uses every foundation. The foundations are at different stages, and their commercial value remains to be validated."
 
   - id: godcomplex
     layout: cards
     visual: workflow
     label: "GodComplex"
-    heading: "Build worlds that respond to decisions."
+    heading: "A creation ecosystem, not only a game engine."
     lead:
-      - "SubZeroDev.GodComplex is a reusable game and simulation engine designed around interactive rules, decisions and their consequences."
-      - "It forms the foundation of an ecosystem connecting content creation, simulation and gameplay."
+      - "SubZeroDev.GodComplex connects a reusable game and simulation engine, creator tooling and a player, so that other people could create, publish and play interactive experiences. It is a potential platform-scale opportunity within the broader product ecosystem."
     steps:
       - label: "Creator"
       - label: "Studio"
@@ -241,7 +231,7 @@ sections:
           - label: "Explore Adventures"
             href: "https://adventures.subzerodev.com/"
     closing:
-      - "The long-term opportunity extends beyond building individual games: it is to provide technology that enables other people to create, publish and experience interactive worlds."
+      - "Potential audiences are game and simulation developers, writers, creators, publishers and educators. Engine licensing, creator subscriptions and publishing models are proposed commercial mechanisms, not services in operation."
 
   - id: interactive-experiences
     layout: cards
@@ -253,24 +243,24 @@ sections:
     items:
       - title: "Interactive publishing"
         status: proposed
-        text: "Enable writers, game designers and independent creators to publish original scenarios, campaigns and interactive stories."
+        text: "Enable writers, game designers and independent creators to publish original scenarios, campaigns and interactive stories, with possible premium content and subscriptions."
       - title: "Embedded experiences"
         status: proposed
-        text: "Allow interactive experiences to become part of third-party websites, applications and digital products."
+        text: "Allow interactive experiences to become part of third-party websites, applications and digital products, through possible API access and integrations."
       - title: "Developer integrations"
         status: proposed
-        text: "Explore integration opportunities for game developers and simulation developers who want to build on reusable interactive technology."
+        text: "Explore SDK licensing and integrations for game and simulation developers who want to build on reusable interactive technology, subject to readiness and rights."
       - title: "White-label experiences"
         status: proposed
-        text: "Explore branded interactive experiences for publishers, media companies, educators and other organizations."
+        text: "Explore branded interactive experiences for publishers, media companies, educators and other organizations, through possible white-label licensing."
       - title: "Creator distribution"
         status: proposed
-        text: "Enable creators to share, distribute and export their authorized original work."
+        text: "Enable creators to share and distribute their authorized original work, through a possible marketplace."
       - title: "Education and simulation"
         status: concept
         text: "Explore interactive learning, training exercises, decision-based scenarios and industry-specific simulations."
     closing:
-      - "These are potential extensions of the existing technology, not claims of deployed integrations, established partnerships or an existing marketplace."
+      - "These are potential extensions of the existing technology, not deployed integrations, established partnerships or an existing marketplace."
 
   - id: ai-assisted-creation
     layout: columns
@@ -278,7 +268,7 @@ sections:
     label: "AI-Assisted Creation"
     heading: "AI as a creative tool, not a requirement for play."
     lead:
-      - "The proposed expansion of the creation ecosystem is to let people describe, develop and refine interactive experiences using compatible AI tools alongside traditional authoring."
+      - "Creators could describe, develop and refine interactive experiences with compatible AI tools alongside traditional authoring, while play never depends on a particular model provider."
     steps:
       - label: "Creative idea"
       - label: "AI-assisted authoring"
@@ -292,19 +282,18 @@ sections:
         text: "Studio provides a foundation for authoring, editing and balancing interactive campaigns."
       - title: "Natural-language creation"
         status: proposed
-        text: "Explore workflows that allow creators to turn their ideas into structured, editable and reusable interactive content, so that AI-assisted authoring can generate, refine and validate content that then plays through the same deterministic creation ecosystem."
+        text: "Explore workflows that turn creators' ideas into structured, editable, validated content that plays through the same deterministic ecosystem."
       - title: "AI interoperability"
         status: proposed
-        text: "Enable compatible external AI agents and model providers to participate in the creation workflow, including through MCP-compatible integrations."
+        text: "Enable compatible external AI agents and model providers to take part in creation, including through MCP-compatible clients."
       - title: "Independent playback"
         status: available
-        text: "Interactive experiences already execute independently of continual AI generation: authored campaign content plays deterministically in the browser without calling an AI service during play."
+        text: "Authored campaign content already plays deterministically in the browser, without calling an AI service during play."
       - title: "Flexible AI services"
         status: proposed
-        text: "Explore optional bring-your-own-key integrations and managed AI services for creators who prefer different authoring arrangements."
+        text: "Explore optional bring-your-own-key use, managed usage credits and subscriptions for creators who prefer them."
     closing:
-      - "The objective is to make AI useful within a creative ecosystem, rather than making gameplay dependent on a particular model provider."
-      - "Traditional manual authoring remains a first-class part of the creation experience."
+      - "AI is meant to be useful within a creative ecosystem, not to make play depend on a model provider. Traditional manual authoring remains a first-class part of the experience."
 
   - id: games
     layout: cards
@@ -312,7 +301,7 @@ sections:
     label: "Games and Interactive Products"
     heading: "More than one game."
     lead:
-      - "SubZeroDev is exploring multiple genres and interaction models through independently developed games and interactive products."
+      - "Independently developed games and interactive products show different genres and interaction models, and are candidates for wider distribution."
     items:
       - title: "Project Air"
         status: preview
@@ -345,7 +334,6 @@ sections:
         status: concept
         text: "Explore a broader ecosystem of original games, reusable creation tools and independently published creator content."
     closing:
-      - "These products demonstrate different approaches to gameplay, interaction and software creation."
       - "A wider game distribution and creator ecosystem remains a future opportunity, not an established commercial storefront."
 
   - id: desktop-software
@@ -354,7 +342,7 @@ sections:
     label: "Desktop Software"
     heading: "A wider portfolio of reusable software and tools."
     lead:
-      - "The product ecosystem extends beyond games into desktop software, productivity tools, application infrastructure and engineering automation."
+      - "Desktop software and productivity tools show the product ecosystem extending beyond games, and are candidates for individual licenses and software bundles."
     items:
       - title: "SubZeroDev.FileManager"
         status: preview
@@ -391,9 +379,9 @@ sections:
     layout: cards
     visual: layers
     label: "Developer Tools"
-    heading: "Developer tooling."
+    heading: "Developer tooling and platform foundations."
     lead:
-      - "Software and reusable infrastructure supporting engineering teams and AI-assisted development."
+      - "Reusable infrastructure supporting engineering teams and AI-assisted development, and candidates for tooling, integration services and licensing."
     items:
       - title: "SubZeroDev.AgentKit"
         status: available
@@ -428,7 +416,7 @@ sections:
           - label: "Explore Automation"
             href: "https://github.com/The-Running-Dev/SubZeroDev.Automation"
     closing:
-      - "Individual desktop applications, reusable platforms and developer tooling offer distinct potential paths to wider distribution and commercialization."
+      - "Each offers a distinct potential path to wider distribution and commercialization."
     links:
       - label: "Complete project catalogue"
         href: "https://portfolio.subzerodev.com/"
@@ -457,7 +445,7 @@ sections:
         status: concept
         text: "Explore applying interactive and simulation technology to education, training, decision-making and specialized business scenarios."
     closing:
-      - "These directions are exploratory. They are not additional launched businesses, customer commitments or promises of future delivery."
+      - "These directions are exploratory and secondary to the propositions above. They are not launched businesses, customer commitments or promises of future delivery."
 
   - id: commercial-pathways
     layout: columns
@@ -465,36 +453,35 @@ sections:
     label: "Commercial Pathways"
     heading: "From capability to commercial validation."
     lead:
-      - "The consultancy and product ecosystem create several complementary commercial opportunities. Each requires its own validation of audience, demand, distribution and product readiness."
+      - "Each opportunity has its own audience, mechanisms and next validation step. The mechanisms are hypotheses to test, not established revenue streams."
     items:
-      - title: "Consultancy and product development"
-        text: "Potential customers and partners include startups, established businesses, engineering organizations and development agencies."
+      - title: "Engineering Consultancy"
+        text: "Startups, SMEs, enterprises, engineering organizations and development agencies."
         points:
-          - "Technical assessments and architecture engagements"
-          - "Custom software and product development"
-          - "Embedded senior engineering and technical leadership"
-          - "Ongoing engineering partnerships"
-          - "Joint product development with founders"
-      - title: "Games, creators and interactive experiences"
-        text: "Potential audiences include game developers, independent creators, publishers, educators and players."
+          - "Consulting engagements and technical assessments"
+          - "Subcontracting for agencies and consultancies"
+          - "Retainers, embedded engineering and fractional architecture"
+          - "Technical leadership"
+          - "Next: pilot engagements and customer discovery"
+      - title: "AI-Assisted Product Studio"
+        text: "Founders and businesses needing products, consumers, IT professionals, developers and engineering organizations."
         points:
-          - "Game and engine licensing"
-          - "Creator tooling subscriptions"
-          - "Authorized premium interactive content"
-          - "Creator marketplaces and publishing services"
-          - "Optional AI-assisted creation services"
-          - "White-label and embedded experiences"
-      - title: "Desktop and engineering platforms"
-        text: "Potential audiences include consumers, IT professionals, software developers and engineering organizations."
+          - "Commissioned development and product partnerships"
+          - "Desktop software: individual licenses and bundles"
+          - "SubZeroDev.Platform: possible hosted services and licensing"
+          - "Developer automation: tooling, integration services and licensing"
+          - "Next: product demonstrations and distribution experiments"
+      - title: "GodComplex Creation Ecosystem"
+        text: "Game and simulation developers, writers, creators, players, publishers, educators and media companies."
         points:
-          - "Individual software licensing"
-          - "Desktop application bundles"
-          - "Developer tooling and integration services"
-          - "Commercial application platform licensing"
-          - "Hosted software services"
+          - "Engine: SDK licensing and integrations, subject to readiness and rights"
+          - "Studio: creator subscriptions or a hosted service"
+          - "Adventures: premium content, authorized marketplace and subscriptions"
+          - "Embedded and white-label: licensing, API access and integrations"
+          - "AI creation: optional BYOK, managed usage credits and subscriptions"
+          - "Next: creator and publishing pilots"
     closing:
-      - "The next commercial milestones are customer discovery, focused pilot engagements, product demonstrations, distribution experiments and validation of which offerings customers value."
-      - "These are potential routes to commercialization, not statements of existing revenue, profitability, traction or implemented commercial services."
+      - "Next milestones are customer discovery, focused pilots, demonstrations and distribution experiments, to learn which offerings customers value. These are potential routes, not existing revenue, profitability, traction or services."
 
   - id: invitation
     layout: close
@@ -502,15 +489,15 @@ sections:
     label: "The Invitation"
     heading: "Let's explore what SubZeroDev could become."
     lead:
-      - "We are interested in conversations with prospective clients, commercial partners and investors who see opportunities in the technology, products and engineering capabilities presented here."
-      - "SubZeroDev combines a substantial foundation of engineering experience with an evolving independent product ecosystem."
+      - "Explore opportunities to commercialize existing technology, bring selected products to market, and expand the creation ecosystem through strategic partnerships and investment."
+      - "For prospective clients, commercial partners and investors: additional resources, partners and people could help enable the following. These are areas for discussion, not commitments."
     items:
-      - title: "Clients"
-        text: "Explore a software engineering, modernization or product development engagement."
-      - title: "Commercial partners"
-        text: "Explore shared product opportunities, integrations and collaborative development."
-      - title: "Investors"
-        text: "Explore the commercial potential of individual products, the creation ecosystem or the broader product studio."
+      - title: "Customer discovery and pilots"
+        text: "Commercial execution, pilot projects and market validation to learn which offerings customers value."
+      - title: "Product readiness and distribution"
+        text: "Bringing selected products to market with the readiness and distribution they need."
+      - title: "Creative and business partnerships"
+        text: "Creator and publishing partnerships, and business and creative capabilities that complement the engineering."
     closing:
       - "Explore the work. Discuss a specific opportunity. See where a partnership could begin."
     links:
