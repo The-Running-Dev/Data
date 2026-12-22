@@ -9,6 +9,7 @@ reviewedOn: "2026-12-21"
 sections:
   - id: introduction
     layout: title
+    visual: hero
     label: "SubZeroDev"
     heading: "Architecture. Engineering. Delivery."
     lead:
@@ -29,6 +30,7 @@ sections:
 
   - id: opportunity
     layout: columns
+    visual: paths
     label: "The Opportunity"
     heading: "Build useful software. Make the next product easier to build."
     lead:
@@ -53,6 +55,7 @@ sections:
 
   - id: founder
     layout: statement
+    visual: credentials
     label: "The Founder"
     heading: "Experience across products, platforms and engineering teams."
     lead:
@@ -71,6 +74,7 @@ sections:
 
   - id: commercial-track-record
     layout: cards
+    visual: proof
     label: "Commercial Track Record"
     heading: "Commercial delivery before SubZeroDev."
     items:
@@ -99,6 +103,7 @@ sections:
 
   - id: consultancy
     layout: columns
+    visual: groups
     label: "Consultancy"
     heading: "Hands-on engineering, from discovery to delivery."
     lead:
@@ -126,6 +131,7 @@ sections:
 
   - id: product-studio
     layout: cards
+    visual: families
     label: "Product Studio"
     heading: "Independent products, with shared engineering behind them."
     lead:
@@ -163,6 +169,7 @@ sections:
 
   - id: shared-technology
     layout: cards
+    visual: layers
     label: "Shared Technology"
     heading: "Reusable foundations, not isolated experiments."
     lead:
@@ -201,6 +208,7 @@ sections:
 
   - id: godcomplex
     layout: cards
+    visual: workflow
     label: "GodComplex"
     heading: "Build worlds that respond to decisions."
     lead:
@@ -237,6 +245,7 @@ sections:
 
   - id: interactive-experiences
     layout: cards
+    visual: channels
     label: "Interactive Experiences"
     heading: "Create once. Explore more ways to play and publish."
     lead:
@@ -265,6 +274,7 @@ sections:
 
   - id: ai-assisted-creation
     layout: columns
+    visual: workflow
     label: "AI-Assisted Creation"
     heading: "AI as a creative tool, not a requirement for play."
     lead:
@@ -298,6 +308,7 @@ sections:
 
   - id: games
     layout: cards
+    visual: showcase
     label: "Games and Interactive Products"
     heading: "More than one game."
     lead:
@@ -339,6 +350,7 @@ sections:
 
   - id: desktop-and-developer-tools
     layout: cards
+    visual: grid
     label: "Desktop and Developer Tools"
     heading: "A wider portfolio of reusable software and tools."
     lead:
@@ -414,6 +426,7 @@ sections:
 
   - id: emerging-opportunities
     layout: cards
+    visual: concepts
     label: "Emerging Opportunities"
     heading: "Future directions, grounded in existing interests and technology."
     lead:
@@ -439,6 +452,7 @@ sections:
 
   - id: commercial-pathways
     layout: columns
+    visual: lanes
     label: "Commercial Pathways"
     heading: "From capability to commercial validation."
     lead:
@@ -475,6 +489,7 @@ sections:
 
   - id: invitation
     layout: close
+    visual: invitation
     label: "The Invitation"
     heading: "Let's explore what SubZeroDev could become."
     lead:

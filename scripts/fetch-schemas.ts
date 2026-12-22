@@ -23,14 +23,14 @@ const OUT = path.join(__dirname, '..', 'vendor', 'docs-template', 'schemas.ts');
 export type FilePin = { repo: string; filePath: string; commit: string; sha256: string; out: string };
 
 /**
- * The authoritative pitch-deck validator at the merged S29 commit (SubZeroDev.com PR #161).
+ * The authoritative pitch-deck validator at the merged commit (SubZeroDev.com PR #163, adds visual).
  * Bump commit and sha256 together, only to a merged commit, after reviewing the change.
  */
 export const PITCH_DECK: FilePin = {
   repo: 'The-Running-Dev/SubZeroDev.com',
   filePath: 'src/content/pitch-deck.ts',
-  commit: '6a90cd9745c6dd01de2b7743903162904866a756',
-  sha256: '7c0bb6916fad4f66e3909ea631341cc6a8ed1fe18ab5ec9f07a6a9ae712ce795',
+  commit: '2e595065dd04ae547caeaa9c4c75923bc42d2ca1',
+  sha256: '70c61b6ccad0a05aa7bdb34f345ab9bc2aa09e62ac5af0409907a12cd1a897de',
   out: path.join(__dirname, '..', 'vendor', 'subzerodev-com', 'pitch-deck.ts')
 };
 
