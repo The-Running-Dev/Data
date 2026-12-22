@@ -694,7 +694,7 @@
 
         - title: "US Patent 9,262,545 B2"
           link: https://patents.google.com/patent/US9262545B2/en
-          summary: "Granted United States patent. The title, abstract and inventors are on the linked Google Patents page."
+          summary: "Named co-inventor on a United States patent granted in 2016, \"Distributed video content management and sharing system\". The abstract and full inventor list are on the linked Google Patents page."
           tags:
             - Patent
             - Open Source
@@ -886,11 +886,10 @@
         - title: "SubZeroDev.HollowMoon"
           link: https://github.com/The-Running-Dev/SubZeroDev.HollowMoon.Releases/releases/latest
           lastModified: 2026-12-14T21:47:44Z
-          summary: "A gothic action-adventure game with browser-based gameplay and a Windows desktop edition that hosts the game in WPF and WebView2. It keeps a persistent campaign and saves, and ships through public Windows releases as an installer, an MSI and a portable build, with an update feed for application updates. Recent releases (currently 0.1.5, preview) added painted monsters and weightier combat, and animation, movement, combat and graphics keep improving. Licensing is on hold, so everything is available without activation. The source is private, and no public browser address is listed yet."
+          summary: "A gothic action-adventure game for Windows. The desktop app hosts the game with WPF and WebView2, keeps a persistent campaign and saves, and ships through public Windows releases as an installer, an MSI and a portable build, with an update feed for application updates. Recent releases (currently 0.1.5, preview) added painted monsters and weightier combat, and animation, movement, combat and graphics keep improving. It used to have a browser edition, which is no longer offered. Licensing is on hold, so everything is available without activation. The source is private."
           tags:
             - Preview
             - Game
-            - Web
             - WPF
             - WebView2
             - Windows
@@ -899,6 +898,7 @@
 
         - title: "Ogre in the Slow Lane"
           link: https://ogrelife.subzerodev.com
+          lastModified: 2026-11-22T00:00:00Z
           summary: "A playable satirical life simulation in the browser: a small game about a large inconvenience. You are an ogre living on a 60-hour weekly clock, walking a city map to earn money, get qualified, pay rent, buy food and keep your energy and happiness up, while a rival goose with a five-year plan does better than you. Cash, bank balance and debt, a life score and absurd humor drive each run. It started as a single-file experiment and is still being developed; it is playable now, with account sign-in and installable-app support in the page."
           tags:
             - In Development
@@ -910,6 +910,7 @@
 
         - title: "Project Air"
           link: https://projectair.subzerodev.com
+          lastModified: 2026-12-21T00:00:00Z
           summary: "A browser basketball game with dunk contests and three-point competitions, playable now at projectair.subzerodev.com. It has Easy, Advanced and Freestyle modes, physics-based shooting and dunking, character animation and movement, camera angles and transitions, and slow-motion replays of recent attempts. Mobile gameplay and touch controls are still under development. It is built iteratively with generative and agentic development using Astra. A dedicated source repository is planned once the current iteration is finished; none exists yet."
           tags:
             - In Development
