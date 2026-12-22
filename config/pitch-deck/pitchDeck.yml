@@ -59,8 +59,8 @@ sections:
     label: "The Founder"
     heading: "Experience across products, platforms and engineering teams."
     lead:
-      - "Founder and Principal Software Architect."
       - "More than 20 years of software engineering, architecture and technical leadership experience across startups, SMEs and enterprise environments."
+      - "Founder and Principal Software Architect."
     points:
       - "Director of Software Engineering"
       - "Principal Engineer"
@@ -126,8 +126,8 @@ sections:
           - "Technical leadership"
           - "Engineering practices and delivery automation"
     closing:
-      - "Engagement opportunities include focused technical assessments, project delivery, embedded senior engineering, fractional architecture and ongoing technical partnerships."
       - "Both direct client relationships and partnerships with existing development agencies are within scope."
+      - "Engagement opportunities include focused technical assessments, project delivery, embedded senior engineering, fractional architecture and ongoing technical partnerships."
 
   - id: product-studio
     layout: cards
@@ -348,10 +348,10 @@ sections:
       - "These products demonstrate different approaches to gameplay, interaction and software creation."
       - "A wider game distribution and creator ecosystem remains a future opportunity, not an established commercial storefront."
 
-  - id: desktop-and-developer-tools
+  - id: desktop-software
     layout: cards
     visual: grid
-    label: "Desktop and Developer Tools"
+    label: "Desktop Software"
     heading: "A wider portfolio of reusable software and tools."
     lead:
       - "The product ecosystem extends beyond games into desktop software, productivity tools, application infrastructure and engineering automation."
@@ -386,6 +386,15 @@ sections:
         links:
           - label: "Explore WindowManager"
             href: "https://github.com/The-Running-Dev/SubZeroDev.WindowManager"
+
+  - id: developer-tools
+    layout: cards
+    visual: grid
+    label: "Developer Tools"
+    heading: "Developer tooling."
+    lead:
+      - "Software and reusable infrastructure supporting engineering teams and AI-assisted development."
+    items:
       - title: "SubZeroDev.AgentKit"
         status: available
         text: "A structured approach to AI-assisted software engineering, connecting design decisions, implementation and verification."
@@ -493,8 +502,8 @@ sections:
     label: "The Invitation"
     heading: "Let's explore what SubZeroDev could become."
     lead:
-      - "SubZeroDev combines a substantial foundation of engineering experience with an evolving independent product ecosystem."
       - "We are interested in conversations with prospective clients, commercial partners and investors who see opportunities in the technology, products and engineering capabilities presented here."
+      - "SubZeroDev combines a substantial foundation of engineering experience with an evolving independent product ecosystem."
     items:
       - title: "Clients"
         text: "Explore a software engineering, modernization or product development engagement."
