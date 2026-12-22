@@ -11,7 +11,7 @@ sections:
     layout: title
     visual: hero
     label: "SubZeroDev"
-    heading: "Three commercial opportunities, one independent studio."
+    heading: "From Code to Commerce"
     lead:
       - "An independent, AI-assisted software engineering consultancy and product studio."
       - "More than two decades of engineering experience, a growing ecosystem of independently developed software and creation tools, and reusable technology, pointing to three complementary commercial opportunities."
@@ -32,7 +32,7 @@ sections:
     layout: columns
     visual: paths
     label: "The Opportunity"
-    heading: "Three opportunities, each with its own audience."
+    heading: "Three Commercial Opportunities"
     lead:
       - "The opportunities are complementary and at different stages, and each needs its own validation."
     items:
@@ -61,7 +61,7 @@ sections:
     layout: statement
     visual: credentials
     label: "The Founder"
-    heading: "Experience across products, platforms and engineering teams."
+    heading: "20+ Years of Engineering"
     lead:
       - "More than 20 years of software engineering, architecture and technical leadership experience across startups, SMEs and enterprise environments."
       - "Founder and Principal Software Architect."
@@ -80,7 +80,7 @@ sections:
     layout: cards
     visual: proof
     label: "Commercial Track Record"
-    heading: "Commercial delivery before SubZeroDev."
+    heading: "Commercial Track Record"
     items:
       - title: "Derivco Sports"
         text: "Enterprise engineering delivery and technical leadership."
@@ -109,7 +109,7 @@ sections:
     layout: columns
     visual: groups
     label: "Engineering Consultancy"
-    heading: "Hands-on engineering, from discovery to delivery."
+    heading: "Engineering Consultancy"
     lead:
       - "An independent engineering consultancy connecting strategic technical decisions with practical implementation, and the most direct prospective route to paid engagements."
       - "Engagements can be structured around a specific technical challenge, a product delivery initiative or an ongoing engineering partnership."
@@ -137,7 +137,7 @@ sections:
     layout: cards
     visual: families
     label: "AI-Assisted Product Studio"
-    heading: "A repeatable way to build, validate and distribute software products."
+    heading: "Build. Reuse. Validate. Distribute."
     lead:
       - "The studio builds working products, reuses engineering already completed, and evaluates which opportunities merit wider distribution and commercialization. Independently developed products already exist across games and interactive creation, desktop software and developer tooling."
     items:
@@ -163,7 +163,7 @@ sections:
     layout: cards
     visual: layers
     label: "Shared Technology"
-    heading: "Reusable foundations, not isolated experiments."
+    heading: "Reusable by Design"
     lead:
       - "Reusable engineering foundations are intended to shorten the path from an idea to a working product."
     items:
@@ -201,7 +201,7 @@ sections:
     layout: cards
     visual: workflow
     label: "GodComplex"
-    heading: "A creation ecosystem, not only a game engine."
+    heading: "GodComplex: A Creation Ecosystem"
     lead:
       - "SubZeroDev.GodComplex connects a reusable game and simulation engine, creator tooling and a player, so that other people could create, publish and play interactive experiences. It is a potential platform-scale opportunity within the broader product ecosystem."
     steps:
@@ -237,7 +237,7 @@ sections:
     layout: cards
     visual: channels
     label: "Interactive Experiences"
-    heading: "Create once. Explore more ways to play and publish."
+    heading: "New Channels for Interactive Content"
     lead:
       - "The existing creation ecosystem provides a foundation for exploring additional delivery channels and commercial applications."
     items:
@@ -266,7 +266,7 @@ sections:
     layout: columns
     visual: workflow
     label: "AI-Assisted Creation"
-    heading: "AI as a creative tool, not a requirement for play."
+    heading: "Create with AI. Play Without It."
     lead:
       - "Creators could describe, develop and refine interactive experiences with compatible AI tools alongside traditional authoring, while play never depends on a particular model provider."
     steps:
@@ -299,7 +299,7 @@ sections:
     layout: cards
     visual: showcase
     label: "Games and Interactive Products"
-    heading: "More than one game."
+    heading: "Original Games"
     lead:
       - "Independently developed games and interactive products show different genres and interaction models, and are candidates for wider distribution."
     items:
@@ -340,7 +340,7 @@ sections:
     layout: cards
     visual: showcase
     label: "Desktop Software"
-    heading: "A wider portfolio of reusable software and tools."
+    heading: "Desktop Productivity"
     lead:
       - "Desktop software and productivity tools show the product ecosystem extending beyond games, and are candidates for individual licenses and software bundles."
     items:
@@ -379,7 +379,7 @@ sections:
     layout: cards
     visual: layers
     label: "Developer Tools"
-    heading: "Developer tooling and platform foundations."
+    heading: "Developer Tools & Infrastructure"
     lead:
       - "Reusable infrastructure supporting engineering teams and AI-assisted development, and candidates for tooling, integration services and licensing."
     items:
@@ -425,7 +425,7 @@ sections:
     layout: cards
     visual: concepts
     label: "Emerging Opportunities"
-    heading: "Future directions, grounded in existing interests and technology."
+    heading: "What's Next?"
     lead:
       - "Beyond the current product portfolio, SubZeroDev is exploring additional opportunities that may benefit from its existing engineering capabilities."
     items:
@@ -451,7 +451,7 @@ sections:
     layout: columns
     visual: lanes
     label: "Commercial Pathways"
-    heading: "From capability to commercial validation."
+    heading: "Potential Revenue Models"
     lead:
       - "Each opportunity has its own audience, mechanisms and next validation step. The mechanisms are hypotheses to test, not established revenue streams."
     items:
@@ -487,7 +487,7 @@ sections:
     layout: close
     visual: invitation
     label: "The Invitation"
-    heading: "Let's explore what SubZeroDev could become."
+    heading: "Partner with SubZeroDev"
     lead:
       - "Explore opportunities to commercialize existing technology, bring selected products to market, and expand the creation ecosystem through strategic partnerships and investment."
       - "For prospective clients, commercial partners and investors: additional resources, partners and people could help enable the following. These are areas for discussion, not commitments."
