@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "title": "SubZeroDev — Investor Introduction",
+  "description": "An independent engineering consultancy and AI-assisted product studio, exploring three complementary commercial opportunities: engineering services, software products and a creation ecosystem.",
+  "reviewedOn": "2026-12-22",
+  "sections": [
+    {
+      "id": "introduction",
+      "layout": "title",
+      "visual": "hero",
+      "label": "SubZeroDev",
+      "heading": "From Code to Commerce",
+      "lead": [
+        "An independent, AI-assisted software engineering consultancy and product studio.",
+        "More than two decades of engineering experience, a growing ecosystem of independently developed software and creation tools, and reusable technology, pointing to three complementary commercial opportunities."
+      ],
+      "items": [
+        {
+          "title": "Engineering Consultancy",
+          "text": "The most direct route to paid engagements: architecture, modernization, delivery and embedded technical leadership."
+        },
+        {
+          "title": "AI-Assisted Product Studio",
+          "text": "Opportunities to commercialize existing products and develop new ones, alone or with partners."
+        },
+        {
+          "title": "GodComplex Creation Ecosystem",
+          "text": "A potential platform-scale opportunity within the broader product ecosystem, for creators, developers and publishers."
+        }
+      ],
+      "links": [
+        {
+          "label": "Explore the opportunity",
+          "href": "#opportunity"
+        },
+        {
+          "label": "Explore the portfolio",
+          "href": "https://portfolio.subzerodev.com/"
+        }
+      ]
+    },
+    {
+      "id": "opportunity",
+      "layout": "columns",
+      "visual": "paths",
+      "label": "The Opportunity",
+      "heading": "Three Commercial Opportunities",
+      "lead": [
+        "The opportunities are complementary and at different stages, and each needs its own validation."
+      ],
+      "items": [
+        {
+          "title": "Engineering Consultancy",
+          "text": "The most direct prospective route to paid engagements, for businesses, engineering organizations and agencies.",
+          "points": [
+            "Assessments and architecture",
+            "Modernization and delivery",
+            "Embedded senior engineering"
+          ]
+        },
+        {
+          "title": "AI-Assisted Product Studio",
+          "text": "Opportunities to commercialize existing products and develop new ones, for founders, businesses and software users.",
+          "points": [
+            "Desktop software and developer tooling",
+            "Commissioned development and partnerships",
+            "Licensing and distribution"
+          ]
+        },
+        {
+          "title": "GodComplex Creation Ecosystem",
+          "text": "A potential platform-scale opportunity within the product ecosystem, for developers, creators, publishers and educators.",
+          "points": [
+            "Engine and creator tooling",
+            "Interactive content and publishing",
+            "Embedded and white-label experiences"
+          ]
+        }
+      ],
+      "closing": [
+        "Audiences, mechanisms and validation steps are set out under Commercial Pathways."
+      ]
+    },
+    {
+      "id": "founder",
+      "layout": "statement",
+      "visual": "credentials",
+      "label": "The Founder",
+      "heading": "20+ Years of Engineering",
+      "lead": [
+        "More than 20 years of software engineering, architecture and technical leadership experience across startups, SMEs and enterprise environments.",
+        "Founder and Principal Software Architect."
+      ],
+      "points": [
+        "Director of Software Engineering",
+        "Principal Engineer",
+        "Principal Software Architect",
+        "Technical Lead",
+        "Hands-on software and platform development",
+        "Engineering standards, automation and delivery"
+      ],
+      "links": [
+        {
+          "label": "Professional CV and portfolio",
+          "href": "https://portfolio.subzerodev.com/"
+        }
+      ]
+    },
+    {
+      "id": "commercial-track-record",
+      "layout": "cards",
+      "visual": "proof",
+      "label": "Commercial Track Record",
+      "heading": "Commercial Track Record",
+      "items": [
+        {
+          "title": "Derivco Sports",
+          "text": "Enterprise engineering delivery and technical leadership.",
+          "points": [
+            "Initiated and contributed to a reusable software delivery framework.",
+            "Helped standardize delivery across approximately 430 projects, eight teams and 60 engineers."
+          ]
+        },
+        {
+          "title": "EnsembleVideo",
+          "text": "Product architecture and engineering leadership for Symphony Video's commercial video platform.",
+          "points": [
+            "Directed software engineering for the flagship product.",
+            "Contributed to product architecture, installation and upgrade automation."
+          ]
+        },
+        {
+          "title": "Inventive Group / NetAssure",
+          "text": "Architecture and implementation of a commercial network-assurance application.",
+          "points": [
+            "Combined monitoring, operational alerts and support workflows.",
+            "Delivered an integrated software product addressing operational needs."
+          ]
+        },
+        {
+          "title": "Granted US Patent — 9,262,545 B2",
+          "text": "Named co-inventor on a granted United States patent, \"Distributed video content management and sharing system\", granted in 2016. The patent is cited as prior professional work and is held by its assignee.",
+          "links": [
+            {
+              "label": "Professional portfolio",
+              "href": "https://portfolio.subzerodev.com/"
+            }
+          ]
+        }
+      ],
+      "closing": [
+        "These examples represent previous professional experience, not client engagements undertaken by SubZeroDev."
+      ]
+    },
+    {
+      "id": "consultancy",
+      "layout": "columns",
+      "visual": "groups",
+      "label": "Engineering Consultancy",
+      "heading": "Engineering Consultancy",
+      "lead": [
+        "An independent engineering consultancy connecting strategic technical decisions with practical implementation, and the most direct prospective route to paid engagements.",
+        "Engagements can be structured around a specific technical challenge, a product delivery initiative or an ongoing engineering partnership."
+      ],
+      "items": [
+        {
+          "title": "Build",
+          "points": [
+            "Custom software and product development",
+            "Desktop software and distribution",
+            "Stateful and simulation systems"
+          ]
+        },
+        {
+          "title": "Improve",
+          "points": [
+            "Software architecture and modernization",
+            "Integration and automation",
+            "AI-assisted engineering"
+          ]
+        },
+        {
+          "title": "Deliver",
+          "points": [
+            "Platform and delivery engineering",
+            "Technical leadership",
+            "Engineering practices and delivery automation"
+          ]
+        }
+      ],
+      "closing": [
+        "Two parallel routes: subcontracting for agencies and other consultancies, and direct SubZeroDev client engagements.",
+        "Engagements include focused assessments, hands-on delivery, modernization, technical leadership, embedded senior engineering and fractional architecture."
+      ]
+    },
+    {
+      "id": "product-studio",
+      "layout": "cards",
+      "visual": "families",
+      "label": "AI-Assisted Product Studio",
+      "heading": "Build. Reuse. Validate. Distribute.",
+      "lead": [
+        "The studio builds working products, reuses engineering already completed, and evaluates which opportunities merit wider distribution and commercialization. Independently developed products already exist across games and interactive creation, desktop software and developer tooling."
+      ],
+      "items": [
+        {
+          "title": "Build",
+          "text": "Develop products independently, or commission and co-develop them with founders and businesses.",
+          "points": [
+            "Games and interactive creation",
+            "Desktop software",
+            "Developer tooling and platforms"
+          ]
+        },
+        {
+          "title": "Reuse",
+          "text": "Shared engineering foundations are intended to shorten the path from an idea to a working product."
+        },
+        {
+          "title": "Validate",
+          "text": "Test selected products with audiences through demonstrations, pilots and customer discovery."
+        },
+        {
+          "title": "Distribute and partner",
+          "text": "Explore licensing, distribution and product partnerships for products that show promise."
+        }
+      ],
+      "closing": [
+        "The later slides show the products that ground this proposition."
+      ],
+      "links": [
+        {
+          "label": "Explore the complete project catalogue",
+          "href": "https://portfolio.subzerodev.com/"
+        }
+      ]
+    },
+    {
+      "id": "shared-technology",
+      "layout": "cards",
+      "visual": "layers",
+      "label": "Shared Technology",
+      "heading": "Reusable by Design",
+      "lead": [
+        "Reusable engineering foundations are intended to shorten the path from an idea to a working product."
+      ],
+      "items": [
+        {
+          "title": "Application foundations",
+          "status": "preview",
+          "text": "Reusable application capabilities covering identity, user access, application infrastructure and shared components.",
+          "links": [
+            {
+              "label": "SubZeroDev.Platform",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform"
+            }
+          ]
+        },
+        {
+          "title": "Software distribution",
+          "status": "in-development",
+          "text": "Shared foundations for software releases, installation, updating and licensing."
+        },
+        {
+          "title": "Engineering automation",
+          "status": "preview",
+          "text": "Reusable development workflows, automated delivery processes and software acceptance tooling.",
+          "links": [
+            {
+              "label": "Development automation",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.Automation"
+            }
+          ]
+        },
+        {
+          "title": "AI-assisted engineering",
+          "status": "available",
+          "text": "Structured engineering workflows that combine architectural decisions, implementation automation, independent review and verification.",
+          "links": [
+            {
+              "label": "SubZeroDev.AgentKit",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
+            }
+          ]
+        },
+        {
+          "title": "Creation ecosystem",
+          "status": "preview",
+          "text": "A deterministic engine, creator tooling for authoring campaigns and a browser player for finished content, together forming the foundation for interactive worlds and simulation-driven experiences. The engine, the authoring tools and the player are at different stages.",
+          "links": [
+            {
+              "label": "SubZeroDev.GodComplex Engine",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.GameEngine"
+            }
+          ]
+        }
+      ],
+      "closing": [
+        "Not every product uses every foundation. The foundations are at different stages, and their commercial value remains to be validated."
+      ]
+    },
+    {
+      "id": "godcomplex",
+      "layout": "cards",
+      "visual": "workflow",
+      "label": "GodComplex",
+      "heading": "GodComplex: A Creation Ecosystem",
+      "lead": [
+        "SubZeroDev.GodComplex connects a reusable game and simulation engine, creator tooling and a player, so that other people could create, publish and play interactive experiences. It is a potential platform-scale opportunity within the broader product ecosystem."
+      ],
+      "steps": [
+        {
+          "label": "Creator"
+        },
+        {
+          "label": "Studio",
+          "status": "preview"
+        },
+        {
+          "label": "Campaign content"
+        },
+        {
+          "label": "SubZeroDev.Adventures",
+          "status": "available"
+        }
+      ],
+      "items": [
+        {
+          "title": "SubZeroDev.GodComplex Engine",
+          "status": "available",
+          "text": "Reusable game and simulation technology that allows interactive rules and mechanics to be developed once and used across different experiences.",
+          "links": [
+            {
+              "label": "Explore the engine",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.GameEngine"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.Studio",
+          "status": "preview",
+          "text": "Creator-oriented tooling for authoring, editing and balancing interactive campaigns, including AI-assisted authoring capabilities.",
+          "links": [
+            {
+              "label": "Explore Studio",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.Studio"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.Adventures",
+          "status": "available",
+          "text": "A browser-based player demonstrating how independently created campaigns can become playable interactive experiences.",
+          "links": [
+            {
+              "label": "Explore Adventures",
+              "href": "https://adventures.subzerodev.com/"
+            }
+          ]
+        }
+      ],
+      "closing": [
+        "Potential audiences are game and simulation developers, writers, creators, publishers and educators. Engine licensing, creator subscriptions and publishing models are proposed commercial mechanisms, not services in operation."
+      ]
+    },
+    {
+      "id": "interactive-experiences",
+      "layout": "cards",
+      "visual": "channels",
+      "label": "Interactive Experiences",
+      "heading": "New Channels for Interactive Content",
+      "lead": [
+        "The existing creation ecosystem provides a foundation for exploring additional delivery channels and commercial applications."
+      ],
+      "items": [
+        {
+          "title": "Interactive publishing",
+          "status": "proposed",
+          "text": "Enable writers, game designers and independent creators to publish original scenarios, campaigns and interactive stories, with possible premium content and subscriptions."
+        },
+        {
+          "title": "Embedded experiences",
+          "status": "proposed",
+          "text": "Allow interactive experiences to become part of third-party websites, applications and digital products, through possible API access and integrations."
+        },
+        {
+          "title": "Developer integrations",
+          "status": "proposed",
+          "text": "Explore SDK licensing and integrations for game and simulation developers who want to build on reusable interactive technology, subject to readiness and rights."
+        },
+        {
+          "title": "White-label experiences",
+          "status": "proposed",
+          "text": "Explore branded interactive experiences for publishers, media companies, educators and other organizations, through possible white-label licensing."
+        },
+        {
+          "title": "Creator distribution",
+          "status": "proposed",
+          "text": "Enable creators to share and distribute their authorized original work, through a possible marketplace."
+        },
+        {
+          "title": "Education and simulation",
+          "status": "concept",
+          "text": "Explore interactive learning, training exercises, decision-based scenarios and industry-specific simulations."
+        }
+      ],
+      "closing": [
+        "These are potential extensions of the existing technology, not deployed integrations, established partnerships or an existing marketplace."
+      ]
+    },
+    {
+      "id": "ai-assisted-creation",
+      "layout": "columns",
+      "visual": "workflow",
+      "label": "AI-Assisted Creation",
+      "heading": "Create with AI. Play Without It.",
+      "lead": [
+        "Creators could describe, develop and refine interactive experiences with compatible AI tools alongside traditional authoring, while play never depends on a particular model provider."
+      ],
+      "steps": [
+        {
+          "label": "Creative idea"
+        },
+        {
+          "label": "AI-assisted authoring",
+          "status": "proposed"
+        },
+        {
+          "label": "Validated game content"
+        },
+        {
+          "label": "Playable experience",
+          "status": "available"
+        }
+      ],
+      "items": [
+        {
+          "title": "Existing creation tooling",
+          "status": "preview",
+          "text": "Studio provides a foundation for authoring, editing and balancing interactive campaigns."
+        },
+        {
+          "title": "Natural-language creation",
+          "status": "proposed",
+          "text": "Explore workflows that turn creators' ideas into structured, editable, validated content that plays through the same deterministic ecosystem."
+        },
+        {
+          "title": "AI interoperability",
+          "status": "proposed",
+          "text": "Enable compatible external AI agents and model providers to take part in creation, including through MCP-compatible clients."
+        },
+        {
+          "title": "Independent playback",
+          "status": "available",
+          "text": "Authored campaign content already plays deterministically in the browser, without calling an AI service during play."
+        },
+        {
+          "title": "Flexible AI services",
+          "status": "proposed",
+          "text": "Explore optional bring-your-own-key use, managed usage credits and subscriptions for creators who prefer them."
+        }
+      ],
+      "closing": [
+        "AI is meant to be useful within a creative ecosystem, not to make play depend on a model provider. Traditional manual authoring remains a first-class part of the experience."
+      ]
+    },
+    {
+      "id": "games",
+      "layout": "cards",
+      "visual": "showcase",
+      "label": "Games and Interactive Products",
+      "heading": "Original Games",
+      "lead": [
+        "Independently developed games and interactive products show different genres and interaction models, and are candidates for wider distribution."
+      ],
+      "items": [
+        {
+          "title": "Project Air",
+          "status": "preview",
+          "text": "A browser-based basketball game featuring dunk contests, three-point competitions, multiple play modes and replays.",
+          "points": [
+            "Playable browser experience.",
+            "Mobile interaction continues to be refined."
+          ],
+          "links": [
+            {
+              "label": "Play Project Air",
+              "href": "https://projectair.subzerodev.com/"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.HollowMoon",
+          "status": "preview",
+          "text": "A gothic action-adventure game focused on combat, exploration and persistent campaigns.",
+          "links": [
+            {
+              "label": "Explore Windows preview releases",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.HollowMoon.Releases/releases/latest"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.Adventures",
+          "status": "available",
+          "text": "A collection and player of interactive, decision-driven campaigns powered by SubZeroDev.GodComplex.",
+          "links": [
+            {
+              "label": "Explore Adventures",
+              "href": "https://adventures.subzerodev.com/"
+            }
+          ]
+        },
+        {
+          "title": "Ogre in the Slow Lane",
+          "status": "preview",
+          "text": "A playable satirical life simulation exploring everyday decisions, personal development and the absurdities of modern life.",
+          "links": [
+            {
+              "label": "Explore the game",
+              "href": "https://ogrelife.subzerodev.com/"
+            }
+          ]
+        },
+        {
+          "title": "Original games and creator platform",
+          "status": "concept",
+          "text": "Explore a broader ecosystem of original games, reusable creation tools and independently published creator content."
+        }
+      ],
+      "closing": [
+        "A wider game distribution and creator ecosystem remains a future opportunity, not an established commercial storefront."
+      ]
+    },
+    {
+      "id": "desktop-software",
+      "layout": "cards",
+      "visual": "showcase",
+      "label": "Desktop Software",
+      "heading": "Desktop Productivity",
+      "lead": [
+        "Desktop software and productivity tools show the product ecosystem extending beyond games, and are candidates for individual licenses and software bundles."
+      ],
+      "items": [
+        {
+          "title": "SubZeroDev.FileManager",
+          "status": "preview",
+          "text": "A modern file-management experience for organizing and working with files.",
+          "links": [
+            {
+              "label": "Preview releases",
+              "href": "https://github.com/AbsoluteZeroDev/SubZeroDev.FileManager.Releases"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.Cleaner",
+          "status": "preview",
+          "text": "A Windows disk cleanup and review utility emphasizing visibility and user-controlled removal.",
+          "links": [
+            {
+              "label": "Preview releases",
+              "href": "https://github.com/AbsoluteZeroDev/SubZeroDev.Cleaner.Releases"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.Media",
+          "status": "preview",
+          "text": "A cross-platform media browser for exploring, organizing and working with digital media.",
+          "links": [
+            {
+              "label": "Preview releases",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.Media.Releases"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.HotCorners",
+          "status": "preview",
+          "text": "A Windows desktop productivity utility that associates screen corners with configurable actions.",
+          "links": [
+            {
+              "label": "Preview releases",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.HotCorners.Releases"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.WindowManager",
+          "status": "in-development",
+          "text": "An extensible desktop environment exploring alternative ways to organize and interact with the Windows desktop. Public builds are virtual-machine acceptance prereleases, not a finished desktop environment.",
+          "links": [
+            {
+              "label": "Explore WindowManager",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.WindowManager"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "developer-tools",
+      "layout": "cards",
+      "visual": "layers",
+      "label": "Developer Tools",
+      "heading": "Developer Tools & Infrastructure",
+      "lead": [
+        "Reusable infrastructure supporting engineering teams and AI-assisted development, and candidates for tooling, integration services and licensing."
+      ],
+      "items": [
+        {
+          "title": "SubZeroDev.AgentKit",
+          "status": "available",
+          "text": "A structured approach to AI-assisted software engineering, connecting design decisions, implementation and verification.",
+          "links": [
+            {
+              "label": "Explore AgentKit",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.MemoryKit",
+          "status": "preview",
+          "text": "Persistent, inspectable memory for software applications and AI-assisted workflows, currently available for evaluation through the public source repository. A published package is not yet available.",
+          "links": [
+            {
+              "label": "Explore MemoryKit",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.Workspace",
+          "status": "preview",
+          "text": "Reusable tooling for preparing and managing AI-assisted software development environments, distributed as a public container image with published setup documentation.",
+          "links": [
+            {
+              "label": "Explore Workspace",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.Workspace"
+            },
+            {
+              "label": "Setup documentation",
+              "href": "https://workspace.subzerodev.com/"
+            }
+          ]
+        },
+        {
+          "title": "SubZeroDev.Platform",
+          "status": "preview",
+          "text": "Reusable application foundations supporting the development of multiple software products.",
+          "links": [
+            {
+              "label": "Explore the platform",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform"
+            }
+          ]
+        },
+        {
+          "title": "Engineering automation",
+          "status": "preview",
+          "text": "Reusable engineering tooling for development workflows, software distribution and application verification, available as public source rather than a packaged release.",
+          "links": [
+            {
+              "label": "Explore Automation",
+              "href": "https://github.com/The-Running-Dev/SubZeroDev.Automation"
+            }
+          ]
+        }
+      ],
+      "closing": [
+        "Each offers a distinct potential path to wider distribution and commercialization."
+      ],
+      "links": [
+        {
+          "label": "Complete project catalogue",
+          "href": "https://portfolio.subzerodev.com/"
+        }
+      ]
+    },
+    {
+      "id": "emerging-opportunities",
+      "layout": "cards",
+      "visual": "concepts",
+      "label": "Emerging Opportunities",
+      "heading": "What's Next?",
+      "lead": [
+        "Beyond the current product portfolio, SubZeroDev is exploring additional opportunities that may benefit from its existing engineering capabilities."
+      ],
+      "items": [
+        {
+          "title": "Real-world social connections",
+          "status": "concept",
+          "text": "An offline-first social platform centered on meeting people through conversation, shared interests and real-world activities."
+        },
+        {
+          "title": "AI development coordination",
+          "status": "concept",
+          "text": "Software for coordinating engineering tasks, AI-assisted development workflows, implementation evidence and collaboration between developers and agents."
+        },
+        {
+          "title": "Desktop operating environment",
+          "status": "concept",
+          "text": "Explore a broader desktop operating environment built around reusable desktop software and a customizable user experience."
+        },
+        {
+          "title": "Original games and creative experiences",
+          "status": "concept",
+          "text": "Develop additional original games and explore reusable creation workflows that allow creators to produce and distribute their own interactive content."
+        },
+        {
+          "title": "Industry-specific interactive systems",
+          "status": "concept",
+          "text": "Explore applying interactive and simulation technology to education, training, decision-making and specialized business scenarios."
+        }
+      ],
+      "closing": [
+        "These directions are exploratory and secondary to the propositions above. They are not launched businesses, customer commitments or promises of future delivery."
+      ]
+    },
+    {
+      "id": "commercial-pathways",
+      "layout": "columns",
+      "visual": "lanes",
+      "label": "Commercial Pathways",
+      "heading": "Potential Revenue Models",
+      "lead": [
+        "Each opportunity has its own audience, mechanisms and next validation step. The mechanisms are hypotheses to test, not established revenue streams."
+      ],
+      "items": [
+        {
+          "title": "Engineering Consultancy",
+          "text": "Startups, SMEs, enterprises, engineering organizations and development agencies.",
+          "points": [
+            "Consulting engagements and technical assessments",
+            "Subcontracting for agencies and consultancies",
+            "Retainers, embedded engineering and fractional architecture",
+            "Technical leadership",
+            "Next: pilot engagements and customer discovery"
+          ]
+        },
+        {
+          "title": "AI-Assisted Product Studio",
+          "text": "Founders and businesses needing products, consumers, IT professionals, developers and engineering organizations.",
+          "points": [
+            "Commissioned development and product partnerships",
+            "Desktop software: individual licenses and bundles",
+            "SubZeroDev.Platform: possible hosted services and licensing",
+            "Developer automation: tooling, integration services and licensing",
+            "Next: product demonstrations and distribution experiments"
+          ]
+        },
+        {
+          "title": "GodComplex Creation Ecosystem",
+          "text": "Game and simulation developers, writers, creators, players, publishers, educators and media companies.",
+          "points": [
+            "Engine: SDK licensing and integrations, subject to readiness and rights",
+            "Studio: creator subscriptions or a hosted service",
+            "Adventures: premium content, authorized marketplace and subscriptions",
+            "Embedded and white-label: licensing, API access and integrations",
+            "AI creation: optional BYOK, managed usage credits and subscriptions",
+            "Next: creator and publishing pilots"
+          ]
+        }
+      ],
+      "closing": [
+        "Next milestones are customer discovery, focused pilots, demonstrations and distribution experiments, to learn which offerings customers value. These are potential routes, not existing revenue, profitability, traction or services."
+      ]
+    },
+    {
+      "id": "invitation",
+      "layout": "close",
+      "visual": "invitation",
+      "label": "The Invitation",
+      "heading": "Partner with SubZeroDev",
+      "lead": [
+        "Explore opportunities to commercialize existing technology, bring selected products to market, and expand the creation ecosystem through strategic partnerships and investment.",
+        "For prospective clients, commercial partners and investors: additional resources, partners and people could help enable the following. These are areas for discussion, not commitments."
+      ],
+      "items": [
+        {
+          "title": "Customer discovery and pilots",
+          "text": "Commercial execution, pilot projects and market validation to learn which offerings customers value."
+        },
+        {
+          "title": "Product readiness and distribution",
+          "text": "Bringing selected products to market with the readiness and distribution they need."
+        },
+        {
+          "title": "Creative and business partnerships",
+          "text": "Creator and publishing partnerships, and business and creative capabilities that complement the engineering."
+        }
+      ],
+      "closing": [
+        "Explore the work. Discuss a specific opportunity. See where a partnership could begin."
+      ],
+      "links": [
+        {
+          "label": "Professional portfolio and project catalogue",
+          "href": "https://portfolio.subzerodev.com/"
+        }
+      ]
+    }
+  ]
+}
