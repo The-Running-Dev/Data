@@ -57,7 +57,7 @@
  "sections": [
   {
    "id": "f-s1-0-overview-our-shared-engineerin",
-   "title": "0. Overview — Our shared engineering challenge",
+   "title": "0. Overview — Our Shared Engineering Challenge",
    "blocks": [
     {
      "id": "f-1",
@@ -112,7 +112,7 @@
   },
   {
    "id": "f-s2-0-1-the-scale-of-the-ecosystem",
-   "title": "0.1. The scale of the ecosystem",
+   "title": "0.1. The Scale of the Ecosystem",
    "blocks": [
     {
      "id": "f-8",
@@ -180,7 +180,7 @@
        "Default-branch tracked blobs"
       ]
      ],
-     "heading": "December 23 GitHub audit"
+     "heading": "December 23 GitHub Audit"
     },
     {
      "id": "f-9",
@@ -201,7 +201,7 @@
      "kind": "diagram",
      "caption": "Repository composition",
      "source": "pie showData\n    title Audited repositories\n    \"Public repositories\" : 47\n    \"Private repositories\" : 17",
-     "heading": "Repository composition"
+     "heading": "Repository Composition"
     },
     {
      "id": "f-12",
@@ -214,7 +214,7 @@
      "kind": "diagram",
      "caption": "Engineering infrastructure and repository coverage",
      "source": "xychart-beta\n    title \"Engineering infrastructure and repository coverage\"\n    x-axis [\"Merged PR activity\", \"CI definitions\", \"Governance definitions\", \"Design document sets\", \"Test-related files\"]\n    y-axis \"Repositories\" 0 --> 64\n    bar [51, 45, 56, 32, 39]",
-     "heading": "Repository breadth"
+     "heading": "Repository Breadth"
     },
     {
      "id": "f-14",
@@ -269,7 +269,7 @@
        "**4,814**"
       ]
      ],
-     "heading": "Repository categories"
+     "heading": "Repository Categories"
     },
     {
      "id": "f-16",
@@ -296,7 +296,7 @@
      "kind": "diagram",
      "caption": "Selected higher-activity repositories",
      "source": "xychart-beta\n    title \"Selected higher-activity repositories\"\n    x-axis [\"GameEngine\", \"AgentKit\", \"Platform\", \"SkyNetHR\", \"Journal\", \"GitService\", \"HotCorners\", \"Dashboard\", \"Adventures\", \"SubZeroDev.com\", \"Licensing\", \"WinGet\"]\n    y-axis \"Merged PRs\" 0 --> 650\n    bar [618, 447, 392, 329, 280, 233, 179, 150, 148, 131, 128, 120]",
-     "heading": "Project-level activity"
+     "heading": "Project-Level Activity"
     },
     {
      "id": "f-20",
@@ -311,7 +311,7 @@
      "paragraphs": [
       "During the development of this ecosystem, a commercial review-tool provider proposed a charge of approximately $1,000 per month because it interpreted my usage as resembling a 30-person development organization."
      ],
-     "heading": "Productivity and commercial tool usage"
+     "heading": "Productivity and Commercial Tool Usage"
     },
     {
      "id": "f-22",
@@ -331,7 +331,7 @@
   },
   {
    "id": "f-s3-1-1-original-december-9-snapshot",
-   "title": "1.1. Original December 9 snapshot and December 23 reassessment",
+   "title": "1.1. Original December 9 Snapshot and December 23 Reassessment",
    "blocks": [
     {
      "id": "f-24",
@@ -449,7 +449,7 @@
      "paragraphs": [
       "I began looking for reusable pieces ten to fifteen years ago, long before today's language models. My experience with opinionated frameworks taught me that getting the first application running quickly is not the same as keeping the tenth application flexible. When later requirements exceed a framework's assumptions, workarounds can become their own maintenance burden. My objective is to compose independently useful capabilities around an application's needs, not shape every application around one framework."
      ],
-     "heading": "Composition over prescription — the architectural choice behind the Atlas"
+     "heading": "Composition over Prescription — The Architectural Choice Behind the Atlas"
     },
     {
      "id": "f-38",
@@ -483,7 +483,7 @@
   },
   {
    "id": "f-s4-1-2-domain-a-game-engine-authori",
-   "title": "1.2. Domain A — Game engine, authoring, content and contracts",
+   "title": "1.2. Domain A — Game Engine, Authoring, Content and Contracts",
    "blocks": [
     {
      "id": "f-42",
@@ -581,7 +581,7 @@
        "0.19.2 (Studio 0.2.2)"
       ]
      ],
-     "heading": "Inspected version evidence"
+     "heading": "Inspected Version Evidence"
     },
     {
      "id": "f-51",
@@ -639,7 +639,7 @@
   },
   {
    "id": "f-s5-1-3-domain-b-hosted-games-state",
-   "title": "1.3. Domain B — Hosted games, state ownership and identity",
+   "title": "1.3. Domain B — Hosted Games, State Ownership and Identity",
    "blocks": [
     {
      "id": "f-57",
@@ -693,7 +693,7 @@
   },
   {
    "id": "f-s6-1-4-domain-c-desktop-application",
-   "title": "1.4. Domain C — Desktop applications, shared updates and licensing",
+   "title": "1.4. Domain C — Desktop Applications, Shared Updates and Licensing",
    "blocks": [
     {
      "id": "f-63",
@@ -766,7 +766,7 @@
   },
   {
    "id": "f-s7-1-5-domain-d-websites-knowledge",
-   "title": "1.5. Domain D — Websites, knowledge flows and reusable UI",
+   "title": "1.5. Domain D — Websites, Knowledge Flows and Reusable UI",
    "blocks": [
     {
      "id": "f-72",
@@ -852,7 +852,7 @@
      "paragraphs": [
       "A live site-content change established that data can evolve independently of the deployed application build. This is a practical example of separating authoring, validation, publication and runtime presentation, and of verifying the actual consumer rather than relying on a successful build alone."
      ],
-     "heading": "Measured live content delivery (S31.7, December 22)"
+     "heading": "Measured Live Content Delivery (S31.7, December 22)"
     },
     {
      "id": "f-83",
@@ -904,7 +904,7 @@
   },
   {
    "id": "f-s8-1-6-domain-e-build-deployment-go",
-   "title": "1.6. Domain E — Build, deployment, governance and operations",
+   "title": "1.6. Domain E — Build, Deployment, Governance and Operations",
    "blocks": [
     {
      "id": "f-86",
@@ -991,7 +991,7 @@
   },
   {
    "id": "f-s9-1-7-domain-f-agentic-developer-i",
-   "title": "1.7. Domain F — Agentic developer infrastructure",
+   "title": "1.7. Domain F — Agentic Developer Infrastructure",
    "blocks": [
     {
      "id": "f-93",
@@ -1134,7 +1134,7 @@
      "paragraphs": [
       "Workspace provides repeatable environment preparation and controlled integration setup."
      ],
-     "heading": "Workspace and local inference"
+     "heading": "Workspace and Local Inference"
     },
     {
      "id": "f-110",
@@ -1156,7 +1156,7 @@
      "paragraphs": [
       "PluginContract defines a versioned plugin protocol independently of any one implementation."
      ],
-     "heading": "Plugin infrastructure"
+     "heading": "Plugin Infrastructure"
     },
     {
      "id": "f-113",
@@ -1200,7 +1200,7 @@
   },
   {
    "id": "f-s10-1-8-domain-g-engineering-verific",
-   "title": "1.8. Domain G — Engineering verification and independent acceptance",
+   "title": "1.8. Domain G — Engineering Verification and Independent Acceptance",
    "blocks": [
     {
      "id": "f-117",
@@ -1309,7 +1309,7 @@
   },
   {
    "id": "f-s11-1-9-domain-h-commercial-applicat",
-   "title": "1.9. Domain H — Commercial applications of the engineering ecosystem",
+   "title": "1.9. Domain H — Commercial Applications of the Engineering Ecosystem",
    "blocks": [
     {
      "id": "f-130",
@@ -1372,7 +1372,7 @@
   },
   {
    "id": "f-s12-2-1-the-methodology-predates-thi",
-   "title": "2.1. The methodology predates this application",
+   "title": "2.1. The Methodology Predates This Application",
    "blocks": [
     {
      "id": "f-138",
@@ -1450,7 +1450,7 @@
   },
   {
    "id": "f-s13-2-2-the-actual-engineering-lifec",
-   "title": "2.2. The actual engineering lifecycle",
+   "title": "2.2. The Actual Engineering Lifecycle",
    "blocks": [
     {
      "id": "f-144",
@@ -1483,7 +1483,7 @@
   },
   {
    "id": "f-s14-2-3-the-chronological-progressio",
-   "title": "2.3. The chronological progression",
+   "title": "2.3. The Chronological Progression",
    "blocks": [
     {
      "id": "f-148",
@@ -1558,7 +1558,7 @@
   },
   {
    "id": "f-s15-3-1-august-10-concentration-of-m",
-   "title": "3.1. August 10 — Concentration of model consumption",
+   "title": "3.1. August 10 — Concentration of Model Consumption",
    "blocks": [
     {
      "id": "f-154",
@@ -1591,7 +1591,7 @@
   },
   {
    "id": "f-s16-3-2-august-24-estate-wide-teleme",
-   "title": "3.2. August 24 — Estate-wide telemetry",
+   "title": "3.2. August 24 — Estate-Wide Telemetry",
    "blocks": [
     {
      "id": "f-158",
@@ -1678,7 +1678,7 @@
      "kind": "diagram",
      "caption": "Context warning distribution",
      "source": "pie showData\n    title Primary sessions by context-warning classification\n    \"Exceeded the warning threshold\" : 70\n    \"Did not exceed the threshold\" : 254",
-     "heading": "Context warning distribution"
+     "heading": "Context Warning Distribution"
     },
     {
      "id": "f-163",
@@ -1713,7 +1713,7 @@
      "kind": "diagram",
      "caption": "Housekeeping overhead",
      "source": "pie showData\n    title Primary-session classification\n    \"Housekeeping-only sessions\" : 219\n    \"Other sessions\" : 105",
-     "heading": "Housekeeping overhead"
+     "heading": "Housekeeping Overhead"
     },
     {
      "id": "f-166",
@@ -1727,7 +1727,7 @@
      "kind": "diagram",
      "caption": "Repeated cleanup",
      "source": "pie showData\n    title Recorded cleanup invocations\n    \"Repeat cleanup in already-cleaned sessions\" : 42\n    \"Other cleanup invocations\" : 92",
-     "heading": "Repeated cleanup"
+     "heading": "Repeated Cleanup"
     },
     {
      "id": "f-168",
@@ -1749,7 +1749,7 @@
      "paragraphs": [
       "The engineering process was changed to address that overhead:"
      ],
-     "heading": "Changes made in response"
+     "heading": "Changes Made in Response"
     },
     {
      "id": "f-171",
@@ -1795,7 +1795,7 @@
   },
   {
    "id": "f-s17-3-3-workflow-evaluations-and-mod",
-   "title": "3.3. Workflow evaluations and model selection",
+   "title": "3.3. Workflow Evaluations and Model Selection",
    "blocks": [
     {
      "id": "f-176",
@@ -1885,7 +1885,7 @@
   },
   {
    "id": "f-s18-3-4-memorykit-retrieval-quality",
-   "title": "3.4. MemoryKit — Retrieval quality and latency",
+   "title": "3.4. MemoryKit — Retrieval Quality and Latency",
    "blocks": [
     {
      "id": "f-182",
@@ -1925,7 +1925,7 @@
        "58"
       ]
      ],
-     "heading": "Subsequent retrieval evaluations"
+     "heading": "Subsequent Retrieval Evaluations"
     },
     {
      "id": "f-185",
@@ -1991,7 +1991,7 @@
      "paragraphs": [
       "The November 9 report documents a synthetic benchmark comparing automatic context retrieval and explicit browsing/selection."
      ],
-     "heading": "MemoryKit navigation through AgentKit"
+     "heading": "MemoryKit Navigation Through AgentKit"
     },
     {
      "id": "f-192",
@@ -2064,7 +2064,7 @@
   },
   {
    "id": "f-s19-3-5-local-model-implementation-a",
-   "title": "3.5. Local-model implementation — A real engineering task",
+   "title": "3.5. Local-Model Implementation — A Real Engineering Task",
    "blocks": [
     {
      "id": "f-199",
@@ -2119,7 +2119,7 @@
   },
   {
    "id": "f-s20-3-6-gameengine-recorded-performa",
-   "title": "3.6. GameEngine — Recorded performance baseline",
+   "title": "3.6. GameEngine — Recorded Performance Baseline",
    "blocks": [
     {
      "id": "f-206",
@@ -2181,7 +2181,7 @@
        "19"
       ]
      ],
-     "heading": "Qualification evidence"
+     "heading": "Qualification Evidence"
     },
     {
      "id": "f-209",
@@ -2195,7 +2195,7 @@
       "Two December 1, 2026 recordings.",
       "One warm-up, followed by five measured runs for each row."
      ],
-     "heading": "Benchmark conditions"
+     "heading": "Benchmark Conditions"
     },
     {
      "id": "f-210",
@@ -2258,7 +2258,7 @@
        "0.01"
       ]
      ],
-     "heading": "Simulation latency by accepted-action history"
+     "heading": "Simulation Latency by Accepted-Action History"
     },
     {
      "id": "f-212",
@@ -2341,7 +2341,7 @@
        "135,080,091 B"
       ]
      ],
-     "heading": "Session state and adapter write volume"
+     "heading": "Session State and Adapter Write Volume"
     },
     {
      "id": "f-217",
@@ -2402,7 +2402,7 @@
        "345.70"
       ]
      ],
-     "heading": "Map density"
+     "heading": "Map Density"
     },
     {
      "id": "f-222",
@@ -2470,7 +2470,7 @@
        "263.2"
       ]
      ],
-     "heading": "Concurrent sessions"
+     "heading": "Concurrent Sessions"
     },
     {
      "id": "f-226",
@@ -2532,7 +2532,7 @@
        "28.8 KiB"
       ]
      ],
-     "heading": "Cache experiments"
+     "heading": "Cache Experiments"
     },
     {
      "id": "f-231",
@@ -2560,7 +2560,7 @@
      "paragraphs": [
       "All seven scenario final-state digests matched:"
      ],
-     "heading": "Correctness across repeat recordings"
+     "heading": "Correctness Across Repeat Recordings"
     },
     {
      "id": "f-235",
@@ -2614,7 +2614,7 @@
      "paragraphs": [
       "These results identify meaningful cost and scaling constraints."
      ],
-     "heading": "Engineering judgment"
+     "heading": "Engineering Judgment"
     },
     {
      "id": "f-238",
@@ -2650,7 +2650,7 @@
   },
   {
    "id": "f-s21-3-7-windowmanager-actual-operati",
-   "title": "3.7. WindowManager — Actual operating-system acceptance",
+   "title": "3.7. WindowManager — Actual Operating-System Acceptance",
    "blocks": [
     {
      "id": "f-242",
@@ -2831,7 +2831,7 @@
   },
   {
    "id": "f-s22-3-8-the-qualification-infrastruc",
-   "title": "3.8. The qualification infrastructure is itself qualified",
+   "title": "3.8. The Qualification Infrastructure Is Itself Qualified",
    "blocks": [
     {
      "id": "f-258",
@@ -2920,7 +2920,7 @@
   },
   {
    "id": "f-s23-3-9-why-these-measurements-matte",
-   "title": "3.9. Why these measurements matter for ACDC",
+   "title": "3.9. Why These Measurements Matter for ACDC",
    "blocks": [
     {
      "id": "f-263",
@@ -2982,7 +2982,7 @@
   },
   {
    "id": "f-s25-4-1-selected-comparable-weekly-o",
-   "title": "4.1. Selected comparable weekly output measurements",
+   "title": "4.1. Selected Comparable Weekly Output Measurements",
    "blocks": [
     {
      "id": "f-269",
@@ -3060,7 +3060,7 @@
   },
   {
    "id": "f-s26-4-2-complete-longitudinal-record",
-   "title": "4.2. Complete longitudinal record",
+   "title": "4.2. Complete Longitudinal Record",
    "blocks": [
     {
      "id": "f-272",
@@ -3150,7 +3150,7 @@
      "kind": "diagram",
      "caption": "Selected GameEngine reported test-suite snapshots",
      "source": "xychart-beta\n    title \"Selected GameEngine reported test-suite snapshots\"\n    x-axis [\"Aug 24\", \"Sep 7\", \"Sep 21\", \"Dec 1\"]\n    y-axis \"Tests recorded\" 0 --> 3500\n    bar [1395, 1618, 1705, 3273]",
-     "heading": "Example test-suite snapshots"
+     "heading": "Example Test-Suite Snapshots"
     },
     {
      "id": "f-274",
@@ -3170,7 +3170,7 @@
   },
   {
    "id": "f-s27-4-3-shared-agentkit-adoption",
-   "title": "4.3. Shared AgentKit adoption",
+   "title": "4.3. Shared AgentKit Adoption",
    "blocks": [
     {
      "id": "f-276",
@@ -3225,7 +3225,7 @@
   },
   {
    "id": "f-s28-4-4-shared-ci-adoption",
-   "title": "4.4. Shared CI adoption",
+   "title": "4.4. Shared CI Adoption",
    "blocks": [
     {
      "id": "f-282",
@@ -3251,7 +3251,7 @@
   },
   {
    "id": "f-s29-4-5-review-economics",
-   "title": "4.5. Review economics",
+   "title": "4.5. Review Economics",
    "blocks": [
     {
      "id": "f-285",
@@ -3284,7 +3284,7 @@
   },
   {
    "id": "f-s30-4-6-engineering-judgment",
-   "title": "4.6. Engineering judgment",
+   "title": "4.6. Engineering Judgment",
    "blocks": [
     {
      "id": "f-289",
@@ -3403,7 +3403,7 @@
   },
   {
    "id": "f-s32-6-1-experienced-failure-modes",
-   "title": "6.1. Experienced failure modes",
+   "title": "6.1. Experienced Failure Modes",
    "blocks": [
     {
      "id": "f-303",
@@ -3493,7 +3493,7 @@
   },
   {
    "id": "f-s33-6-2-security-and-controlled-capa",
-   "title": "6.2. Security and controlled capabilities",
+   "title": "6.2. Security and Controlled Capabilities",
    "blocks": [
     {
      "id": "f-308",
@@ -3564,7 +3564,7 @@
   },
   {
    "id": "f-s34-7-1-context-engineering",
-   "title": "7.1. Context engineering",
+   "title": "7.1. Context Engineering",
    "blocks": [
     {
      "id": "f-316",
@@ -3621,7 +3621,7 @@
   },
   {
    "id": "f-s35-7-2-intentional-model-selection",
-   "title": "7.2. Intentional model selection",
+   "title": "7.2. Intentional Model Selection",
    "blocks": [
     {
      "id": "f-322",
@@ -3657,7 +3657,7 @@
   },
   {
    "id": "f-s36-7-3-build-versus-buy",
-   "title": "7.3. Build versus buy",
+   "title": "7.3. Build versus Buy",
    "blocks": [
     {
      "id": "f-326",
@@ -3794,7 +3794,7 @@
   },
   {
    "id": "f-s38-8-1-netassure-commercial-typescr",
-   "title": "8.1. NetAssure — Commercial TypeScript and integration architecture",
+   "title": "8.1. NetAssure — Commercial TypeScript and Integration Architecture",
    "blocks": [
     {
      "id": "f-337",
@@ -3894,7 +3894,7 @@
   },
   {
    "id": "f-s39-8-2-additional-historical-eviden",
-   "title": "8.2. Additional historical evidence",
+   "title": "8.2. Additional Historical Evidence",
    "blocks": [
     {
      "id": "f-347",
@@ -4018,7 +4018,7 @@
   },
   {
    "id": "f-s41-9-1-the-original-delivery-initia",
-   "title": "9.1. The original delivery initiative",
+   "title": "9.1. The Original Delivery Initiative",
    "blocks": [
     {
      "id": "f-357",
@@ -4074,7 +4074,7 @@
   },
   {
    "id": "f-s42-9-2-expansion-through-real-use",
-   "title": "9.2. Expansion through real use",
+   "title": "9.2. Expansion Through Real Use",
    "blocks": [
     {
      "id": "f-363",
@@ -4114,7 +4114,7 @@
   },
   {
    "id": "f-s43-9-3-retained-framework-growth",
-   "title": "9.3. Retained framework growth",
+   "title": "9.3. Retained Framework Growth",
    "blocks": [
     {
      "id": "f-368",
@@ -4175,7 +4175,7 @@
        "Approximately 60"
       ]
      ],
-     "heading": "Organizational scope"
+     "heading": "Organizational Scope"
     },
     {
      "id": "f-371",
@@ -4390,7 +4390,7 @@
   },
   {
    "id": "f-s47-11-1-direct-agentic-developer-pl",
-   "title": "11.1. Direct agentic developer-platform projects",
+   "title": "11.1. Direct Agentic Developer-Platform Projects",
    "blocks": [
     {
      "id": "f-397",
@@ -4455,7 +4455,7 @@
   },
   {
    "id": "f-s48-11-2-delivery-and-operational-in",
-   "title": "11.2. Delivery and operational infrastructure",
+   "title": "11.2. Delivery and Operational Infrastructure",
    "blocks": [
     {
      "id": "f-399",
@@ -4547,7 +4547,7 @@
   },
   {
    "id": "f-s49-11-3-platform-integration-contra",
-   "title": "11.3. Platform, integration contracts and security",
+   "title": "11.3. Platform, Integration Contracts and Security",
    "blocks": [
     {
      "id": "f-402",
@@ -4607,7 +4607,7 @@
   },
   {
    "id": "f-s50-11-4-real-product-consumers",
-   "title": "11.4. Real product consumers",
+   "title": "11.4. Real Product Consumers",
    "blocks": [
     {
      "id": "f-404",
@@ -4698,7 +4698,7 @@
   },
   {
    "id": "f-s51-11-5-supporting-website-and-stru",
-   "title": "11.5. Supporting website and structured-data components",
+   "title": "11.5. Supporting Website and Structured-Data Components",
    "blocks": [
     {
      "id": "f-409",
@@ -4753,7 +4753,7 @@
   },
   {
    "id": "f-s52-11-6-release-repositories-and-di",
-   "title": "11.6. Release repositories and disposable execution proofs",
+   "title": "11.6. Release Repositories and Disposable Execution Proofs",
    "blocks": [
     {
      "id": "f-411",
@@ -4819,7 +4819,7 @@
       "[Data](https://github.com/The-Running-Dev/Data)",
       "Local networking, sorting, Spotify-related utilities and creative projects identified in the original technical Atlas."
      ],
-     "heading": "Additional infrastructure outside the 64-repository audit scope"
+     "heading": "Additional Infrastructure Outside the 64-Repository Audit Scope"
     },
     {
      "id": "f-414",
@@ -4876,7 +4876,7 @@
   },
   {
    "id": "f-s54-12-1-must-have-qualifications-8",
-   "title": "12.1. Must-have qualifications — 8",
+   "title": "12.1. Must-Have Qualifications — 8",
    "blocks": [
     {
      "id": "f-420",
@@ -4934,7 +4934,7 @@
   },
   {
    "id": "f-s55-12-2-beneficial-qualifications-6",
-   "title": "12.2. Beneficial qualifications — 6",
+   "title": "12.2. Beneficial Qualifications — 6",
    "blocks": [
     {
      "id": "f-421",
@@ -4982,7 +4982,7 @@
   },
   {
    "id": "f-s56-12-3-set-direction-and-own-outco",
-   "title": "12.3. Set direction and own outcomes — 5 responsibilities",
+   "title": "12.3. Set Direction and Own Outcomes — 5 Responsibilities",
    "blocks": [
     {
      "id": "f-422",
@@ -5019,7 +5019,7 @@
   },
   {
    "id": "f-s57-12-4-build-the-foundations-3-res",
-   "title": "12.4. Build the foundations — 3 responsibilities",
+   "title": "12.4. Build the Foundations — 3 Responsibilities",
    "blocks": [
     {
      "id": "f-423",
@@ -5048,7 +5048,7 @@
   },
   {
    "id": "f-s58-12-5-integrate-agents-and-broade",
-   "title": "12.5. Integrate agents and broaden the cycle — 5 responsibilities",
+   "title": "12.5. Integrate Agents and Broaden the Cycle — 5 Responsibilities",
    "blocks": [
     {
      "id": "f-424",
@@ -5085,7 +5085,7 @@
   },
   {
    "id": "f-s59-12-6-measure-learn-and-adapt-3-r",
-   "title": "12.6. Measure, learn and adapt — 3 responsibilities",
+   "title": "12.6. Measure, Learn and Adapt — 3 Responsibilities",
    "blocks": [
     {
      "id": "f-425",
@@ -5114,7 +5114,7 @@
   },
   {
    "id": "f-s60-12-7-visual-alignment-map",
-   "title": "12.7. Visual alignment map",
+   "title": "12.7. Visual Alignment Map",
    "blocks": [
     {
      "id": "f-426",
@@ -5171,7 +5171,7 @@
   },
   {
    "id": "f-s62-13-0-personal-workflow-orchestra",
-   "title": "13.0. Personal workflow orchestration — December 26 source refresh (post-audit)",
+   "title": "13.0. Personal Workflow Orchestration — December 26 Source Refresh (Post-Audit)",
    "blocks": [
     {
      "id": "f-432",
@@ -5240,7 +5240,7 @@
   },
   {
    "id": "f-s63-13-1-application-studio-and-six",
-   "title": "13.1. Application Studio and six application-specific proposed workflows",
+   "title": "13.1. Application Studio and Six Application-Specific Proposed Workflows",
    "blocks": [
     {
      "id": "f-437",
@@ -5303,7 +5303,7 @@
        "M04, M07, R14, R15, R16"
       ]
      ],
-     "heading": "Six proposed application-specific workflows"
+     "heading": "Six Proposed Application-Specific Workflows"
     },
     {
      "id": "f-441",
@@ -5322,7 +5322,7 @@
   },
   {
    "id": "f-s64-13-2-real-demonstration-evidence",
-   "title": "13.2. Demonstration evidence and qualification",
+   "title": "13.2. Demonstration Evidence and Qualification",
    "blocks": [
     {
      "id": "f-443",
@@ -5342,7 +5342,7 @@
   },
   {
    "id": "f-s65-13-3-narration-voice-interaction",
-   "title": "13.3. Narration & Voice Interaction — applied AI orchestration case study (December 25–26)",
+   "title": "13.3. Narration & Voice Interaction — Applied AI Orchestration Case Study (December 25–26)",
    "blocks": [
     {
      "id": "f-448",
@@ -5408,7 +5408,7 @@
        "Record decoded duration, timing coverage/error, latency or real-time factor only when measured; validate final clock, negative paths, retry, stale approvals and deterministic game commands"
       ]
      ],
-     "heading": "Engineering choices and qualification"
+     "heading": "Engineering Choices and Qualification"
     },
     {
      "id": "f-454",
@@ -5458,7 +5458,7 @@
        "Proposed; release only tested extracted functions"
       ]
      ],
-     "heading": "Candidate public n8n showcase — release-gated"
+     "heading": "Candidate Public n8n Showcase — Release-Gated"
     },
     {
      "id": "f-456",
@@ -5473,13 +5473,13 @@
      "paragraphs": [
       "The relevance to Staff Platform Engineer, Agentic Engineering is the ability to discover a common capability, design contracts, integrate actual AI and automation services, retain deterministic product boundaries, evaluate quality and provide reusable examples. TTS/STT is not necessarily an LLM; this is integration and orchestration evidence, not a model training or fine-tuning claim. It is a starting point for collaboration, not proof that every organizational responsibility has already been fulfilled in n8n's environment."
      ],
-     "heading": "Evidence reuse and role qualification"
+     "heading": "Evidence Reuse and Role Qualification"
     }
    ]
   },
   {
    "id": "f-s66-13-4-december-26-evidence-sweep",
-   "title": "13.4. Recent product examples — from architecture to implementation",
+   "title": "13.4. Recent Product Examples — From Architecture to Implementation",
    "blocks": [
     {
      "id": "f-458",
@@ -5494,7 +5494,7 @@
      "paragraphs": [
       "I run the workflow orchestration, durable jobs and speech generation locally while the audio output is accessible outside that system. I listen to the Journal podcast in Apple Podcasts using its feed URL. The media delivery surface is separate from the workflow controller, and I am refining the voices."
      ],
-     "heading": "Publishing and operating a product without deploying the workflow controller"
+     "heading": "Publishing and Operating a Product without Deploying the Workflow Controller"
     },
     {
      "id": "f-460",
@@ -5509,7 +5509,7 @@
      "paragraphs": [
       "I moved the consultancy plan into an addressable [Consulting section](https://subzerodev.com/consulting/). Its actual route/source provides 16 pages spanning the overview, eight services, engagement models, case-study index and three individual cases, and Engineering in Practice. The services cover architecture/modernization, custom software, DevOps/platform engineering, technical leadership, AI-assisted engineering, desktop distribution, systems integration/automation and advanced stateful/simulation systems. The four engagement models are technical assessment, delivery, embedded senior engineering and ongoing partnership. It clarifies that hands-on implementation is part of the offering when within scope; agent-assisted implementation uses agreed designs, contracts and acceptance criteria with independent review."
      ],
-     "heading": "Consulting: engineering history connected to current software"
+     "heading": "Consulting: Engineering History Connected to Current Software"
     },
     {
      "id": "f-462",
@@ -5558,7 +5558,7 @@
      "paragraphs": [
       "Four different site sections shared a navigation problem: filtering, search, fragment-based disclosures and addressable navigation links. One visual section-tabs primitive now serves the four modes while their own semantics remain distinct. Browser regression work caught a Back-navigation fragment reset and 320px large-text overflow; both were fixed. Public PR #198 reports typecheck, 765 tests passed, artifact qualification 383 passed/one screenshot test skipped, and browser checks at 1440px and 390px. These were scoped checks, not a complete screen-reader or accessibility audit."
      ],
-     "heading": "Composition instead of a mandatory framework: one reusable navigation primitive"
+     "heading": "Composition Instead of a Mandatory Framework: One Reusable Navigation Primitive"
     },
     {
      "id": "f-466",
@@ -5573,7 +5573,7 @@
      "paragraphs": [
       "Since the December 24 import, Project Air has undergone substantial development. The [technical case study](https://blog.subzerodev.com/i-built-a-dunk-contest-then-built-a-tool-to-choreograph-dunks/) describes the simulation and dunk authoring lab."
      ],
-     "heading": "Project Air: an authored simulation with independent acceptance"
+     "heading": "Project Air: An Authored Simulation with Independent Acceptance"
     },
     {
      "id": "f-468",
@@ -5599,7 +5599,7 @@
      "paragraphs": [
       "On December 23 I articulated inspection first for third-party agent skills. S66–S68 now implement a bounded, local intake gate rather than a general sandbox:"
      ],
-     "heading": "AgentKit: skill intake rather than skill trust"
+     "heading": "AgentKit: Skill Intake Rather than Skill Trust"
     },
     {
      "id": "f-471",
@@ -5622,7 +5622,7 @@
   },
   {
    "id": "f-s67-13-5-december-26-technical-serie",
-   "title": "13.5. December 26 technical series — evidence beyond the portfolio",
+   "title": "13.5. December 26 Technical Series — Evidence Beyond the Portfolio",
    "blocks": [
     {
      "id": "f-476",
@@ -5797,7 +5797,7 @@
   },
   {
    "id": "f-s69-16-closing-what-we-could-work-on",
-   "title": "16. Closing — What we could work on together",
+   "title": "16. Closing — What We Could Work on Together",
    "blocks": [
     {
      "id": "f-486",
@@ -5894,7 +5894,7 @@
   },
   {
    "id": "x-e-s1-a-shared-engineering-problem",
-   "title": "Supporting detail: A shared engineering problem",
+   "title": "Supporting Detail: A Shared Engineering Problem",
    "blocks": [
     {
      "id": "e-3",
@@ -5914,7 +5914,7 @@
   },
   {
    "id": "x-e-s2-1-engineering-output",
-   "title": "Supporting detail: Engineering output",
+   "title": "Supporting Detail: Engineering Output",
    "blocks": [
     {
      "id": "e-13",
@@ -5941,7 +5941,7 @@
      "kind": "diagram",
      "caption": "Selected State of Dev weekly development reports",
      "source": "xychart-beta\n    title \"Selected State of Dev weekly development reports\"\n    x-axis [\"Sep 7\", \"Sep 21\", \"Sep 28\", \"Oct 5\", \"Oct 12\", \"Oct 19\", \"Oct 26\", \"Nov 2\", \"Nov 9\", \"Nov 16\", \"Nov 23\", \"Nov 30\"]\n    y-axis \"Merged PRs reported\" 0 --> 275\n    bar [141, 161, 254, 253, 123, 35, 176, 133, 125, 36, 153, 245]",
-     "heading": "Longitudinal development record"
+     "heading": "Longitudinal Development Record"
     },
     {
      "id": "e-17",
@@ -5961,7 +5961,7 @@
   },
   {
    "id": "x-e-s3-2-projects-as-code",
-   "title": "Supporting detail: Projects as Code",
+   "title": "Supporting Detail: Projects as Code",
    "blocks": [
     {
      "id": "e-19",
@@ -5974,7 +5974,7 @@
   },
   {
    "id": "x-e-s4-3-shared-agentic-platform-capabi",
-   "title": "Supporting detail: Shared agentic platform capabilities",
+   "title": "Supporting Detail: Shared Agentic Platform Capabilities",
    "blocks": [
     {
      "id": "o-6",
@@ -6007,7 +6007,7 @@
   },
   {
    "id": "x-e-s5-4-the-products-give-the-infrastr",
-   "title": "Supporting detail: The products give the infrastructure a purpose",
+   "title": "Supporting Detail: The Products Give the Infrastructure a Purpose",
    "blocks": [
     {
      "id": "e-30",
@@ -6035,7 +6035,7 @@
      "paragraphs": [
       "Project Air now has a strict TypeScript simulation and a separate versioned dunk authoring model. The lab separates run/jump, turns and ball moves, and finish timing; it previews feasibility and turns the saved recipe into one-at-a-time player cues. It is not a consumer of GameEngine. Reported PR tests cover deterministic behavior, two-finger touch emulation, saved revisions, reload, offline play and import/export. Physical-device and sustained game-feel acceptance remain open."
      ],
-     "heading": "Optional recent product evidence — composition in use"
+     "heading": "Optional Recent Product Evidence — Composition in Use"
     },
     {
      "id": "e-34",
@@ -6076,7 +6076,7 @@
   },
   {
    "id": "x-e-s6-5-measurement-changes-the-engine",
-   "title": "Supporting detail: Measurement changes the engineering process",
+   "title": "Supporting Detail: Measurement Changes the Engineering Process",
    "blocks": [
     {
      "id": "e-39",
@@ -6120,7 +6120,7 @@
        "11,149"
       ]
      ],
-     "heading": "August development telemetry"
+     "heading": "August Development Telemetry"
     },
     {
      "id": "e-40",
@@ -6196,7 +6196,7 @@
   },
   {
    "id": "x-e-s7-6-qualifying-actual-software-beh",
-   "title": "Supporting detail: Qualifying actual software behavior",
+   "title": "Supporting Detail: Qualifying Actual Software Behavior",
    "blocks": [
     {
      "id": "e-56",
@@ -6269,7 +6269,7 @@
   },
   {
    "id": "x-e-s10-9-applying-n8n-to-my-own-enginee",
-   "title": "Supporting detail: Applying n8n to my own engineering work",
+   "title": "Supporting Detail: Applying n8n to My Own Engineering Work",
    "blocks": [
     {
      "id": "e-77",
@@ -6291,7 +6291,7 @@
      "paragraphs": [
       "The new series is documented in [I Built My Own AI Workflow Infrastructure with n8n](https://blog.subzerodev.com/i-built-my-own-ai-workflow-infrastructure-with-n8n/). It includes the working local job runner and the public podcast output, with measured results from actual implementation PRs and explicit limits. The remaining seven articles are available as optional evidence:"
      ],
-     "heading": "The implementation in practice — eight technical case studies"
+     "heading": "The Implementation in Practice — Eight Technical Case Studies"
     },
     {
      "id": "e-81",
@@ -6312,7 +6312,7 @@
      "paragraphs": [
       "I already had structured career and project data, a Journal, engineering evidence and skills for job search and CV matching. Instead of rebuilding those systems, I decided to compose them into a reusable application workspace. The intended application includes opportunity intake, evidence discovery, project-brief tracking, verification collection, application review and operational measurement. The three reading depths are projections from one canon. This is a separate application platform and six-workflow design, not an already completed integration. [I Just Wanted to Apply for a Job](https://blog.subzerodev.com/i-just-wanted-to-apply-for-a-job/) describes why I would have built it anyway."
      ],
-     "heading": "Application Studio: the portfolio project behind the application"
+     "heading": "Application Studio: The Portfolio Project Behind the Application"
     },
     {
      "id": "e-84",
@@ -6320,7 +6320,7 @@
      "paragraphs": [
       "I use a local n8n workflow to select a Journal article, orchestrate speech generation, review the result and publish an audio episode. I have listened to the published podcast in Apple Podcasts using the feed URL; voice quality is still being refined. BibleStudy already follows verses against audio. Those use cases led me to design a provider-neutral speech contract, a reusable player, stable character casting, alignment against final-render audio and optional speech input for Adventures. These shared capabilities are proposed. Inference never owns game state."
      ],
-     "heading": "Narration: from an actual workflow to a reusable capability"
+     "heading": "Narration: From an Actual Workflow to a Reusable Capability"
     },
     {
      "id": "e-85",
@@ -6335,7 +6335,7 @@
      "paragraphs": [
       "In AgentKit, I moved a December 23 inspection-first principle into concrete code: snapshot locally supplied skill text, inspect it without execution, require deliberate review and approval of the digest, verify on every read, compare updates and allow revocation. The S66–S68 changes are merged. The latest S68 PR reports 522 passing tests, three Windows skips and independent review/re-review; the terminal interaction test is not a real human approval. A pinned digest does not establish provenance or benign intent, and the gate is not a sandbox."
      ],
-     "heading": "Optional engineering trust case — implemented skill intake"
+     "heading": "Optional Engineering Trust Case — Implemented Skill Intake"
     }
    ]
   }
@@ -6346,7 +6346,7 @@
    "sections": [
     {
      "id": "o-s1-why-we-should-work-together",
-     "title": "A shared engineering problem",
+     "title": "A Shared Engineering Problem",
      "blocks": [
       {
        "id": "o-1",
@@ -6380,7 +6380,7 @@
    "sections": [
     {
      "id": "e-s1-a-shared-engineering-problem",
-     "title": "A shared engineering problem",
+     "title": "A Shared Engineering Problem",
      "blocks": [
       {
        "id": "e-1",
@@ -6428,7 +6428,7 @@
     },
     {
      "id": "e-s2-1-engineering-output",
-     "title": "1. Engineering output",
+     "title": "1. Engineering Output",
      "blocks": [
       {
        "id": "e-9",
@@ -6563,7 +6563,7 @@
     },
     {
      "id": "e-s4-3-shared-agentic-platform-capabi",
-     "title": "3. Shared agentic platform capabilities",
+     "title": "3. Shared Agentic Platform Capabilities",
      "blocks": [
       {
        "id": "e-26",
@@ -6620,7 +6620,7 @@
     },
     {
      "id": "e-s6-5-measurement-changes-the-engine",
-     "title": "4. Measurement changes the engineering process",
+     "title": "4. Measurement Changes the Engineering Process",
      "blocks": [
       {
        "id": "e-49",
@@ -6628,7 +6628,7 @@
        "paragraphs": [
         "MemoryKit's retrieval evaluations provide an example of a successful improvement that did not satisfy the complete qualification standard."
        ],
-       "heading": "Evaluating model and retrieval effectiveness"
+       "heading": "Evaluating Model and Retrieval Effectiveness"
       },
       {
        "id": "e-50",
@@ -6667,7 +6667,7 @@
     },
     {
      "id": "e-s7-6-qualifying-actual-software-beh",
-     "title": "5. Qualifying actual software behavior",
+     "title": "5. Qualifying Actual Software Behavior",
      "blocks": [
       {
        "id": "e-60",
@@ -6707,7 +6707,7 @@
     },
     {
      "id": "e-s8-7-organizational-adoption-and-te",
-     "title": "6. Organizational adoption and technical leadership",
+     "title": "6. Organizational Adoption and Technical Leadership",
      "blocks": [
       {
        "id": "e-66",
@@ -6792,7 +6792,7 @@
     },
     {
      "id": "e-s9-8-where-our-work-intersects",
-     "title": "7. Where our work intersects",
+     "title": "7. Where Our Work Intersects",
      "blocks": [
       {
        "id": "e-74",
@@ -6855,7 +6855,7 @@
     },
     {
      "id": "e-s10-9-applying-n8n-to-my-own-enginee",
-     "title": "8. Applying n8n to my own engineering work",
+     "title": "8. Applying n8n to My Own Engineering Work",
      "blocks": [
       {
        "id": "e-79",
@@ -6875,7 +6875,7 @@
     },
     {
      "id": "e-s11-what-we-could-develop-together",
-     "title": "What we could develop together",
+     "title": "What We Could Develop Together",
      "blocks": [
       {
        "id": "e-87",
