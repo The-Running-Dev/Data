@@ -1,0 +1,1217 @@
+{
+  "schemaVersion": 1,
+  "id": "grafana-staff-ai",
+  "slug": "grafana",
+  "title": "Why We Should Work Together",
+  "description": "A role-specific proposal for Staff AI Engineer at Grafana Labs: commercial observability, applied LLM systems, evaluation and production engineering.",
+  "reviewedOn": "2026-12-27",
+  "role": {
+    "company": "Grafana Labs",
+    "title": "Staff AI Engineer, Grafana AI/ML",
+    "retrievedOn": "2026-12-27",
+    "postingUrl": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004"
+  },
+  "links": [
+    {
+      "label": "Job listing",
+      "href": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    },
+    {
+      "label": "Contact",
+      "href": "https://subzerodev.com/contact/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-cv",
+      "title": "Professional CV and Employment Record",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/cvData.json",
+      "summary": "Commercial engineering and leadership experience from Symphony Video to VistaPrint and current independent studio.",
+      "observedOn": "2026-12-27",
+      "limitation": "Employment responsibilities are my own historical professional account."
+    },
+    {
+      "id": "ev-portfolio",
+      "title": "Portfolio and Project Catalogue",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/projects.json",
+      "summary": "Full public catalogue of historical and current systems, including commercial NetAssure, BI, AI tooling and infrastructure.",
+      "observedOn": "2026-12-27",
+      "limitation": "A repository or listing establishes relevant work, not customer adoption or production SLOs."
+    },
+    {
+      "id": "ev-grafana",
+      "title": "Grafana AI and Observability Product",
+      "access": "public",
+      "href": "https://grafana.com/ai/",
+      "summary": "Grafana’s AI product spans investigation, assistant workflows, agent telemetry and evaluation.",
+      "observedOn": "2026-12-27",
+      "limitation": "Employer context, not evidence of my own Grafana deployment."
+    },
+    {
+      "id": "ev-agent",
+      "title": "AgentKit — Agentic Engineering Pipeline",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/",
+      "summary": "Contract-driven planning, bounded execution, review, tests and acceptance with public source and scripts.",
+      "observedOn": "2026-12-27",
+      "limitation": "Independent engineering infrastructure; not an incident AI service."
+    },
+    {
+      "id": "ev-pilot",
+      "title": "AgentKit — Behavioral Regression Pilot",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/reports/behavioral-regression-pilot.md",
+      "summary": "Three deliberately distinct cases exercised across two planning commands; packet preparation, fixed criterion IDs, captured output, human grades and provenance verification.",
+      "observedOn": "2026-12-27",
+      "limitation": "Planning replays are not autonomous delivery or production incident correctness."
+    },
+    {
+      "id": "ev-usage",
+      "title": "AgentKit — Native LLM Usage Evidence",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/reports/usage-evidence-integration.md",
+      "summary": "October 29 producer smoke and six live planning captures; usage derived from native rollout evidence, not supplied totals.",
+      "observedOn": "2026-12-27",
+      "limitation": "Specific CLI/model and evidence scope; no billed cost or universal provider coverage."
+    },
+    {
+      "id": "ev-compare",
+      "title": "AgentKit — Baseline/Candidate Comparison",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/docs/workflow-comparison.md",
+      "summary": "Offline comparison of pinned cohorts and sealed assessments; distinct evaluator and human grades, disagreements, missing/invalid evidence and per-session usage.",
+      "observedOn": "2026-12-27",
+      "limitation": "Comparator implementation; no claim that every possible experiment has been run."
+    },
+    {
+      "id": "ev-memory",
+      "title": "MemoryKit — Portable Context Service",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/",
+      "summary": "Inspectible memory with namespace/lifecycle/provenance, CLI, HTTP, MCP and embeddable SDK; lexical recall and optional semantic selection.",
+      "observedOn": "2026-12-27",
+      "limitation": "No claim that experimental semantic recall is the default."
+    },
+    {
+      "id": "ev-memory-results",
+      "title": "MemoryKit — November 5 Qualification",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md",
+      "summary": "58 retrieval cases with 1,000 newer filler records, uncached calls, discovery plus independent verification and zero retries; linked machine-readable results.",
+      "observedOn": "2026-12-27",
+      "limitation": "Synthetic qualification on a shared laptop; cold p95 readiness failed. Historical run, not current local-model recommendation."
+    },
+    {
+      "id": "ev-workflows",
+      "title": "Working n8n Automation Gallery",
+      "access": "public",
+      "href": "https://workflows.subzerodev.com/workflows",
+      "summary": "Published workflows documenting AI jobs, digests and reusable operational automations.",
+      "observedOn": "2026-12-27",
+      "limitation": "Personal/internal workload; not enterprise AI availability or customer volume."
+    },
+    {
+      "id": "ev-podcast",
+      "title": "Operational Output — Journal Podcast Feed",
+      "access": "public",
+      "href": "https://podcasts.subzerodev.com/blog/feed.xml",
+      "summary": "Public output of the automated publishing ecosystem.",
+      "observedOn": "2026-12-27",
+      "limitation": "Output demonstrates an actual use case, not audience size or quality of every generated episode."
+    },
+    {
+      "id": "ev-git",
+      "title": "GitService — Constrained Agent Tools",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitService",
+      "summary": "MCP, HTTP and operator console; fixed capabilities, repository grants, path restrictions and audit trail.",
+      "observedOn": "2026-12-27",
+      "limitation": "Repository tool authorization, not Grafana data-source permissions or a generic sandbox."
+    },
+    {
+      "id": "ev-platform",
+      "title": "Platform — Operational Instrumentation",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/docs/docs/observability.md",
+      "summary": "OpenTelemetry traces/metrics, optional OTLP, structured log redaction/buffering, health/readiness and trace propagation.",
+      "observedOn": "2026-12-27",
+      "limitation": "Framework-level capability and documented implementation; no production SLO or compliance claim."
+    },
+    {
+      "id": "ev-outbox",
+      "title": "Platform — Durable Dispatch",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs",
+      "summary": "Durable event delivery implementation with linked tracing and retry/recovery semantics.",
+      "observedOn": "2026-12-27",
+      "limitation": "Application event transport, not exactly-once external actions."
+    },
+    {
+      "id": "ev-watchdog",
+      "title": "DockerWatchDog — Container Operations",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog",
+      "summary": "Health-event monitoring, restarts, dependent recovery, Uptime Kuma webhooks, live logs and Discord updates.",
+      "observedOn": "2026-12-27",
+      "limitation": "Rule-based automation; mounted Docker socket is privileged, not an LLM investigation or isolation boundary."
+    },
+    {
+      "id": "ev-netassure",
+      "title": "NetAssure Commercial Architecture",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/netassure/",
+      "summary": "Commercial network assurance application independently architected and implemented at Inventive, integrating monitoring, reports, alerts and support cases.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical system; current customer deployment and traffic unknown."
+    },
+    {
+      "id": "ev-netapi",
+      "title": "NetAssure API and Client Source",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/web-client/server",
+      "summary": "Historical Node/Express API, MariaDB persistence and external monitoring integrations.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical public copy, not a current service."
+    },
+    {
+      "id": "ev-netalerts",
+      "title": "NetAssure Serverless Notification Service",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/NotificationService",
+      "summary": "Independent AWS Lambda/SNS notification service and deployment configuration.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical implementation, not AI or present-day scale."
+    },
+    {
+      "id": "ev-mx",
+      "title": "MXToolbox — Commercial Diagnostics",
+      "access": "public",
+      "href": "https://mxtoolbox.com/aboutus.aspx",
+      "summary": "Public commercial DNS/email/delivery monitoring and diagnostics business; my role is recorded in the CV.",
+      "observedOn": "2026-12-27",
+      "limitation": "Company context; individual request rates and SLOs not claimed."
+    },
+    {
+      "id": "ev-vista",
+      "title": "Cimpress FY2023 Report — Vista Business Context",
+      "access": "public",
+      "href": "https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm",
+      "summary": "Company-reported annual report puts VistaPrint payments engineering in a real large commercial business context.",
+      "observedOn": "2026-12-27",
+      "limitation": "Company scale, not throughput of my team or AI features."
+    },
+    {
+      "id": "ev-derivco",
+      "title": "Derivco — Division-Level Delivery Platform",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/derivco/",
+      "summary": "Reusable Azure DevOps YAML framework adopted across division teams with joint contributions.",
+      "observedOn": "2026-12-27",
+      "limitation": "Approximately 430 projects, eight teams, 60 engineers are historical scope; not telemetry volume."
+    },
+    {
+      "id": "ev-contec",
+      "title": "Contec — Business Intelligence Implementation",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Contec-BusinessIntelligence",
+      "summary": "Historical commercial application repository and CV evidence of AWS, internal operational systems and analytics.",
+      "observedOn": "2026-12-27",
+      "limitation": "Does not establish number of users or AI-model use."
+    },
+    {
+      "id": "ev-ensemble",
+      "title": "Ensemble Video — Commercial Product History",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/ensemble-video/",
+      "summary": "Distributed video system, direct client requirements, delivery and installation automation.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical work; no current ownership or traffic assertion."
+    },
+    {
+      "id": "ev-patent",
+      "title": "US9262545B2 — Distributed Video Content",
+      "access": "public",
+      "href": "https://patents.google.com/patent/US9262545B2/en",
+      "summary": "Public patent for distributed video content management and sharing.",
+      "observedOn": "2026-12-27",
+      "limitation": "Evidence of earlier architecture; not claimed as an AI or observability invention."
+    },
+    {
+      "id": "ev-ci",
+      "title": "Reusable GitHub Actions Templates",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/GitHub-ActionTemplates",
+      "summary": "Versioned shared delivery automation for the current ecosystem.",
+      "observedOn": "2026-12-27",
+      "limitation": "Delivery infrastructure, not commercial customer count."
+    },
+    {
+      "id": "ev-runners",
+      "title": "Cross-Platform Self-Hosted Runners",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Runners",
+      "summary": "Windows and Docker Linux execution environments with deployment and operational documentation.",
+      "observedOn": "2026-12-27",
+      "limitation": "Personal/shared ecosystem capacity, not fleet-scale Kubernetes operational history."
+    },
+    {
+      "id": "ev-atlas",
+      "title": "Project and Architecture Catalogue",
+      "access": "public",
+      "href": "https://portfolio.subzerodev.com/",
+      "summary": "Public evidence of connected applications, services and engineering tooling.",
+      "observedOn": "2026-12-27",
+      "limitation": "Project catalogue includes work in progress."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-ai",
+      "statement": "I build AI-assisted engineering systems as products and workflows, not just individual prompts: AgentKit separates design, implementation, review and acceptance; Workflows turns model tasks into reusable automations.",
+      "kind": "documented",
+      "evidence": [
+        "ev-agent",
+        "ev-workflows"
+      ],
+      "caveat": "My current use is independent/internal; I am not claiming a commercial LLM incident product."
+    },
+    {
+      "id": "cl-eval",
+      "statement": "AgentKit includes a reproducible behavioral evaluation pipeline: pinned source and prompts, two phases, fixed rubric criteria, verified receipts, human grading, separately retained evaluator assessments, and offline baseline/candidate comparison.",
+      "kind": "documented",
+      "evidence": [
+        "ev-pilot",
+        "ev-compare",
+        "ev-usage"
+      ],
+      "caveat": "Six live capture slots were reported in October; the verifier checks evidence integrity, not semantic truth."
+    },
+    {
+      "id": "cl-usage",
+      "statement": "Native session usage is extracted from source rollouts, deduplicated and associated with the selected capture. Missing, partial and observed-zero evidence remain distinct, and usage does not change semantic grades.",
+      "kind": "documented",
+      "evidence": [
+        "ev-usage",
+        "ev-compare"
+      ],
+      "caveat": "One producer smoke is directly reconciled with native completion counters; usage is not an invoice."
+    },
+    {
+      "id": "cl-recall",
+      "statement": "I qualified semantic context retrieval with an explicit adversarial/held-out corpus and independent quoted-evidence verification. The final Codex configuration passed 58 of 58 retrieval cases, but its cold p95 was 37.8 seconds against a 10-second readiness gate.",
+      "kind": "measured",
+      "evidence": [
+        "ev-memory-results",
+        "ev-memory"
+      ],
+      "caveat": "Single November 5 synthetic run; quality passed, daily replacement readiness did not. No claim of production latency."
+    },
+    {
+      "id": "cl-qwen",
+      "statement": "During the same investigation a faster index-only verifier admitted unsupported context for five queries. Requiring verbatim evidence reduced that to one; the shipped Qwen run passed 52 of 58 cases at 29.2 seconds cold p95.",
+      "kind": "measured",
+      "evidence": [
+        "ev-memory-results"
+      ],
+      "caveat": "Historical controlled evidence, not a current dependency or proven single-variable speedup."
+    },
+    {
+      "id": "cl-automation",
+      "statement": "I use n8n-backed automations to coordinate model jobs, persistent results, human approval where an agent needs tools, and recurring publishing/digest workflows. The gallery and podcast feed expose examples of actual outputs.",
+      "kind": "documented",
+      "evidence": [
+        "ev-workflows",
+        "ev-podcast"
+      ],
+      "caveat": "Personal operational use; no unverified throughput, uptime or enterprise adoption figures."
+    },
+    {
+      "id": "cl-tooling",
+      "statement": "GitService exposes restricted repository operations over MCP and HTTP, with named capability checks, repository-specific grants, writable path boundaries and an audit trail.",
+      "kind": "documented",
+      "evidence": [
+        "ev-git"
+      ],
+      "caveat": "Tool authorization within its domain, not a guarantee of safe arbitrary tools."
+    },
+    {
+      "id": "cl-platform",
+      "statement": "I implemented reusable application observability: structured redacted logs, bounded buffering and drop evidence, OpenTelemetry traces/metrics with optional OTLP, readiness/liveness and trace context across durable dispatch.",
+      "kind": "documented",
+      "evidence": [
+        "ev-platform",
+        "ev-outbox"
+      ],
+      "caveat": "Framework capabilities, not a claim of prior Grafana Cloud deployment."
+    },
+    {
+      "id": "cl-watchdog",
+      "statement": "DockerWatchDog is an operational monitor and recovery service that responds to container health transitions, provides live logs and operator restart controls, integrates Uptime Kuma webhooks and notifies Discord.",
+      "kind": "documented",
+      "evidence": [
+        "ev-watchdog"
+      ],
+      "caveat": "Deterministic recovery; privileged Docker operations are not autonomous AI root-cause analysis."
+    },
+    {
+      "id": "cl-net",
+      "statement": "At Inventive I independently designed and implemented NetAssure for commercial network assurance: Zabbix, network/device monitoring, alerts, reports, support-case integrations, Node/Express, Angular, MariaDB and AWS Lambda/SNS.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-netassure",
+        "ev-netapi",
+        "ev-netalerts",
+        "ev-cv"
+      ],
+      "caveat": "Historical commercial context; no LLM use claimed for this system."
+    },
+    {
+      "id": "cl-blue",
+      "statement": "As co-founder and lead engineer of BlueLionHeart I owned the design of real-time sensor ingestion, AWS processing, predictive sewer-overflow detection and automated infrastructure alerts.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv"
+      ],
+      "caveat": "No unsupported municipal deployments, accuracy or sensor throughput asserted."
+    },
+    {
+      "id": "cl-mx",
+      "statement": "At MXToolbox I led R&D and flagship product design, implementation and testing while maintaining a commercial service used for network and email diagnostics.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-mx"
+      ],
+      "caveat": "Real commercial product ownership; my service traffic or operational impact is not quantified."
+    },
+    {
+      "id": "cl-vista",
+      "statement": "At VistaPrint I led payment-system engineering, implementing payment methods across React and .NET and coordinating architectural decisions for critical commercial workflows.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-vista"
+      ],
+      "caveat": "Business scale is not my own transaction count or AI experience."
+    },
+    {
+      "id": "cl-derivco",
+      "statement": "At Derivco I championed and co-developed the migration to reusable version-controlled Azure DevOps delivery pipelines with scope across approximately 430 projects, eight teams and 60 engineers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco"
+      ],
+      "caveat": "Division-wide adoption with contributors; not sole authorship or measured telemetry load."
+    },
+    {
+      "id": "cl-other",
+      "statement": "Contec involved AWS and internal BI/operational software across teams; Revionics involved mission-critical retail pricing and SQL/VoltDB prototyping; Symphony Video involved distributed video engineering, customer requirements and support/deployment automation.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-contec",
+        "ev-ensemble",
+        "ev-patent"
+      ],
+      "caveat": "Earlier commercial data and product work, not modern LLM systems."
+    },
+    {
+      "id": "cl-cloud",
+      "statement": "My cloud-native and full-stack experience covers AWS Lambda/SNS/ECS, Docker, Node/TypeScript, C#/.NET, React/Angular, SQL, reusable CI and self-hosted runners.",
+      "kind": "documented",
+      "evidence": [
+        "ev-netapi",
+        "ev-netalerts",
+        "ev-ci",
+        "ev-runners",
+        "ev-cv"
+      ],
+      "caveat": "Docker and AWS direct; no unsupported claim of extensive Kubernetes fleet or GCP operations."
+    },
+    {
+      "id": "cl-approach",
+      "statement": "I would bring the same discipline to an incident investigation assistant: collect permitted telemetry, preserve source-linked hypotheses, check supporting/contradictory signals, evaluate against known incidents, and keep remediation separate and explicitly authorized.",
+      "kind": "proposed",
+      "evidence": [
+        "ev-grafana",
+        "ev-pilot",
+        "ev-memory-results",
+        "ev-git",
+        "ev-platform"
+      ],
+      "caveat": "A proposed contribution, not a Grafana integration I have already built."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "m-case",
+      "value": "58/58",
+      "label": "Retrieval Cases Passed",
+      "scope": "Final updated Codex selector; synthetic 58-case, uncached quality gate with zero retries.",
+      "asOf": "2026-11-05",
+      "evidence": [
+        "ev-memory-results"
+      ]
+    },
+    {
+      "id": "m-cold",
+      "value": "37.8 s",
+      "label": "Cold p95 vs. 10 s Gate",
+      "scope": "Final Codex selector. Fails the latency readiness criterion despite passing retrieval quality.",
+      "asOf": "2026-11-05",
+      "evidence": [
+        "ev-memory-results"
+      ]
+    },
+    {
+      "id": "m-filler",
+      "value": "1,000",
+      "label": "Newer Filler Records",
+      "scope": "Artificial distractor corpus in each final qualification run, not number of customers.",
+      "asOf": "2026-11-05",
+      "evidence": [
+        "ev-memory-results"
+      ]
+    },
+    {
+      "id": "m-pilot",
+      "value": "6",
+      "label": "Live Planning Capture Slots",
+      "scope": "Three C2 scenarios across two commands; reported native evidence, not six successful autonomous tasks.",
+      "asOf": "2026-10-29",
+      "evidence": [
+        "ev-usage",
+        "ev-pilot"
+      ]
+    },
+    {
+      "id": "m-teams",
+      "value": "~430",
+      "label": "Projects in Shared Delivery Scope",
+      "scope": "Historical Derivco division standardization, with contributors; eight teams (~60 engineers).",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r-incident",
+      "group": "Responsibilities",
+      "text": "Own high-performance AI features for incident detection, triage and resolution."
+    },
+    {
+      "id": "r-prototype",
+      "group": "Responsibilities",
+      "text": "Prototype, validate and iterate with real users."
+    },
+    {
+      "id": "r-agents",
+      "group": "Responsibilities",
+      "text": "Ship agent and LLM workflows for operational analysis and investigation."
+    },
+    {
+      "id": "r-partners",
+      "group": "Responsibilities",
+      "text": "Collaborate with engineering, product, design and other stakeholders."
+    },
+    {
+      "id": "r-internal",
+      "group": "Responsibilities",
+      "text": "Improve alerting, runbook and engineering workflows."
+    },
+    {
+      "id": "r-maintain",
+      "group": "Responsibilities",
+      "text": "Take responsibility for scalable, maintainable user workflows and communicate trade-offs."
+    },
+    {
+      "id": "r-backend",
+      "group": "Working style",
+      "text": "Engineering depth in production backend or full-stack systems."
+    },
+    {
+      "id": "r-initiative",
+      "group": "Working style",
+      "text": "Own difficult ambiguous problems and take initiative."
+    },
+    {
+      "id": "r-practical",
+      "group": "Working style",
+      "text": "Apply AI practically in software development and product workflows."
+    },
+    {
+      "id": "r-iteration",
+      "group": "Working style",
+      "text": "Release, measure, learn and adapt rapidly."
+    },
+    {
+      "id": "r-collab",
+      "group": "Working style",
+      "text": "Work collaboratively and communicate across disciplines."
+    },
+    {
+      "id": "r-llm",
+      "group": "Required",
+      "text": "Practical experience with LLMs, prompts and generative-AI applications."
+    },
+    {
+      "id": "r-prod",
+      "group": "Required",
+      "text": "Build and maintain software users rely on in production."
+    },
+    {
+      "id": "r-cloud",
+      "group": "Required",
+      "text": "Cloud-native systems experience with AWS, Azure or GCP."
+    },
+    {
+      "id": "r-obs",
+      "group": "Required",
+      "text": "Observability and effective troubleshooting experience."
+    },
+    {
+      "id": "r-agent-framework",
+      "group": "Bonus",
+      "text": "Agent frameworks or multi-agent systems."
+    },
+    {
+      "id": "r-infra",
+      "group": "Bonus",
+      "text": "Containers, orchestration and infrastructure as code."
+    },
+    {
+      "id": "r-obs-tool",
+      "group": "Bonus",
+      "text": "Experience building observability tooling."
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "r-incident",
+      "status": "transferable",
+      "summary": "Commercial monitoring and current AI evaluation form complementary evidence; I have not shipped their combined use case in Grafana.",
+      "claims": [
+        "cl-net",
+        "cl-blue",
+        "cl-watchdog",
+        "cl-recall",
+        "cl-platform"
+      ],
+      "boundary": "No production LLM root-cause or incident response latency claim."
+    },
+    {
+      "requirement": "r-prototype",
+      "status": "direct",
+      "summary": "Customer requirements and MVP delivery precede AI; current retrieval experiments show evidence-led iteration.",
+      "claims": [
+        "cl-other",
+        "cl-net",
+        "cl-recall",
+        "cl-qwen"
+      ],
+      "boundary": "Independent AI evaluation is synthetic, not a measured customer feedback loop."
+    },
+    {
+      "requirement": "r-agents",
+      "status": "direct",
+      "summary": "Runnable internal AI workflows, an agent tool service and evaluation artifacts support this requirement.",
+      "claims": [
+        "cl-ai",
+        "cl-automation",
+        "cl-tooling",
+        "cl-eval"
+      ],
+      "boundary": "Domain application to Grafana incidents is proposed, not shipped."
+    },
+    {
+      "requirement": "r-partners",
+      "status": "direct",
+      "summary": "VistaPrint cross-team architecture, Derivco adoption and Symphony client requirements.",
+      "claims": [
+        "cl-vista",
+        "cl-derivco",
+        "cl-other"
+      ],
+      "boundary": "Historical team/user collaboration; no claim of Grafana team context."
+    },
+    {
+      "requirement": "r-internal",
+      "status": "direct",
+      "summary": "Rule-based recovery, commercial alerting and reusable engineering automation are direct evidence.",
+      "claims": [
+        "cl-watchdog",
+        "cl-net",
+        "cl-ai",
+        "cl-derivco"
+      ],
+      "boundary": "No claim of a Grafana-specific automated runbook."
+    },
+    {
+      "requirement": "r-maintain",
+      "status": "direct",
+      "summary": "Platform contracts, bounded telemetry and durable events plus commercial architecture.",
+      "claims": [
+        "cl-platform",
+        "cl-vista",
+        "cl-net",
+        "cl-cloud"
+      ],
+      "boundary": "No invented customer SLO or scale measurements."
+    },
+    {
+      "requirement": "r-backend",
+      "status": "direct",
+      "summary": "NetAssure, payments, flagship diagnostics and platform delivery.",
+      "claims": [
+        "cl-net",
+        "cl-vista",
+        "cl-mx",
+        "cl-cloud"
+      ],
+      "boundary": "Commercial production roles are independent of newer experimental AI."
+    },
+    {
+      "requirement": "r-initiative",
+      "status": "direct",
+      "summary": "Independent NetAssure delivery and Derivco engineering practice migration.",
+      "claims": [
+        "cl-net",
+        "cl-derivco",
+        "cl-blue"
+      ],
+      "boundary": "Historical scope and contribution are distinguished."
+    },
+    {
+      "requirement": "r-practical",
+      "status": "direct",
+      "summary": "AgentKit, Workflows and MemoryKit are actual artifacts.",
+      "claims": [
+        "cl-ai",
+        "cl-automation",
+        "cl-recall"
+      ],
+      "boundary": "Not claiming AI wrote every system or that all output is validated."
+    },
+    {
+      "requirement": "r-iteration",
+      "status": "direct",
+      "summary": "Recall qualification explicitly retains failure and changed approaches; CI and reusable commercial delivery.",
+      "claims": [
+        "cl-recall",
+        "cl-qwen",
+        "cl-derivco",
+        "cl-cloud"
+      ],
+      "boundary": "No generalized velocity or cost uplift claimed."
+    },
+    {
+      "requirement": "r-collab",
+      "status": "direct",
+      "summary": "Leadership and customer-facing architecture across VistaPrint, Derivco and Symphony.",
+      "claims": [
+        "cl-vista",
+        "cl-derivco",
+        "cl-other"
+      ],
+      "boundary": "No speculative people-manager scope at Grafana."
+    },
+    {
+      "requirement": "r-llm",
+      "status": "direct",
+      "summary": "Actual AI applications, evaluation corpus, workflow automation and independent verification.",
+      "claims": [
+        "cl-ai",
+        "cl-eval",
+        "cl-recall",
+        "cl-automation"
+      ],
+      "boundary": "Evidence is especially in independent/internal engineering."
+    },
+    {
+      "requirement": "r-prod",
+      "status": "direct",
+      "summary": "VistaPrint payments, MXToolbox diagnostics, NetAssure and earlier commercial applications.",
+      "claims": [
+        "cl-vista",
+        "cl-mx",
+        "cl-net",
+        "cl-other"
+      ],
+      "boundary": "No assertion that commercial roles were LLM products."
+    },
+    {
+      "requirement": "r-cloud",
+      "status": "direct",
+      "summary": "Historical AWS + Docker/ECS/Lambda and Azure DevOps delivery; current containerized stack.",
+      "claims": [
+        "cl-cloud",
+        "cl-net",
+        "cl-derivco"
+      ],
+      "boundary": "Azure DevOps is delivery tooling, not evidence of every Azure cloud service."
+    },
+    {
+      "requirement": "r-obs",
+      "status": "direct",
+      "summary": "NetAssure, MXToolbox, Platform OpenTelemetry, Docker health/recovery, AgentKit usage.",
+      "claims": [
+        "cl-net",
+        "cl-mx",
+        "cl-platform",
+        "cl-watchdog",
+        "cl-usage"
+      ],
+      "boundary": "Direct domain work, but no verified large Grafana deployment."
+    },
+    {
+      "requirement": "r-agent-framework",
+      "status": "direct",
+      "summary": "Provider-independent context/tool boundaries, workflows, agentic delivery and separate assessment.",
+      "claims": [
+        "cl-ai",
+        "cl-automation",
+        "cl-tooling",
+        "cl-eval"
+      ],
+      "boundary": "No unsupported LangChain or particular agent framework claim."
+    },
+    {
+      "requirement": "r-infra",
+      "status": "direct",
+      "summary": "AWS/ECS, Docker, reusable CI and container self-hosting; current private OpenTofu experience in CV.",
+      "claims": [
+        "cl-cloud",
+        "cl-watchdog",
+        "cl-derivco"
+      ],
+      "boundary": "No claim of Kubernetes production fleet ownership just because container experience is direct."
+    },
+    {
+      "requirement": "r-obs-tool",
+      "status": "direct",
+      "summary": "Commercial network assurance, diagnostics, container health, shared instrumented platform and native usage evidence.",
+      "claims": [
+        "cl-net",
+        "cl-mx",
+        "cl-platform",
+        "cl-watchdog",
+        "cl-usage"
+      ],
+      "boundary": "AgentKit is engineering telemetry, not a Prometheus/Grafana clone."
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-opening",
+      "title": "Why We Should Work Together",
+      "blocks": [
+        {
+          "id": "full-intro",
+          "kind": "text",
+          "paragraphs": [
+            "Grafana is tackling a problem I find genuinely interesting: turning the enormous amount of evidence generated by software systems into useful engineering decisions. The difficult part is not making a model produce an explanation. It is making that explanation useful, justified, and trustworthy enough for someone dealing with an incident.",
+            "I have spent more than two decades building and operating software across commercial products, shared engineering platforms and my own product ecosystem. My recent work applies LLMs to engineering workflows, with explicit evaluation and evidence. My earlier work includes commercial diagnostics, real-time monitoring, payment systems and network assurance. The intersection is why this particular role makes sense."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-commercial",
+      "title": "Commercial Observability Before LLMs",
+      "blocks": [
+        {
+          "id": "commercial-intro",
+          "kind": "text",
+          "paragraphs": [
+            "NetAssure, MXToolbox and BlueLionHeart are the most direct domain connections. They represent different forms of the same operational problem: ingest signals, make them intelligible, identify problems and make the result useful to people responsible for operating systems."
+          ]
+        },
+        {
+          "id": "commercial-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-net",
+            "cl-mx",
+            "cl-blue"
+          ]
+        },
+        {
+          "id": "commercial-context",
+          "kind": "text",
+          "paragraphs": [
+            "NetAssure is particularly relevant because I built the full path, not merely a dashboard: monitoring integrations, persisted state, application/API, reporting, alerting and support-case workflows. The historical source still lets you inspect those decisions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-ai",
+      "title": "Practical LLM Systems, Not a List of Tools",
+      "blocks": [
+        {
+          "id": "ai-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-ai",
+            "cl-automation",
+            "cl-tooling"
+          ]
+        },
+        {
+          "id": "ai-connection",
+          "kind": "text",
+          "paragraphs": [
+            "The common design is model-independent workflow and tool contracts, durable context, bounded permissions, and a human-operated acceptance boundary. Those are useful when AI has to work with operational telemetry and privileged systems rather than answer isolated prompts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-eval",
+      "title": "An Evaluation Pipeline You Can Inspect",
+      "blocks": [
+        {
+          "id": "eval-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "m-pilot",
+            "m-case",
+            "m-cold",
+            "m-filler"
+          ]
+        },
+        {
+          "id": "eval-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-eval",
+            "cl-usage",
+            "cl-recall",
+            "cl-qwen"
+          ]
+        },
+        {
+          "id": "eval-insight",
+          "kind": "text",
+          "paragraphs": [
+            "The most important result here is the failed latency gate. A feature can retrieve everything in a test corpus and still be too slow to use. The unsupported-context experiment makes the second point: fast evidence selection is not enough if it attributes an unsupported claim to a source. Those are engineering decisions that transfer directly to AI-assisted incident investigation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-operating",
+      "title": "Observability, Recovery and Operational Safety",
+      "blocks": [
+        {
+          "id": "ops-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-platform",
+            "cl-watchdog"
+          ]
+        },
+        {
+          "id": "ops-insight",
+          "kind": "text",
+          "paragraphs": [
+            "I distinguish telemetry collection, diagnosis, decision and action. Platform handles instrumentation and durable dispatch. DockerWatchDog handles deterministic health-based recovery. GitService enforces scoped tool permissions. Together they demonstrate the building blocks without pretending they are already one production AI incident product."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-scale",
+      "title": "Shipping Real Products and Shared Systems",
+      "blocks": [
+        {
+          "id": "scale-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "m-teams"
+          ]
+        },
+        {
+          "id": "scale-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-vista",
+            "cl-derivco",
+            "cl-other",
+            "cl-cloud"
+          ]
+        },
+        {
+          "id": "scale-context",
+          "kind": "text",
+          "paragraphs": [
+            "Commercial customer-facing engineering is not new to me. VistaPrint payments and MXToolbox diagnostics are real production products. Derivco adds technical leadership and shared delivery across teams. The recent AI projects add a different dimension; they should not be used to replace or inflate that commercial record."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-contribution",
+      "title": "What I Would Contribute at Grafana",
+      "blocks": [
+        {
+          "id": "contribution-intro",
+          "kind": "text",
+          "paragraphs": [
+            "I am interested in Grafana’s investigation and agent observability direction because it connects telemetry, tool execution, evaluation, and workflows used by real operators. My starting point would be to work with the team on an actual investigation corpus, understand its evaluation and permissions, then deliver a narrow improvement that can be measured against the current behavior."
+          ]
+        },
+        {
+          "id": "investigation-diagram",
+          "kind": "diagram",
+          "caption": "Proposed investigation design: evidence and diagnosis remain separate from permission-gated action. This is a collaboration idea, not an existing Grafana integration.",
+          "source": "flowchart TD\n A[Permitted telemetry] --> B[Evidence and hypotheses]\n B --> C[Check supporting signals]\n C --> D[Source-linked diagnosis]\n D --> E[Operator review]\n E --> F[Authorized action]\n F --> G[Verify effect]\n G --> B"
+        },
+        {
+          "id": "proposal-claim",
+          "kind": "claims",
+          "claims": [
+            "cl-approach"
+          ]
+        },
+        {
+          "id": "proposal-scopes",
+          "kind": "list",
+          "items": [
+            "**Evaluation:** replay representative incidents, include missing signals and misleading correlations, preserve abstentions, and score correctness, latency and usage separately.",
+            "**Tooling:** retain tenant and data-source scope, avoid model-generated arbitrary tool execution, expose evidence behind each investigation step.",
+            "**Feedback:** validate workflow usefulness with engineers handling incidents; use failures to refine the next iteration rather than hide them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-map-resp",
+      "title": "How My Experience Maps to the Role",
+      "blocks": [
+        {
+          "id": "map-resp",
+          "kind": "requirements",
+          "requirements": [
+            "r-incident",
+            "r-prototype",
+            "r-agents",
+            "r-partners",
+            "r-internal",
+            "r-maintain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-map-style",
+      "title": "How I Work",
+      "blocks": [
+        {
+          "id": "map-style",
+          "kind": "requirements",
+          "requirements": [
+            "r-backend",
+            "r-initiative",
+            "r-practical",
+            "r-iteration",
+            "r-collab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-map-required",
+      "title": "Required Experience",
+      "blocks": [
+        {
+          "id": "map-required",
+          "kind": "requirements",
+          "requirements": [
+            "r-llm",
+            "r-prod",
+            "r-cloud",
+            "r-obs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-map-bonus",
+      "title": "Additional Relevant Experience",
+      "blocks": [
+        {
+          "id": "map-bonus",
+          "kind": "requirements",
+          "requirements": [
+            "r-agent-framework",
+            "r-infra",
+            "r-obs-tool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-boundaries",
+      "title": "Where I Would Be Learning",
+      "blocks": [
+        {
+          "id": "boundaries-text",
+          "kind": "text",
+          "paragraphs": [
+            "I have not verified prior production ownership of Grafana Cloud, PromQL/Loki/Tempo at enterprise scale, or a customer-facing LLM incident investigation service. I would bring the commercial domain experience and recent AI engineering evidence together inside your platform. That is a credible next application of the work, not something I need to pretend I have already done.",
+            "I am a hands-on architect and technical leader. I care about how software behaves after it ships, what the evidence says about it, and how the people operating it can trust the outcome. I would like to explore how we could work together."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "ov-opening",
+          "title": "The Overlap",
+          "blocks": [
+            {
+              "id": "ov-intro",
+              "kind": "text",
+              "paragraphs": [
+                "I build software that turns operational signals into useful decisions, and AI workflows whose outputs can be evaluated. Grafana is bringing those two engineering problems together."
+              ]
+            },
+            {
+              "id": "ov-proof",
+              "kind": "list",
+              "items": [
+                "**Commercial Observability:** [NetAssure](https://subzerodev.com/consulting/case-studies/netassure/), MXToolbox diagnostics and BlueLionHeart real-time monitoring.",
+                "**Practical AI:** [AgentKit evaluation](https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/reports/behavioral-regression-pilot.md), [MemoryKit qualification](https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md) and [operational n8n workflows](https://workflows.subzerodev.com/workflows).",
+                "**Engineering at Scale:** VistaPrint payments; Derivco shared delivery across ~430 projects, eight teams and ~60 engineers."
+              ]
+            },
+            {
+              "id": "ov-close",
+              "kind": "text",
+              "paragraphs": [
+                "I would like to bring both sides of that experience to Grafana and help build investigation workflows engineers can trust."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "4–5 minutes",
+      "sections": [
+        {
+          "id": "mid-opening",
+          "title": "The Engineering Problem We Have in Common",
+          "blocks": [
+            {
+              "id": "mid-opening-text",
+              "kind": "text",
+              "paragraphs": [
+                "Grafana’s AI work is not simply a chatbot over dashboards. It is an opportunity to help engineers investigate real systems with evidence, under operational constraints. I have built both commercial operational systems and AI-assisted engineering tooling. The role connects those areas of my work."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-commercial",
+          "title": "I Have Built Commercial Monitoring Systems",
+          "blocks": [
+            {
+              "id": "mid-commercial-text",
+              "kind": "text",
+              "paragraphs": [
+                "At Inventive I independently architected and implemented [NetAssure](https://subzerodev.com/consulting/case-studies/netassure/), a commercial network-assurance product. Its Node/Express API and Angular client integrated Zabbix, telemetry, reports, alerts and support cases, with AWS Lambda/SNS notifications. At MXToolbox I led development of the flagship commercial diagnostics service. At BlueLionHeart I owned sensor ingestion, cloud processing, predictive overflow detection and alerting.",
+                "These systems predate my LLM projects. They provide practical experience with signal quality, runtime integrations, useful alerts and engineering for the people who operate systems."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-eval",
+          "title": "AI Evaluation Is Already Part of My Engineering Practice",
+          "blocks": [
+            {
+              "id": "mid-eval-metrics",
+              "kind": "metrics",
+              "metrics": [
+                "m-case",
+                "m-cold",
+                "m-pilot"
+              ]
+            },
+            {
+              "id": "mid-eval-text",
+              "kind": "text",
+              "paragraphs": [
+                "[AgentKit](https://github.com/The-Running-Dev/SubZeroDev.AgentKit) is my contract-driven agentic engineering toolkit. Its behavioral pilot pins source and prompts, captures results, verifies provenance and retains human grading separately from evaluator assessments. Native usage evidence and [baseline/candidate comparison](https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/docs/workflow-comparison.md) make behavior and usage inspectable.",
+                "[MemoryKit](https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md) has a public retrieval qualification: 58 synthetic cases against 1,000 newer distractor records, uncached selection and independent verification. The final Codex configuration got 58/58 but missed the 10-second cold-p95 readiness gate. Requiring literal evidence also reduced unsupported context in the Qwen experiment. I care about the difference between good-looking output and usable, evidence-supported software."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-ops",
+          "title": "From Model Output to Operational Action",
+          "blocks": [
+            {
+              "id": "mid-ops-text",
+              "kind": "text",
+              "paragraphs": [
+                "[Platform](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/docs/docs/observability.md) provides OpenTelemetry instrumentation, optional OTLP, correlated traces, redacted structured logs, and health/readiness. [DockerWatchDog](https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog) observes unhealthy containers, integrates Uptime Kuma and handles deterministic recovery. [GitService](https://github.com/The-Running-Dev/SubZeroDev.GitService) limits agent operations through named capabilities and repository access boundaries. [n8n workflows](https://workflows.subzerodev.com/workflows) put LLM jobs and human approval into reusable internal operations.",
+                "That is the distinction I would carry into investigation assistants: a model finding a likely explanation is not the same as authority to take an action."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-delivery",
+          "title": "Production Engineering and Staff-Level Reach",
+          "blocks": [
+            {
+              "id": "mid-deliv-text",
+              "kind": "text",
+              "paragraphs": [
+                "Commercial delivery is the foundation: VistaPrint payments, MXToolbox diagnostics, NetAssure network assurance, Revionics retail systems, Contec internal operational software and Symphony Video distributed video. At [Derivco](https://subzerodev.com/consulting/case-studies/derivco/) I helped standardize version-controlled delivery across approximately 430 projects, eight teams and 60 engineers. I am used to being hands-on while creating reusable approaches that help other engineers."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-contribute",
+          "title": "What I Would Build with You",
+          "blocks": [
+            {
+              "id": "mid-contribute-text",
+              "kind": "text",
+              "paragraphs": [
+                "I would start by learning the team’s actual investigation and feedback loops, then improve a bounded workflow: permitted telemetry, source-linked hypotheses, explicit uncertainty, replay-based quality and latency gates, and separate authorization for actions. I am not claiming prior enterprise Grafana deployment or a production LLM incident-resolution product. I am bringing the pieces, the commercial experience and the discipline to work on that problem together."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
