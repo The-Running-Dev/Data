@@ -1,0 +1,1317 @@
+{
+  "schemaVersion": 1,
+  "id": "docplanner-payments-manager",
+  "slug": "docplanner",
+  "title": "Why We Should Work Together",
+  "description": "A role-specific proposal for Docplanner’s Senior Engineering Manager – Payments: commercial payments, engineering management, AI-native delivery and customer-focused product engineering.",
+  "reviewedOn": "2026-12-27",
+  "role": {
+    "company": "Docplanner",
+    "title": "Senior Engineering Manager – Payments",
+    "retrievedOn": "2026-12-27",
+    "postingUrl": "https://jobs.ashbyhq.com/docplanner/e9dbafe3-f261-4ccc-8894-ef39b08cd8a4"
+  },
+  "links": [
+    {
+      "label": "Job Listing",
+      "href": "https://jobs.ashbyhq.com/docplanner/e9dbafe3-f261-4ccc-8894-ef39b08cd8a4"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    },
+    {
+      "label": "Contact",
+      "href": "https://subzerodev.com/contact/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-cv",
+      "title": "Professional CV and Employment Record",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/cvData.json",
+      "summary": "Commercial leadership and software engineering experience, from Symphony Video to VistaPrint and my current independent studio.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical professional account; not independently audited employer HR records."
+    },
+    {
+      "id": "ev-portfolio",
+      "title": "Commercial and Independent Project Catalogue",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/projects.json",
+      "summary": "Historical and current projects spanning commercial applications, product infrastructure, developer tooling and AI-assisted engineering.",
+      "observedOn": "2026-12-27",
+      "limitation": "A listing establishes relevant work, not customer adoption or production SLOs."
+    },
+    {
+      "id": "ev-job",
+      "title": "Docplanner Payments Engineering Manager Role",
+      "access": "public",
+      "href": "https://jobs.ashbyhq.com/docplanner/e9dbafe3-f261-4ccc-8894-ef39b08cd8a4",
+      "summary": "The team needs hands-on payments leadership, individual engineer development, AI-native delivery and measurable product outcomes.",
+      "observedOn": "2026-12-27",
+      "limitation": "Employer requirements, not my own experience."
+    },
+    {
+      "id": "ev-product",
+      "title": "Doctoralia Payments Product",
+      "access": "public",
+      "href": "https://pro.doctoralia.es/productos/funcionalidades/pagos",
+      "summary": "The Spanish product describes patient payment requests, online payments, booking protection, payment status, records and receipts.",
+      "observedOn": "2026-12-27",
+      "limitation": "Public product behavior, not an assertion about internal architecture or provider contracts."
+    },
+    {
+      "id": "ev-ensemble",
+      "title": "Ensemble Video Commercial Product Case Study",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/ensemble-video/",
+      "summary": "Development from university project into a commercially distributed video product; engineering leadership, customer requirements and automated installation.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical candidate case study; elapsed-time estimate is not an independent benchmark."
+    },
+    {
+      "id": "ev-patent",
+      "title": "Granted Video Management Patent",
+      "access": "public",
+      "href": "https://patents.google.com/patent/US9262545B2/en",
+      "summary": "Public record of a granted patent listing me as a co-inventor.",
+      "observedOn": "2026-12-27",
+      "limitation": "Does not establish commercial reach or sole ownership."
+    },
+    {
+      "id": "ev-derivco",
+      "title": "Derivco Shared Delivery Case Study",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/derivco/",
+      "summary": "Division-wide version-controlled delivery framework and engineering adoption across teams.",
+      "observedOn": "2026-12-27",
+      "limitation": "Approximate division scope, not direct reports or measured productivity uplift."
+    },
+    {
+      "id": "ev-templates",
+      "title": "Reusable Azure DevOps Templates",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates",
+      "summary": "Public example of reusable pipeline composition and standardization.",
+      "observedOn": "2026-12-27",
+      "limitation": "Illustrative historical code, not live internal company infrastructure."
+    },
+    {
+      "id": "ev-netassure",
+      "title": "NetAssure Commercial Product Case Study",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/netassure/",
+      "summary": "Customer network assurance application independently architected and implemented, with integrated monitoring and notifications.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical product, not current usage figures."
+    },
+    {
+      "id": "ev-vista",
+      "title": "Cimpress FY2023 Annual Report",
+      "access": "public",
+      "href": "https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm",
+      "summary": "Company-reported annual report supplies commercial context for VistaPrint.",
+      "observedOn": "2026-12-27",
+      "limitation": "Company scale is not my team’s payment volume."
+    },
+    {
+      "id": "ev-mx",
+      "title": "MXToolbox Commercial Diagnostics",
+      "access": "public",
+      "href": "https://mxtoolbox.com/aboutus.aspx",
+      "summary": "Public customer-facing DNS, email and delivery diagnostics business.",
+      "observedOn": "2026-12-27",
+      "limitation": "Company context only; my individual role is documented in my CV."
+    },
+    {
+      "id": "ev-agent",
+      "title": "AgentKit Engineering Workflow",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/",
+      "summary": "Contract-driven planning, bounded execution, review, tests and acceptance implemented in reusable tooling.",
+      "observedOn": "2026-12-27",
+      "limitation": "Independent engineering practice, not a human team performance evaluation."
+    },
+    {
+      "id": "ev-pilot",
+      "title": "AgentKit Behavioral Regression Pilot",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/reports/behavioral-regression-pilot.md",
+      "summary": "Three distinct replay cases exercised across two planning commands with pinned inputs, provenance and human grading.",
+      "observedOn": "2026-12-27",
+      "limitation": "Specific planning regression evidence, not proof of production payment correctness."
+    },
+    {
+      "id": "ev-usage",
+      "title": "AgentKit Native Usage Evidence",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/reports/usage-evidence-integration.md",
+      "summary": "Six live planning captures with usage derived from native rollout evidence.",
+      "observedOn": "2026-12-27",
+      "limitation": "A limited set of observed sessions; not a measured productivity improvement."
+    },
+    {
+      "id": "ev-compare",
+      "title": "AgentKit Baseline and Candidate Comparison",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/docs/workflow-comparison.md",
+      "summary": "Pinned cohorts, sealed assessments, separate human and evaluator grades and per-session usage.",
+      "observedOn": "2026-12-27",
+      "limitation": "Comparison machinery, not a universal model or human performance score."
+    },
+    {
+      "id": "ev-outbox",
+      "title": "Platform Durable Dispatch Implementation",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs",
+      "summary": "Durable dispatch with bounded processing, claims, retry and recovery paths.",
+      "observedOn": "2026-12-27",
+      "limitation": "Application event transport, not exactly-once external payment execution."
+    },
+    {
+      "id": "ev-obs",
+      "title": "Platform Operational Instrumentation",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/docs/docs/observability.md",
+      "summary": "Correlated traces, OpenTelemetry instrumentation, structured log redaction and health/readiness.",
+      "observedOn": "2026-12-27",
+      "limitation": "Framework-level capability, not an audited payment compliance claim."
+    },
+    {
+      "id": "ev-workflows",
+      "title": "Operational Workflow Gallery",
+      "access": "public",
+      "href": "https://workflows.subzerodev.com/workflows",
+      "summary": "Reusable automation, LLM jobs and operational workflows used across my own ecosystem.",
+      "observedOn": "2026-12-27",
+      "limitation": "Internal workload, not payments customer adoption."
+    },
+    {
+      "id": "ev-podcast",
+      "title": "Live Automated Publishing Output",
+      "access": "public",
+      "href": "https://podcasts.subzerodev.com/blog/feed.xml",
+      "summary": "Public feed generated through my publishing infrastructure.",
+      "observedOn": "2026-12-27",
+      "limitation": "Actual delivered product output, not external user engagement metrics."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-years",
+      "statement": "Over 20 years of hands-on engineering across commercial software, architecture and technical leadership.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-portfolio"
+      ],
+      "caveat": "My professional history, not a claim that every technology has been used for that duration."
+    },
+    {
+      "id": "cl-payments",
+      "statement": "At VistaPrint I led work on critical commercial payment systems, designing and implementing new payment methods and processes with React, .NET Web API, AWS microservices and relational persistence.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-vista"
+      ],
+      "caveat": "No named PSP, PCI certification, reconciliation ownership, transaction count or attributable TPV figure claimed."
+    },
+    {
+      "id": "cl-director",
+      "statement": "As Director of Software Engineering at Symphony Video (2007–2013), I managed the engineering team and directed Ensemble Video product development, working directly with customers on requirements.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble"
+      ],
+      "caveat": "Exact reporting-line headcount and individual performance records are not publicly documented."
+    },
+    {
+      "id": "cl-leadership",
+      "statement": "At Derivco (2019–2022) and VistaPrint (2022–2023) I combined engineering leadership, hands-on delivery, code review, mentoring and team delivery practices.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco"
+      ],
+      "caveat": "Division reach does not establish direct reports; formal HR practices require specific examples."
+    },
+    {
+      "id": "cl-division",
+      "statement": "The Derivco reusable delivery framework covered approximately 430 projects, eight teams and 60 engineers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-derivco",
+        "ev-templates",
+        "ev-cv"
+      ],
+      "caveat": "Approximate adoption scope; not a team of 60 direct reports or a quantified speed gain."
+    },
+    {
+      "id": "cl-teamgrowth",
+      "statement": "At Inventive I helped grow a project team to five, helped bring in new business and delivered an MVP that led to new customers and a new business line.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure"
+      ],
+      "caveat": "Growth does not establish that I personally hired or promoted every engineer."
+    },
+    {
+      "id": "cl-automation",
+      "statement": "At Symphony Video, automated installs and upgrades reduced a previously roughly six-hour installation to about 30 minutes.",
+      "kind": "recollection",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble"
+      ],
+      "caveat": "Approximate historical comparison; not an audited benchmark or team velocity measure."
+    },
+    {
+      "id": "cl-ai",
+      "statement": "My current practice uses coding agents to implement, review and refactor real software from contracts and bounded briefs, with independent review and objective acceptance evidence before merging.",
+      "kind": "documented",
+      "evidence": [
+        "ev-agent",
+        "ev-compare"
+      ],
+      "caveat": "Independent studio engineering; not evidence of managing AI-enabled human reports."
+    },
+    {
+      "id": "cl-evaluation",
+      "statement": "AgentKit documents six live planning captures across three replay cases and two commands, with provenance, usage evidence and human grading kept separate.",
+      "kind": "documented",
+      "evidence": [
+        "ev-pilot",
+        "ev-usage",
+        "ev-compare"
+      ],
+      "caveat": "Limited pilot scope; no claim that AI universally improves quality or that the captures validate payment software."
+    },
+    {
+      "id": "cl-production",
+      "statement": "I have delivered and maintained commercial software at VistaPrint, MXToolbox, Inventive, Contec, Revionics and Symphony Video, including public products and operational systems.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-portfolio",
+        "ev-mx",
+        "ev-vista",
+        "ev-netassure",
+        "ev-ensemble"
+      ],
+      "caveat": "No unsupported traffic, transaction, or availability figures."
+    },
+    {
+      "id": "cl-founder",
+      "statement": "As founder of SubZeroDev and co-founder of BlueLionHeart I have turned product ideas into implemented, integrated systems; the portfolio also contains commercial MVP and customer-driven product development.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-portfolio",
+        "ev-netassure",
+        "ev-ensemble",
+        "ev-workflows",
+        "ev-podcast"
+      ],
+      "caveat": "Independent projects are not automatically externally validated customer experiments."
+    },
+    {
+      "id": "cl-platform",
+      "statement": "My reusable Platform implements durable application event dispatch and operational instrumentation, useful foundations for reliable payment workflows.",
+      "kind": "documented",
+      "evidence": [
+        "ev-outbox",
+        "ev-obs"
+      ],
+      "caveat": "Not a production healthcare payments service or a promise of exactly-once external effects."
+    },
+    {
+      "id": "cl-invent",
+      "statement": "Co-inventor on a granted video management patent; I have also worked from ambiguous product requirements to running commercial systems.",
+      "kind": "documented",
+      "evidence": [
+        "ev-patent",
+        "ev-ensemble",
+        "ev-cv"
+      ],
+      "caveat": "Patent corroborates invention, not the success of all product experiments."
+    },
+    {
+      "id": "cl-english",
+      "statement": "My university education and long commercial career in the United States and international engineering teams were conducted in English.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv"
+      ],
+      "caveat": "Professional fluency, not a language-test score."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "m-experience",
+      "value": "20+ Years",
+      "label": "Software Engineering",
+      "scope": "Commercial and independent software engineering experience.",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-director",
+      "value": "2007–2013",
+      "label": "Engineering Director",
+      "scope": "Symphony Video director tenure; managed engineering and worked directly with customers.",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble"
+      ]
+    },
+    {
+      "id": "m-division",
+      "value": "~430",
+      "label": "Projects",
+      "scope": "Approximate scope of Derivco’s shared delivery framework; eight teams and ~60 engineers.",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco"
+      ]
+    },
+    {
+      "id": "m-team",
+      "value": "5",
+      "label": "Project Team Members",
+      "scope": "Inventive project team grew to five; historical candidate account.",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure"
+      ]
+    },
+    {
+      "id": "m-install",
+      "value": "~6 h → ~30 min",
+      "label": "Installation Time",
+      "scope": "Historical Ensemble installation automation comparison, approximate.",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble"
+      ]
+    },
+    {
+      "id": "m-pilot",
+      "value": "6",
+      "label": "Live Planning Captures",
+      "scope": "AgentKit limited replay pilot; three cases across two commands.",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-pilot",
+        "ev-usage"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r-experience",
+      "group": "Required Experience",
+      "text": "At least eight years of software engineering."
+    },
+    {
+      "id": "r-lead",
+      "group": "Required Experience",
+      "text": "At least four years leading product engineering teams, including hiring, growth and performance management."
+    },
+    {
+      "id": "r-people",
+      "group": "Required Experience",
+      "text": "Track record of engineer development and handling difficult performance situations."
+    },
+    {
+      "id": "r-ai",
+      "group": "Required Experience",
+      "text": "Hands-on AI-assisted coding, review and refactoring with judgment about when not to use it."
+    },
+    {
+      "id": "r-founder",
+      "group": "Required Experience",
+      "text": "Founder mindset: rapid experiments, real-user validation and willingness to pivot."
+    },
+    {
+      "id": "r-ambiguity",
+      "group": "Required Experience",
+      "text": "Navigate ambiguity, try new approaches and help the team do the same."
+    },
+    {
+      "id": "r-english",
+      "group": "Required Experience",
+      "text": "Fluent English."
+    },
+    {
+      "id": "r-fintech",
+      "group": "Additional Experience",
+      "text": "Payments or fintech experience, such as PSPs, reconciliation or compliance."
+    },
+    {
+      "id": "r-scale",
+      "group": "Additional Experience",
+      "text": "Engineering at meaningful scale with attention to customer outcomes."
+    },
+    {
+      "id": "r-performance",
+      "group": "Role Responsibilities",
+      "text": "Own expectations, feedback, reviews, calibration and timely management of underperformance."
+    },
+    {
+      "id": "r-grow",
+      "group": "Role Responsibilities",
+      "text": "Individual development, pairing, code review, stretch opportunities and future technical leaders."
+    },
+    {
+      "id": "r-product",
+      "group": "Role Responsibilities",
+      "text": "Partner with Product and Design, balance foundations and experiments, and respond to user feedback."
+    },
+    {
+      "id": "r-code",
+      "group": "Role Responsibilities",
+      "text": "Personally implement features and architectural changes."
+    },
+    {
+      "id": "r-practice",
+      "group": "Role Responsibilities",
+      "text": "Evolve AI-native practices while keeping quality high and operational burden low."
+    },
+    {
+      "id": "r-measure",
+      "group": "Role Responsibilities",
+      "text": "Measure delivery speed, quality, team engagement and product outcomes."
+    },
+    {
+      "id": "r-six-growth",
+      "group": "Six-Month Outcomes",
+      "text": "Every engineer has clear expectations, feedback and a growth plan, with demonstrable development."
+    },
+    {
+      "id": "r-six-performance",
+      "group": "Six-Month Outcomes",
+      "text": "Address performance issues fairly and early, with higher team standards."
+    },
+    {
+      "id": "r-six-value",
+      "group": "Six-Month Outcomes",
+      "text": "Deliver faster and at higher quality, reflected in payments outcomes such as TPV."
+    },
+    {
+      "id": "r-six-tradeoff",
+      "group": "Six-Month Outcomes",
+      "text": "Explain trade-offs between foundations and fast, user-facing experiments."
+    },
+    {
+      "id": "r-six-ship",
+      "group": "Six-Month Outcomes",
+      "text": "Ship features consistently while demonstrating smart, AI-native development in production."
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "r-experience",
+      "status": "direct",
+      "summary": "More than two decades across commercial products, architecture and hands-on implementation.",
+      "claims": [
+        "cl-years",
+        "cl-production"
+      ],
+      "boundary": "Historical dates in the CV."
+    },
+    {
+      "requirement": "r-lead",
+      "status": "partial",
+      "summary": "Six years as Engineering Director, followed by technical/team leadership at Derivco and VistaPrint.",
+      "claims": [
+        "cl-director",
+        "cl-leadership",
+        "cl-teamgrowth"
+      ],
+      "boundary": "Tenure and team growth are evidenced; specific hiring ownership and formal performance processes need firsthand examples."
+    },
+    {
+      "requirement": "r-people",
+      "status": "partial",
+      "summary": "Direct team management, coaching, mentoring, code reviews and growing a project team.",
+      "claims": [
+        "cl-director",
+        "cl-leadership",
+        "cl-teamgrowth"
+      ],
+      "boundary": "A specific engineer progression and a confidential, anonymized difficult performance example would complete the evidence."
+    },
+    {
+      "requirement": "r-ai",
+      "status": "direct",
+      "summary": "AgentKit is the implementation of my day-to-day AI delivery process; independent verification, review and bounded replays provide evidence.",
+      "claims": [
+        "cl-ai",
+        "cl-evaluation"
+      ],
+      "boundary": "Independent studio practice; not yet evidence of company-wide human team adoption."
+    },
+    {
+      "requirement": "r-founder",
+      "status": "transferable",
+      "summary": "Commercial MVP work at Inventive, direct customer requirements at Symphony Video and founder work on BlueLionHeart and SubZeroDev.",
+      "claims": [
+        "cl-teamgrowth",
+        "cl-director",
+        "cl-founder",
+        "cl-invent"
+      ],
+      "boundary": "Specific examples of a hypothesis abandoned on user evidence would strengthen this."
+    },
+    {
+      "requirement": "r-ambiguity",
+      "status": "direct",
+      "summary": "Commercial product invention, first-principles architecture, shared CI/CD framework and evolving AI engineering process.",
+      "claims": [
+        "cl-invent",
+        "cl-division",
+        "cl-ai",
+        "cl-founder"
+      ],
+      "boundary": "These are specific work examples, not claims about every team."
+    },
+    {
+      "requirement": "r-english",
+      "status": "direct",
+      "summary": "US education and a long English-language commercial and international engineering career.",
+      "claims": [
+        "cl-english"
+      ],
+      "boundary": "No formal certification claimed."
+    },
+    {
+      "requirement": "r-fintech",
+      "status": "direct",
+      "summary": "VistaPrint: critical commercial payments engineering, new payment methods and processes.",
+      "claims": [
+        "cl-payments"
+      ],
+      "boundary": "PSP details, reconciliation and compliance ownership are not established in the public record."
+    },
+    {
+      "requirement": "r-scale",
+      "status": "direct",
+      "summary": "VistaPrint and MXToolbox commercial products, plus the Derivco division delivery standardization effort.",
+      "claims": [
+        "cl-payments",
+        "cl-production",
+        "cl-division"
+      ],
+      "boundary": "Company and division scale do not establish my personal transaction rates or SLOs."
+    },
+    {
+      "requirement": "r-performance",
+      "status": "partial",
+      "summary": "Director-level engineering management and subsequent team leadership; practical review and coaching.",
+      "claims": [
+        "cl-director",
+        "cl-leadership"
+      ],
+      "boundary": "Formal review/calibration history and a specific performance case remain conversation topics."
+    },
+    {
+      "requirement": "r-grow",
+      "status": "partial",
+      "summary": "Coaching, code review, team development and project team growth are grounded in the CV.",
+      "claims": [
+        "cl-leadership",
+        "cl-teamgrowth",
+        "cl-director"
+      ],
+      "boundary": "Individual plans, promotions and outcomes should be illustrated with real, anonymized cases."
+    },
+    {
+      "requirement": "r-product",
+      "status": "transferable",
+      "summary": "Customer requirements at Ensemble Video, MVP/new business at Inventive and cross-functional delivery at VistaPrint.",
+      "claims": [
+        "cl-director",
+        "cl-teamgrowth",
+        "cl-payments",
+        "cl-founder"
+      ],
+      "boundary": "Specific PM/Design partnership cadence and pivot outcomes are not documented."
+    },
+    {
+      "requirement": "r-code",
+      "status": "direct",
+      "summary": "Hands-on payments, commercial architecture and current AI-assisted implementation and delivery.",
+      "claims": [
+        "cl-payments",
+        "cl-production",
+        "cl-ai",
+        "cl-platform"
+      ],
+      "boundary": "No claim that I hand-type every line; I own the engineering decisions and acceptance."
+    },
+    {
+      "requirement": "r-practice",
+      "status": "direct",
+      "summary": "AgentKit review gates, behavioral qualification and usage evidence, plus Platform operations and durable dispatch.",
+      "claims": [
+        "cl-ai",
+        "cl-evaluation",
+        "cl-platform"
+      ],
+      "boundary": "Transfer to the Docplanner team would require understanding its actual stack, standards and needs."
+    },
+    {
+      "requirement": "r-measure",
+      "status": "transferable",
+      "summary": "Historical installation improvement, delivery foundation adoption, scoped AI usage and regression measurement.",
+      "claims": [
+        "cl-automation",
+        "cl-division",
+        "cl-evaluation"
+      ],
+      "boundary": "No fabricated historical engagement, delivery or TPV dashboards; baseline Docplanner’s actual metrics."
+    },
+    {
+      "requirement": "r-six-growth",
+      "status": "partial",
+      "summary": "Prior engineering management and coaching; propose a jointly agreed growth and feedback cadence.",
+      "claims": [
+        "cl-director",
+        "cl-leadership",
+        "cl-teamgrowth"
+      ],
+      "boundary": "Future outcome, not a promise of promotions or pre-existing Docplanner results."
+    },
+    {
+      "requirement": "r-six-performance",
+      "status": "partial",
+      "summary": "Director and team lead experience; clear review standards and direct feedback would be central to the operating model.",
+      "claims": [
+        "cl-director",
+        "cl-leadership"
+      ],
+      "boundary": "Real performance-management examples should substantiate this in interview."
+    },
+    {
+      "requirement": "r-six-value",
+      "status": "transferable",
+      "summary": "Commercial payments, historical operational improvements, and evidence-driven engineering practices.",
+      "claims": [
+        "cl-payments",
+        "cl-automation",
+        "cl-evaluation"
+      ],
+      "boundary": "Future TPV depends on product and business baselines; no predicted uplift."
+    },
+    {
+      "requirement": "r-six-tradeoff",
+      "status": "transferable",
+      "summary": "Shared delivery foundations at Derivco and commercial MVP/customer work at Inventive and Symphony.",
+      "claims": [
+        "cl-division",
+        "cl-teamgrowth",
+        "cl-director"
+      ],
+      "boundary": "Proposed prioritization must follow actual user research and team constraints."
+    },
+    {
+      "requirement": "r-six-ship",
+      "status": "direct",
+      "summary": "Hands-on commercial delivery and an implemented AI-native engineering workflow.",
+      "claims": [
+        "cl-payments",
+        "cl-production",
+        "cl-ai",
+        "cl-evaluation"
+      ],
+      "boundary": "Future Docplanner production contribution is not yet demonstrated."
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-opening",
+      "title": "Payments, People, and Engineering",
+      "blocks": [
+        {
+          "id": "full-intro",
+          "kind": "text",
+          "paragraphs": [
+            "Your Payments team needs a manager who can raise the bar for individual engineers, keep a commercial product moving, and still work in the code. That combination is what makes this role interesting to me. I have led engineering teams, developed critical commercial payment software, built products with customers, and changed how I build software as AI-assisted development has matured.",
+            "I would like to bring those experiences together at Docplanner. The useful question is not whether I have collected the same job titles or used every one of your technologies. It is whether I can help the team learn, deliver and make better decisions without distancing myself from the software."
+          ]
+        },
+        {
+          "id": "full-career-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "m-experience",
+            "m-director",
+            "m-division"
+          ]
+        },
+        {
+          "id": "full-opening-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-years",
+            "cl-payments",
+            "cl-director"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-payments",
+      "title": "Commercial Payments at VistaPrint",
+      "blocks": [
+        {
+          "id": "full-payments-story",
+          "kind": "text",
+          "paragraphs": [
+            "At VistaPrint in Barcelona, I was a Technical Lead working on critical payments systems. I designed and implemented new payment methods and processes in a commercial environment, using React, .NET Web API, AWS microservices and SQL-based persistence. The work spanned frontend and backend coordination, engineering standards, review, planning and delivery. Payment journeys are not an abstract domain for me: I have worked on software where customers actually need to pay.",
+            "Docplanner has a different product and customer journey. [Doctoralia Payments](https://pro.doctoralia.es/productos/funcionalidades/pagos) makes the business problem tangible: reduce friction for both patient and practitioner when taking payments, protecting bookings, tracking status and issuing receipts. A successful payment is not just a successful API response; it needs to be understandable to the people using the service and recoverable when something goes wrong.",
+            "I would not presume to know your payment providers, reconciliation architecture or compliance boundaries. I would learn those from the team. My experience gives me a substantial starting point on the technical and commercial problem."
+          ]
+        },
+        {
+          "id": "full-payments-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-payments",
+            "cl-platform"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-people",
+      "title": "Engineering Management Is Not a New Role for Me",
+      "blocks": [
+        {
+          "id": "full-people-story",
+          "kind": "text",
+          "paragraphs": [
+            "At Symphony Video I was Director of Software Engineering from 2007 to 2013. I managed the engineering team, directed development of Ensemble Video as it evolved from a university initiative into a commercial product, and worked directly with customers on requirements. This was an actual management and product leadership position, not an architect title reinterpreted as people management.",
+            "At Derivco and VistaPrint, I continued to combine team leadership with technical responsibility. At Derivco I mentored engineers in TDD and Agile practices and helped a division move toward reusable, version-controlled CI/CD. At VistaPrint my work included coaching, planning, retrospectives, review and engineering standards alongside implementation. At Inventive I helped grow a project team to five as the work expanded into new business.",
+            "I see engineering growth as more than telling people to write better code. The goal is to help individuals make better decisions independently: identify the next skill or responsibility, give timely feedback close to the work, make stretch assignments concrete and provide the support to succeed. Clear expectations and fair, direct handling of gaps belong in the same operating model. Formal calibration, individual progression and difficult performance-management cases deserve a proper discussion with specifics rather than invented personnel records."
+          ]
+        },
+        {
+          "id": "full-people-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-director",
+            "cl-leadership",
+            "cl-teamgrowth"
+          ]
+        },
+        {
+          "id": "full-people-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "m-team"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-foundations",
+      "title": "Better Delivery Foundations, Not More Process",
+      "blocks": [
+        {
+          "id": "full-derivco-story",
+          "kind": "text",
+          "paragraphs": [
+            "At Derivco, our problem was not a lack of continuous integration tools. It was fragmented delivery and manually configured pipelines that were difficult to standardize or maintain. I helped build and drive adoption of a shared Azure DevOps YAML framework that covered approximately 430 projects across eight teams and 60 engineers. The scope was division-wide adoption, not the size of my direct management team.",
+            "At Symphony Video, we reduced installation effort from roughly six hours to around thirty minutes through automated install and upgrade work. Time that used to be spent on repeated operational tasks could be directed elsewhere. At Contec, I brought the same concern for technical standards and repeatable delivery to internal operational products.",
+            "I would apply that lesson selectively to Payments: improve a foundation when recurring failures, slow changes or avoidable support work justify the cost. Do not postpone the next useful product experiment because an ideal platform could be built first."
+          ]
+        },
+        {
+          "id": "full-foundation-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "m-division",
+            "m-install"
+          ]
+        },
+        {
+          "id": "full-foundation-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-division",
+            "cl-automation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-ai",
+      "title": "AI-Native Engineering With Human Accountability",
+      "blocks": [
+        {
+          "id": "full-ai-story",
+          "kind": "text",
+          "paragraphs": [
+            "I run an independent software studio whose development workflow is AI-native. I define the intent, architecture, constraints, acceptance criteria and failure modes, and use coding agents to make bounded changes. I use independent review, red-team passes, tests and exact-head acceptance to establish what is actually ready. The agents can implement a great deal of code; I remain responsible for why it exists, what it does and what gets shipped.",
+            "[AgentKit](https://github.com/The-Running-Dev/SubZeroDev.AgentKit/) turns that process into reusable infrastructure. Its behavioral regression pilot deliberately exercised three different cases across two commands. It records provenance, separates human and evaluator judgments, and integrates native usage data. Rather than judging a workflow by a polished output, I can inspect the evidence and compare pinned baseline and candidate behavior.",
+            "For a Payments team, that distinction matters. AI can generate test cases, small implementations and refactorings, explore difficult legacy code and help review changes. An engineer must own the contracts, financial invariants, review of security-sensitive changes, production evidence and decisions about when a deterministic tool or human judgment is better. I would not use model output or token count to score people. I would learn how Docplanner already works, then pair with the team to improve the process where it actually helps."
+          ]
+        },
+        {
+          "id": "full-ai-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "m-pilot"
+          ]
+        },
+        {
+          "id": "full-ai-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-ai",
+            "cl-evaluation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-product",
+      "title": "A Founder’s Mindset, With Commercial Evidence",
+      "blocks": [
+        {
+          "id": "full-product-story",
+          "kind": "text",
+          "paragraphs": [
+            "At Symphony Video, I worked directly with the customers of a commercial product and the requirements that shaped it. At Inventive, I independently architected the [NetAssure](https://subzerodev.com/consulting/case-studies/netassure/) product: its full-stack application integrated network monitoring, reporting, alerts, support operations and a separate notification service. An MVP helped bring new customers and a new line of business, and the project team grew. This is tangible product development, not just a list of tools.",
+            "As co-founder of BlueLionHeart I worked on sensor ingestion, cloud processing, predictive overflow detection and alerting. As founder of SubZeroDev I build reusable infrastructure across projects and validate it by actually using it. The [workflow gallery](https://workflows.subzerodev.com/workflows) and [automated publishing output](https://podcasts.subzerodev.com/blog/feed.xml) show ideas becoming working, integrated systems. I distinguish actual internal use from external customer validation.",
+            "In Docplanner the same mentality belongs with product discovery: define a hypothesis together, identify the users affected, release the smallest safe change, inspect the outcome and stop or change direction when the evidence tells us to. For payments, some experiments must have stronger safety and support criteria than other product changes."
+          ]
+        },
+        {
+          "id": "full-product-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-teamgrowth",
+            "cl-founder",
+            "cl-invent"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-commercial",
+      "title": "Commercial Experience Beyond Payments",
+      "blocks": [
+        {
+          "id": "full-commercial-table",
+          "kind": "table",
+          "caption": "Relevant Commercial Experience",
+          "columns": [
+            "Company and Role",
+            "Relevant Experience"
+          ],
+          "rows": [
+            [
+              "Symphony Video — Director of Software Engineering",
+              "Managed engineering; commercial video product, direct customer requirements, automated delivery; granted patent co-inventor."
+            ],
+            [
+              "Revionics — Architect",
+              "Mission-critical retail pricing and markdown software; complex data and business rules."
+            ],
+            [
+              "MXToolbox — Technical Architect",
+              "Customer-facing DNS/email diagnostics; flagship product development, R&D and maintenance."
+            ],
+            [
+              "Contec — Senior Architect",
+              "Internal line-of-business systems, technical direction, standards, mentoring and repeatable delivery."
+            ],
+            [
+              "Inventive — Principal Engineer",
+              "Commercial NetAssure product, MVP, customer integrations and project team growth."
+            ],
+            [
+              "Derivco Sports — Team/Technical Lead",
+              "Hands-on team leadership, trading delivery and reusable division-level pipelines."
+            ],
+            [
+              "VistaPrint — Technical Lead",
+              "Critical commercial payments systems; new methods and processes."
+            ],
+            [
+              "BlueLionHeart — Co-Founder/Lead Engineer",
+              "Sensor and cloud-based monitoring/alerts; early-stage product development."
+            ],
+            [
+              "SubZeroDev — Founder/Principal Architect",
+              "AI-native implementation, product infrastructure, consulting and operational tooling."
+            ]
+          ]
+        },
+        {
+          "id": "full-commercial-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-production"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-payment-approach",
+      "title": "How I Would Approach the Payments Product",
+      "blocks": [
+        {
+          "id": "full-approach-text",
+          "kind": "text",
+          "paragraphs": [
+            "The following is a proposed approach based on the public product and role, not a description of Docplanner’s existing infrastructure. I would start by listening to engineers, product, design, support and the people using the payment experience. Trace one representative journey end to end; locate the points where confusion, failure, duplicate work or avoidable manual investigation occurs.",
+            "For example, consider an appointment payment request. The product needs an understandable state, reliable handling of retries, and a way to distinguish a delayed confirmation from a failure. The system should be able to reconcile its records with the authoritative provider or ledger where appropriate, and give support staff enough context without exposing unnecessary sensitive data. This is a question of financial correctness, customer experience and operational cost, not just architecture."
+          ]
+        },
+        {
+          "id": "full-payments-table",
+          "kind": "table",
+          "caption": "Proposed Measurement and Guardrails",
+          "columns": [
+            "Outcome",
+            "What We Would Observe"
+          ],
+          "rows": [
+            [
+              "Patient and Practitioner Experience",
+              "Completion rate, abandonment points, clear status, support contacts; segment by journey where privacy permits."
+            ],
+            [
+              "Payment Integrity",
+              "Duplicate or unresolved states, reconciliation exceptions, time to resolution; verify against authoritative records."
+            ],
+            [
+              "Product Value",
+              "TPV alongside successful payment completion, retention, engagement and continuity-of-care indicators agreed with Product."
+            ],
+            [
+              "Delivery Quality",
+              "Lead time, time-to-restore, escaped defects and recurring operational work; use actual team baselines."
+            ],
+            [
+              "Engineer Development",
+              "Individual goals and concrete examples of increased responsibility, learning and collaboration; never rank people by token usage."
+            ]
+          ]
+        },
+        {
+          "id": "full-safety",
+          "kind": "text",
+          "paragraphs": [
+            "My [durable dispatch implementation](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs) and [operational instrumentation](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/docs/docs/observability.md) demonstrate related implementation experience. They are not a ready-made payments ledger, PSP connector or healthcare compliance solution. I would adapt the patterns to the actual guarantees and privacy boundaries of your system."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-six-months",
+      "title": "The First Six Months",
+      "blocks": [
+        {
+          "id": "full-plan-table",
+          "kind": "table",
+          "caption": "Proposed Operating Plan",
+          "columns": [
+            "Period",
+            "Focus",
+            "Observable Evidence"
+          ],
+          "rows": [
+            [
+              "First 30 Days",
+              "Meet every engineer; learn product and payment journey; pair in the codebase; establish actual baseline and priorities with Product and Design.",
+              "Shared understanding of constraints, team expectations, individual goals and a prioritized first improvement."
+            ],
+            [
+              "Days 31–90",
+              "Ship a bounded change with the team; institute regular feedback and pairing; remove one recurring delivery or operational burden where evidence supports it.",
+              "Working production changes, visible feedback loop and quality signals; decision record for trade-offs."
+            ],
+            [
+              "Months 4–6",
+              "Review individual growth, address gaps fairly, refine the AI-assisted workflow and scale successful product experiments.",
+              "Demonstrable individual development, delivery and quality trends, product outcome data including appropriate TPV context."
+            ]
+          ]
+        },
+        {
+          "id": "full-plan-note",
+          "kind": "text",
+          "paragraphs": [
+            "These are intended milestones, not guaranteed percentages. Before optimizing a metric, I would establish what it measures and whether it reflects useful outcomes. A higher TPV alone is not evidence that the payment experience improved. Nor is a larger volume of generated code evidence that engineers became better."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-required",
+      "title": "Required Experience and Evidence",
+      "blocks": [
+        {
+          "id": "full-required-map",
+          "kind": "requirements",
+          "requirements": [
+            "r-experience",
+            "r-lead",
+            "r-people",
+            "r-ai",
+            "r-founder",
+            "r-ambiguity",
+            "r-english"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-responsibilities",
+      "title": "Role Responsibilities and Evidence",
+      "blocks": [
+        {
+          "id": "full-responsibility-map",
+          "kind": "requirements",
+          "requirements": [
+            "r-performance",
+            "r-grow",
+            "r-product",
+            "r-code",
+            "r-practice",
+            "r-measure"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-outcomes",
+      "title": "Six-Month Expectations and Evidence",
+      "blocks": [
+        {
+          "id": "full-outcomes-map",
+          "kind": "requirements",
+          "requirements": [
+            "r-six-growth",
+            "r-six-performance",
+            "r-six-value",
+            "r-six-tradeoff",
+            "r-six-ship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-additional",
+      "title": "Additional Experience",
+      "blocks": [
+        {
+          "id": "full-additional-map",
+          "kind": "requirements",
+          "requirements": [
+            "r-fintech",
+            "r-scale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-close",
+      "title": "What I Would Bring to the Team",
+      "blocks": [
+        {
+          "id": "full-closing",
+          "kind": "text",
+          "paragraphs": [
+            "I have been an engineering director, team lead, commercial payments engineer, product architect and founder. Today I also run an AI-native development process that uses evidence rather than trust in model outputs. I am interested in a role where those experiences reinforce one another.",
+            "The experience I would bring is real, including commercial payments and managing engineers. The details I would want to discuss are equally specific: how your team develops its individuals, where Payments needs the most help, and how the team balances architecture with fast user validation. I would like to explore how we could work together."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "ov-opening",
+          "title": "The Overlap",
+          "blocks": [
+            {
+              "id": "ov-intro",
+              "kind": "text",
+              "paragraphs": [
+                "Docplanner needs a hands-on engineering manager who can develop people, deliver payments software and improve an AI-native team. Those are areas where my experience intersects."
+              ]
+            },
+            {
+              "id": "ov-proof",
+              "kind": "list",
+              "items": [
+                "**Payments:** VistaPrint technical lead, implementing critical commercial payment methods and processes.",
+                "**People:** Six years as Engineering Director at Symphony Video, followed by team leadership at Derivco and VistaPrint.",
+                "**Delivery at Scale:** A shared delivery framework spanning approximately 430 projects, eight teams and 60 engineers.",
+                "**AI-Native Development:** [AgentKit](https://github.com/The-Running-Dev/SubZeroDev.AgentKit) puts my agent-assisted implementation, review and acceptance process into reusable tooling."
+              ]
+            },
+            {
+              "id": "ov-close",
+              "kind": "text",
+              "paragraphs": [
+                "I would like to bring that combination of product, people and engineering experience to Docplanner’s Payments team."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "5–6 minutes",
+      "sections": [
+        {
+          "id": "mid-opening",
+          "title": "The Role We Have in Common",
+          "blocks": [
+            {
+              "id": "mid-opening-text",
+              "kind": "text",
+              "paragraphs": [
+                "This is not a management role that removes the manager from the code. Docplanner wants someone who can develop a team of 7–9 engineers, work closely with Product and Design, and contribute directly to the Payments product. I have spent much of my career combining those responsibilities. I also work AI-native today, with deliberately structured review and acceptance rather than simply asking models to generate more code."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-payments",
+          "title": "Commercial Payments Engineering",
+          "blocks": [
+            {
+              "id": "mid-payments-text",
+              "kind": "text",
+              "paragraphs": [
+                "At VistaPrint in Barcelona I was a Technical Lead working on critical commercial payment systems. I designed and implemented new payment methods and processes in React, .NET Web API, AWS microservices and SQL-based systems, alongside planning, code review, coaching and engineering standards. I have worked on real customer-facing payment software, not just a demo checkout.",
+                "The [Doctoralia Payments product](https://pro.doctoralia.es/productos/funcionalidades/pagos) operates in a different context, where a simple and trustworthy experience matters to patients and practices alike. I would start with the actual payment journey, learn the team’s provider and reconciliation boundaries, and use evidence of friction and operational problems to guide changes. I am not claiming experience with a particular PSP or Docplanner’s internal compliance architecture."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-people",
+          "title": "Developing Engineers and Teams",
+          "blocks": [
+            {
+              "id": "mid-people-metrics",
+              "kind": "metrics",
+              "metrics": [
+                "m-director",
+                "m-team"
+              ]
+            },
+            {
+              "id": "mid-people-text",
+              "kind": "text",
+              "paragraphs": [
+                "As Director of Software Engineering at Symphony Video from 2007 to 2013, I managed the engineering team, directed the development of [Ensemble Video](https://subzerodev.com/consulting/case-studies/ensemble-video/) and worked directly with customers. At Derivco and VistaPrint I continued to lead teams while remaining hands-on, coaching engineers and supporting delivery. At Inventive I helped grow a project team to five as an MVP opened new business.",
+                "For me, growing engineers means clear expectations, practical feedback close to the work, appropriate stretch assignments and support for increasingly independent decisions. I would bring that model to a team of 7–9. I would discuss specific individual development and difficult performance situations confidentially in conversation, rather than inventing examples or implying that everyone in a division reported to me."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-delivery",
+          "title": "Raising the Delivery Bar",
+          "blocks": [
+            {
+              "id": "mid-delivery-metrics",
+              "kind": "metrics",
+              "metrics": [
+                "m-division",
+                "m-install"
+              ]
+            },
+            {
+              "id": "mid-delivery-text",
+              "kind": "text",
+              "paragraphs": [
+                "At [Derivco](https://subzerodev.com/consulting/case-studies/derivco/) I helped move a division to reusable Azure DevOps YAML pipelines: approximately 430 projects, eight teams and 60 engineers. At Symphony Video, install and upgrade automation reduced a roughly six-hour installation to about thirty minutes. These demonstrate the value of removing recurring operational work and making delivery repeatable. They are historical outcomes and adoption scope, not fabricated team velocity figures.",
+                "For Payments I would prioritize foundations when they measurably reduce failure, support work or cost of change, while preserving the team’s ability to run experiments that matter to patients and practices."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-ai",
+          "title": "How I Build With AI Today",
+          "blocks": [
+            {
+              "id": "mid-ai-metrics",
+              "kind": "metrics",
+              "metrics": [
+                "m-pilot"
+              ]
+            },
+            {
+              "id": "mid-ai-text",
+              "kind": "text",
+              "paragraphs": [
+                "I use coding agents every day in my independent studio: architecture and acceptance criteria, bounded implementation, independent review, red-team passes and objective checks. [AgentKit](https://github.com/The-Running-Dev/SubZeroDev.AgentKit) codifies that workflow, including a [behavioral regression pilot](https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/reports/behavioral-regression-pilot.md) with six live planning captures and a [baseline/candidate comparison](https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/docs/workflow-comparison.md). Human grading is distinct from automated evaluator results.",
+                "I would bring this approach to pairing and review with the team, adapting to Docplanner’s tools. In payments, I would keep financial invariants, permissions, deterministic verification, operational evidence and human accountability central. Generating more code is not the same as improving software or helping engineers grow."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-product",
+          "title": "Building Products, Not Just Infrastructure",
+          "blocks": [
+            {
+              "id": "mid-product-text",
+              "kind": "text",
+              "paragraphs": [
+                "At Inventive the [NetAssure MVP](https://subzerodev.com/consulting/case-studies/netassure/) helped open a new business line and attract customers. At Symphony Video I worked directly with customers on commercial product requirements. As co-founder of BlueLionHeart and founder of SubZeroDev, I have continued turning ideas into running systems. That includes actual use of my own infrastructure across products, which is not the same as external user research.",
+                "I would work with Product and Design to make experiments explicit: identify a user problem, trial a safe change, examine the signals and pivot when the evidence warrants it. For Payments, TPV should be considered alongside completion, customer experience, payment integrity, quality and operational burden."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-approach",
+          "title": "What I Would Do With You",
+          "blocks": [
+            {
+              "id": "mid-approach-text",
+              "kind": "text",
+              "paragraphs": [
+                "First I would get to know every engineer, agree expectations and individual goals, establish the delivery and product baselines, and work directly in the code. Then I would ship a bounded improvement with the team, learn where the AI-assisted workflow is actually effective, and address recurrent operational or engineering friction. At six months I would want to be able to show meaningful progress in people, delivery quality and product outcomes, not simply more code.",
+                "I would like to explore how my commercial payments experience, management background and current AI-native practice can help you develop a stronger Payments team."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
