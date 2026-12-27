@@ -4,7 +4,7 @@
  "slug": "n8n",
  "title": "Why We Should Work Together",
  "description": "An application for Staff Platform Engineer, Agentic Engineering at n8n, at three reading depths.",
- "reviewedOn": "2026-12-26",
+ "reviewedOn": "2026-12-27",
  "role": {
   "company": "n8n",
   "title": "Staff Platform Engineer, Agentic Engineering",
@@ -27,9 +27,9 @@
    "title": "Journal podcast feed",
    "access": "public",
    "href": "https://podcasts.subzerodev.com/blog/feed.xml",
-   "summary": "Published podcast output from my locally running n8n workflow with human review.",
+   "summary": "Published podcast output from my running n8n workflow with human review.",
    "observedOn": "2026-12-26",
-   "limitation": "Firsthand Apple Podcasts playback via the feed URL; the local workflow controller is not deployed. A workflow export and an independently recorded run are separate."
+   "limitation": "Firsthand Apple Podcasts playback via the feed URL; the December 25 n8n execution screenshot separately shows a completed audio generation and review path. The exact publication decision, deployed revision and directory listing are not inferred from that receipt."
   },
   {
    "id": "derivco-adoption",
@@ -48,6 +48,15 @@
    "summary": "Updated Codex selector passed 58/58 retrieval cases. Cold p95 was 37.8 seconds against a 10-second readiness threshold.",
    "observedOn": "2026-11-05",
    "limitation": "Synthetic single-run qualification on a shared laptop; quality passed but latency blocked daily replacement readiness. No cutover or publication was performed."
+  },
+  {
+   "id": "workflows-executions",
+   "title": "n8n workflows and recorded executions",
+   "access": "public",
+   "href": "https://workflows.subzerodev.com/workflows",
+   "summary": "Fourteen workflow definitions, 13 marked Published, and 597 production executions in the December 27 dashboard snapshot; 13 individual workflows have at least one successful saved execution shown, including the manual test.",
+   "observedOn": "2026-12-27",
+   "limitation": "n8n dashboard classification: 0 failed production executions, displayed 2.2 s average runtime; reporting window and downstream AI outcomes not independently qualified. Handled failure can be a successful n8n run. Cancellation screenshot shows the editor only; host migration, approval invariants and recovery are separate qualification work."
   }
  ],
  "claims": [],
@@ -4900,7 +4909,7 @@
       ],
       [
        "M03. Daily agentic depth and infrastructure relied on by engineers",
-       "324 primary sessions and 28,574 calls in a measured week; AgentKit, GitService, MemoryKit, Workspace, SkyNetHR and actual product consumers",
+       "324 primary sessions and 28,574 calls in a measured week; AgentKit, GitService, MemoryKit, Workspace, SkyNetHR and actual product consumers; shared MCP contract and synthetic HTTP conformance (Section 13.4)",
        "Direct technical evidence; commercial multi-human rollout remains distinct"
       ],
       [
@@ -4915,7 +4924,7 @@
       ],
       [
        "M06. Safety decisions, permissions, secrets, isolation and protected code paths",
-       "GitService capability grants, SkyNetHR operator scopes, Workspace audits, Platform identity/tenancy, Licensing separation, bounded AgentKit execution, merged S66–S68 Skill Intake and release gates; Journal proofs JRN-E06/E07 (approval and reference-only intake, distinct from hardened isolation)",
+       "GitService capability grants, SkyNetHR operator scopes, Workspace audits, Platform identity/tenancy, Licensing separation, bounded AgentKit execution, merged S66–S69 Skill Intake and release gates; Journal proofs JRN-E06/E07 (approval and reference-only intake, distinct from hardened isolation)",
        "Direct safety judgment; hardened untrusted execution remains distinct"
       ],
       [
@@ -4973,8 +4982,8 @@
       ],
       [
        "N06. Workflow automation, orchestration, integrations and developer-facing products",
-       "Git/MCP workflow architecture, operational Journal publishing, AgentKit, GitService, plugins, PSGenerator, Workspace and Dashboard; post-audit personal n8n orchestration implementation (Section 13.0), Application Studio (Section 13.1), Podcast/Narration case (Section 13.3); JRN-E01–E06, real local Workflows and podcast case series",
-       "Direct adjacent capability, inspected n8n implementation and firsthand local system operation and published podcast playback in Apple Podcasts; independent run/export and feed recheck pending"
+       "Git/MCP workflow architecture, operational Journal publishing, AgentKit, GitService, plugins, PSGenerator, Workspace and Dashboard; post-audit personal n8n orchestration implementation (Section 13.0), Application Studio (Section 13.1), Podcast/Narration case (Section 13.3); JRN-E01–E06, actual Workflows execution screenshots and podcast case series",
+       "Direct n8n product use: recorded actual scheduled and manual workflows and firsthand published podcast playback; reproducible exports and broader hosted recovery remain distinct."
       ]
      ]
     }
@@ -5032,7 +5041,7 @@
      "rows": [
       [
        "R06. Isolated execution environments with correct code, context and protected secrets",
-       "Workspace, portable BuildAgent, Runners, scoped worktrees, GitService grants, MCP dependency audits and disposable VM environments. Hardened untrusted-agent sandbox still requires a separate threat model"
+       "Workspace, portable BuildAgent, Runners, scoped worktrees, GitService grants, MCP dependency audits and disposable VM environments. Hardened untrusted-agent sandbox still requires a separate threat model; S69 skill-intake review invalidation and ownership checks."
       ],
       [
        "R07. Safety policy by task category; protected auth, billing, permissions and data",
@@ -5065,7 +5074,7 @@
       ],
       [
        "R10. Make GitHub, CI, tests and review the easy default",
-       "56 governance definitions, 120 workflows across 45 repositories, 16 shared CI adopters and independently verified Automation"
+       "56 governance definitions, 120 workflows across 45 repositories, 16 shared CI adopters and independently verified Automation; independently driven MCP HTTP conformance cases."
       ],
       [
        "R11. Connect upstream signals to downstream operational feedback",
@@ -5077,7 +5086,7 @@
       ],
       [
        "R13. PR evidence showing modifications, verification, risk and human judgment",
-       "AgentKit exact-revision checks, independent review, WindowManager merge-hold, GameEngine benchmarks, Automation negative controls and S31.7 live-content qualification; Project Air's dunk authoring and timing evaluations and AgentKit S68 reports; JRN-E02/E03/E06/E08 review and revision-specific qualification"
+       "AgentKit exact-revision checks, independent review, WindowManager merge-hold, GameEngine benchmarks, Automation negative controls and S31.7 live-content qualification; Project Air's dunk authoring and timing evaluations and AgentKit S68–S69 reports; JRN-E02/E03/E06/E08 review and revision-specific qualification"
       ]
      ]
     }
@@ -5144,7 +5153,7 @@
       "Employer-specific Linear and monorepo integration.",
       "Hardened isolation for untrusted agent execution.",
       "Organization-wide sentiment and adoption measurement.",
-      "Direct n8n product use: my running local workflow system and live podcast playback in Apple Podcasts by feed URL substantiate real use; public-safe independent execution/recovery receipts, reproducible exports and an independent feed recheck remain distinct."
+      "Direct n8n product use: dated dashboard and individual saved execution screenshots, public gallery and live podcast playback substantiate real use; end-to-end remote runtime/recovery and reproducible exports remain distinct."
      ]
     },
     {
@@ -5177,7 +5186,7 @@
      "id": "f-432",
      "kind": "text",
      "paragraphs": [
-      "The personal n8n system grew from a design into a locally running workflow system with a durable dispatcher, scoped workers and workflow definitions. I use it for engineering briefs, approvals, job discovery and podcast generation. It is not deployed as a hosted workflow service; public podcast media is served separately. The source and test design establish implemented capabilities, not independent proof of every runtime and recovery path. Voice quality is being refined."
+      "The personal n8n system grew from a design into a running workflow system with a durable dispatcher, scoped workers and workflow definitions. I use it for engineering briefs, approvals, job discovery and podcast generation. The [public Workflows site](https://workflows.subzerodev.com/) now documents the system, [architecture](https://workflows.subzerodev.com/how-it-works), [all workflows](https://workflows.subzerodev.com/workflows) and [operating rules](https://workflows.subzerodev.com/docs); a VPS hosting configuration and owner-only sign-in are implemented. The December 27 screenshots establish runtime use on the captured instance, not where every run occurred or qualification of all VPS worker and recovery paths. Public podcast media is served separately. Voice quality is being refined."
      ]
     },
     {
@@ -5191,15 +5200,15 @@
      "rows": [
       [
        "Engineering digest",
-       "GitHub brief, open PRs/issues/failing CI, scheduled and manual workflow; used locally"
+       "GitHub brief, open PRs/issues/failing CI, scheduled and manual workflow; successful scheduled run recorded December 27"
       ],
       [
        "Operations triage",
-       "Health alerts/recovery and infrastructure issue flows; remote operation and production recovery remain unqualified"
+       "Health alerts/recovery and infrastructure issue flows; actual successful five-minute incident and infrastructure polling executions shown; remote admission and full recovery qualification remain distinct"
       ],
       [
        "Job search and CV draft",
-       "Source selection, ranking, explicit selection and draft generation; no automatic application submission"
+       "Source selection, ranking, explicit selection and draft generation; successful Job list and CV draft paths shown; no automatic application submission"
       ],
       [
        "Blog drafting",
@@ -5207,11 +5216,11 @@
       ],
       [
        "Shared execution and control",
-       "Reusable AI requests, approval, cancellation, artifact access and failure reporting; dispatcher/worker implementation and tests"
+       "Reusable AI requests, approval, cancellation, artifact access and failure reporting; dispatcher/worker implementation and tests. Ask AI and Approve successful executions shown; cancellation editor only"
       ],
       [
        "Podcast",
-       "Article selection, local voice service, review, audio and publication; I have generated episodes and listened in Apple Podcasts via the feed URL; voice refinement continues"
+       "Article selection, local voice service, review, audio and publication; successful podcast generation/review run and hourly podcast monitoring shown; I have listened in Apple Podcasts via the feed URL; voice refinement continues"
       ]
      ]
     },
@@ -5219,14 +5228,14 @@
      "id": "f-434",
      "kind": "text",
      "paragraphs": [
-      "There are 13 workflow definitions, including reusable helper and test flows. This is a source inventory, not a count of live workflows or successful runs. It is distinct from the six proposed application-specific workflows below and from the historical GitHub Actions inventory."
+      "The December 27 n8n overview screenshot records 14 workflows, 13 marked Published and one unpublished test; 597 production executions, zero failed production executions, a displayed 0% failure rate and 2.2 s average runtime. Time saved is unset. Thirteen individual workflow screenshots show at least one successful saved execution, including the manual test; the Cancel a job screenshot shows the implementation graph only. These are instance metrics, not 597 successful AI jobs or an SLA. A handled failure can itself be a successful n8n run. The inventory is distinct from the six proposed application-specific workflows below and the historical GitHub Actions inventory."
      ]
     },
     {
      "id": "f-435",
      "kind": "text",
      "paragraphs": [
-      "The dispatcher separates durable job and approval state from the orchestration graph, with scoped workers, idempotency, cancellation and explicit approvals. Tests cover duplicate submissions, competing workers and failure recovery. These are implementation and test-design evidence, not a fresh run or proof of hardened isolation. Exact-input authorization, fail-closed behavior and recovery must be qualified independently."
+      "The dispatcher separates durable job and approval state from the orchestration graph, with scoped workers, idempotency, cancellation and explicit approvals. Tests cover duplicate submissions, competing workers and failure recovery. The [actual Ask AI run](https://workflows.subzerodev.com/workflows#ask-ai) on December 25 took 1m 48.471s through submit/wait/callback/answer; [Approve](https://workflows.subzerodev.com/workflows#approve) on December 24 took 8.35s through a Discord prompt, wait, answer and dispatcher callback. The selected execution does not reveal the decision or prove a subsequent privileged action. Exact-input authorization, final decision acknowledgment, fail-closed behavior and recovery still require further qualification; this is not a hardened isolation claim."
      ]
     },
     {
@@ -5246,20 +5255,20 @@
      "id": "f-437",
      "kind": "text",
      "paragraphs": [
-      "Application Studio deliberately composes the existing career data, project catalog, Journal, engineering evidence, CV and opportunity skills, and workflow infrastructure into a reusable role-specific application workspace. The full dossier is canonical; a 30-second overview and an intermediate engineering evidence view are curated from it. The application workspace owns content/evidence review, role snapshots and projections; n8n orchestrates separate asynchronous tasks. Product requirements and evidence cannot be invented by the workflow. No automatic application submission."
+      "Application Studio deliberately composes the existing career data, project catalog, Journal, engineering evidence, CV and opportunity skills, and workflow infrastructure into a reusable role-specific application workspace. The three-depth application site, reviewed content contract, pinned public projection and reusable rendering platform are implemented; this application is the actual published result. The full dossier is canonical; a 30-second overview and an intermediate engineering evidence view are curated from it. The six proposed n8n application-specific workflows remain separate from the delivered site and actual Job list/CV draft workflows. Product requirements and evidence cannot be invented by the workflow. No automatic application submission."
      ]
     },
     {
      "id": "f-438",
      "kind": "diagram",
      "caption": "13.1. Application Studio and six application-specific proposed workflows",
-     "source": "flowchart TD\n    CV[\"Structured CV and project data\"] --> Match[\"Evidence and requirement mapping\"]\n    J[\"Journal, architecture decisions and verification\"] --> Match\n    O[\"Actual vacancy and job-search skills\"] --> Match\n    Match -.-> Studio[\"Application Studio - proposed composition\"]\n    Studio -.-> Canon[\"One reviewed technical dossier\"]\n    Canon -.-> Short[\"30-second overview\"]\n    Canon -.-> Mid[\"Engineering evidence\"]\n    Canon -.-> Full[\"Full technical dossier\"]\n    N8N[\"Personal n8n and worker infrastructure - source inspected\"] -.-> Studio\n    Human[\"Human review and disclosure approval\"] -.-> Canon"
+     "source": "flowchart TD\n    CV[\"Structured CV and project data\"] --> Match[\"Evidence and requirement mapping\"]\n    J[\"Journal, architecture decisions and verification\"] --> Match\n    O[\"Actual vacancy and job-search skills\"] --> Match\n    Match --> Studio[\"Application platform - implemented\"]\n    Studio --> Canon[\"One reviewed technical dossier\"]\n    Canon --> Short[\"30-second overview\"]\n    Canon --> Mid[\"Engineering evidence\"]\n    Canon --> Full[\"Full technical dossier\"]\n    N8N[\"Personal n8n and worker infrastructure - actual runs\"] -.-> Studio\n    Human[\"Human review and disclosure approval\"] --> Canon"
     },
     {
      "id": "f-439",
      "kind": "text",
      "paragraphs": [
-      "Data and source evidence already exist. The dashed application-specific composition, workflow integration and projection/publication paths remain proposed. The article [I Just Wanted to Apply for a Job](https://blog.subzerodev.com/i-just-wanted-to-apply-for-a-job/) explains why this work is useful independently of this vacancy."
+      "The application content contract, reviewed dossier, three projections and pinned publication path are implemented; the dotted n8n integration remains proposed. The article [I Just Wanted to Apply for a Job](https://blog.subzerodev.com/i-just-wanted-to-apply-for-a-job/) explains why this work is useful independently of this vacancy."
      ]
     },
     {
@@ -5328,14 +5337,14 @@
      "id": "f-443",
      "kind": "text",
      "paragraphs": [
-      "The working example is the [Journal podcast feed](https://podcasts.subzerodev.com/blog/feed.xml), alongside the technical case studies below. I generate and review episodes locally, then listen to the published media in Apple Podcasts using the feed URL."
+      "The [workflow gallery](https://workflows.subzerodev.com/workflows) includes actual n8n screenshots of execution paths and the full screens, alongside the technical case studies below. [Ask AI test](https://workflows.subzerodev.com/workflows#ask-ai-test) is execution #1, December 24, 5.079 seconds: a manual question, reusable Ask AI subworkflow and successful Discord post. The [Digest](https://workflows.subzerodev.com/workflows#digest) shows five successful runs December 24–27, with the selected December 27 scheduled run succeeding in 32.875 seconds. The Job list and CV draft screenshots show successful paths, and infrastructure polling and podcast monitoring show repeated scheduled successes."
      ]
     },
     {
      "id": "f-447",
      "kind": "text",
      "paragraphs": [
-      "Reproducible workflow exports, independent execution and recovery receipts, and broader integration qualification are separate from that working product output. I do not claim those artifacts have been released."
+      "The [Podcast run](https://workflows.subzerodev.com/workflows#podcast) on December 25 succeeded in 55m 53.755s including a human wait, not a pure audio generation benchmark. I listened to published episodes in Apple Podcasts via the [Journal podcast feed](https://podcasts.subzerodev.com/blog/feed.xml). Reproducible workflow exports, comprehensive independent recovery receipts and broader hosted integration qualification are separate from these observed executions and public product output."
      ]
     }
    ]
@@ -5355,7 +5364,7 @@
      "id": "f-449",
      "kind": "text",
      "paragraphs": [
-      "My existing Podcast workflow selects an article, synthesizes audio through a local speech service, prepares a review, and lets me keep or discard the episode. I have published the podcast and listened to it from Apple Podcasts using its [RSS feed](https://podcasts.subzerodev.com/blog/feed.xml); the workflow system itself remains local and undeployed. Voice tuning continues. The public media is served separately and the publishing implementation has scoped serving tests. My playback is firsthand evidence, not an independent run receipt or an Apple Podcasts directory listing."
+      "My existing Podcast workflow selects an article, synthesizes audio through a local speech service, prepares a review, and lets me keep or discard the episode. I have published the podcast and listened to it from Apple Podcasts using its [RSS feed](https://podcasts.subzerodev.com/blog/feed.xml); the [Podcast screenshot](https://workflows.subzerodev.com/workflows#podcast) shows a successful execution through generation, delivery for review, wait, keep/delete and result notification. It does not show the actual review decision or prove publication of that specific episode. Voice tuning continues. The public media is served separately and the publishing implementation has scoped serving tests. My playback is firsthand evidence, not an Apple Podcasts directory listing."
      ]
     },
     {
@@ -5414,7 +5423,7 @@
      "id": "f-454",
      "kind": "text",
      "paragraphs": [
-      "The proposed shared Narration service and UI, randomized narrator, multi-character casting, generic alignment, Adventures speech input and public workflow showcases are not completed integrations. The design includes 37 planned regression scenarios, not passed tests. Existing BibleStudy verse cues do not establish word-level highlighting. Authorized voices and measured output quality remain separate qualification requirements."
+      "The proposed shared Narration service and UI, randomized narrator, multi-character casting, generic alignment and Adventures speech input are not completed integrations. A public workflow gallery now shows actual runs, not reproducible workflow bundles. The design includes 37 planned regression scenarios, not passed tests. Existing BibleStudy verse cues do not establish word-level highlighting. Authorized voices and measured output quality remain separate qualification requirements."
      ]
     },
     {
@@ -5430,7 +5439,7 @@
       [
        "NW-PUB-01 Blog-to-Podcast with Human Review",
        "Existing origin; authorized article, TTS, approval/decline, audio and feed",
-       "Source inspected; I have generated episodes locally and listened in Apple Podcasts via the feed URL; sanitized workflow export, independently recorded run, negative paths and public workflow release pending"
+       "Source inspected; I have generated episodes and listened in Apple Podcasts via the feed URL; December 25 n8n execution screenshot shows completed generation/review path. Sanitized reproducible export and negative-path qualification remain separate."
       ],
       [
        "NW-PUB-02 Voice Lottery",
@@ -5492,7 +5501,7 @@
      "id": "f-459",
      "kind": "text",
      "paragraphs": [
-      "I run the workflow orchestration, durable jobs and speech generation locally while the audio output is accessible outside that system. I listen to the Journal podcast in Apple Podcasts using its feed URL. The media delivery surface is separate from the workflow controller, and I am refining the voices."
+      "The early workflow orchestration, durable jobs and speech generation ran locally while audio output was accessible outside that system. On December 27 the public [Workflows documentation](https://workflows.subzerodev.com/) includes actual n8n execution screenshots for the 14 definitions; the dispatcher and VPS hosting configuration are implemented. The screenshots do not independently establish the location of the captured instance or full remote worker qualification. I listen to the Journal podcast in Apple Podcasts using its feed URL and am refining the voices."
      ],
      "heading": "Publishing and Operating a Product without Deploying the Workflow Controller"
     },
@@ -5500,7 +5509,7 @@
      "id": "f-460",
      "kind": "text",
      "paragraphs": [
-      "Public media serving was qualified in container tests and includes read-only feed and episode access. Listening to the published podcast is firsthand evidence of the output; it does not establish a hosted workflow service, the exact production revision, a listener count or a completed public workflow export."
+      "Public media serving was qualified in container tests and includes read-only feed and episode access. Listening to the published podcast is firsthand evidence of the output; the n8n execution screenshot is separate run evidence. Neither establishes the exact deployed worker revision, listener count or a completed public workflow export."
      ]
     },
     {
@@ -5608,7 +5617,8 @@
       "Stage captures exact local Git/directory text as fingerprinted data without checking out, importing or executing it. Inspection blocks scripts/binaries, executable files, dependency manifests, submodules, host configuration, unresolved link conditions and requested tool access.",
       "Review and approve exact content deliberately at a terminal; activation permits reference reading only, verify/read recheck the record, and revocation blocks later reads. The returned bytes remain untrusted. No candidate authority, installation, host registration or execution is granted.",
       "A new revision is staged and compared with the active snapshot, then re-inspected/re-approved; automatic AgentKit upgrades do not approve third-party skill revisions.",
-      "S66 PR #653 reports 222 passing tests, three skipped; S67 #655 reports 257 passing/three skipped, no actual human terminal approval; S68 #657 reports 522 passing/three skipped, an independent security review and targeted re-review with eight findings resolved. Design alignment PR #659 reports 132 tests passing and records the unresolved executable-bit restaging decision. These are PR-reported test outcomes, not fresh execution."
+      "S66 PR #653 reports 222 passing tests, three skipped; S67 #655 reports 257 passing/three skipped, no actual human terminal approval; S68 #657 reports 522 passing/three skipped, an independent security review and targeted re-review with eight findings resolved. Design alignment PR #659 reports 132 tests passing and records the unresolved executable-bit restaging decision. These are PR-reported test outcomes, not fresh execution.",
+      "S69 separates the content digest from the candidate revision, invalidates a changed review approval and refuses unsafe state, foreign Windows ownership and previously skipped ACL paths. Follow-up PR #669 reports 253/258 changed tests passing (five skipped) and 161 successful churn probes. Reference-only intake is still not a general sandbox."
      ]
     },
     {
@@ -5616,6 +5626,30 @@
      "kind": "text",
      "paragraphs": [
       "The actual [skill security documentation](https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/docs/skill-security.md) is explicit: a hash fixes bytes, not identity or intent; a receipt is not a sandbox, and an OS-privileged process can tamper with local state. Human terminal interaction does not authenticate a person, revocation cannot recall text already read, and static or AI inspection cannot guarantee safety. Those boundaries matter for human approval and least authority in agentic engineering, including n8n workflows. They are not blanket proofs of hardened isolation."
+     ]
+    },
+    {
+     "id": "f-refresh-mcp",
+     "kind": "text",
+     "heading": "Shared MCP Contracts and Conformance",
+     "paragraphs": [
+      "The new [SubZeroDev.Mcp](https://github.com/The-Running-Dev/SubZeroDev.Mcp) extracts a shared contract, schema profile, canonical digest and TypeScript HTTP server with synthetic tools. Its independent HTTP conformance driver and .NET digest-vector test code are merged; [PR #5](https://github.com/The-Running-Dev/SubZeroDev.Mcp/pull/5) reports 66/66 TypeScript tests, 2/2 .NET tests and a one-off comparison of 320,488 double representations against Node. It is not a published .NET package, client, real authenticated policy integration or production cross-language adoption. GitService's OAuth interoperability and per-request bearer/PKCE proxy work extend the related reusable integration surface."
+     ]
+    },
+    {
+     "id": "f-refresh-bounded-authoring",
+     "kind": "text",
+     "heading": "Controlled Product Authoring",
+     "paragraphs": [
+      "The GameEngine read-only campaign check MCP and Platform's scoped authoring MCP connect agent tooling to concrete products. The Platform work adds monthly spend reservations, bounded repair, encrypted member-supplied keys with no fallback, cancellation and fenced leases. Source and synthetic checks demonstrate the implementation boundaries, not completed live provider integration or a verified deployment of the new authoring endpoints."
+     ]
+    },
+    {
+     "id": "f-refresh-additional-products",
+     "kind": "text",
+     "heading": "Additional Product Examples",
+     "paragraphs": [
+      "[SubZeroDev.DiscordBot](https://github.com/The-Running-Dev/SubZeroDev.DiscordBot) implements its initial channel-maintenance slice with explicit confirmation, permission rechecks, rate-limit and interrupted-state tests. Its PR reports 43 passing tests and a partial real-server acceptance run stopped before completion; no release or completed live clear is claimed. [Life in the Fast Lane](https://game-of-life.subzerodev.com/) is a redesigned public presentation and shared documentation deployment for an existing simulation design, explicitly in development, not a completed playable game."
      ]
     }
    ]
@@ -6289,7 +6323,8 @@
      "id": "e-80",
      "kind": "text",
      "paragraphs": [
-      "The new series is documented in [I Built My Own AI Workflow Infrastructure with n8n](https://blog.subzerodev.com/i-built-my-own-ai-workflow-infrastructure-with-n8n/). It includes the working local job runner and the public podcast output, with measured results from actual implementation PRs and explicit limits. The remaining seven articles are available as optional evidence:"
+      "The new series is documented in [I Built My Own AI Workflow Infrastructure with n8n](https://blog.subzerodev.com/i-built-my-own-ai-workflow-infrastructure-with-n8n/). It includes the working job runner (originally local) and the public podcast output, with measured results from actual implementation PRs and explicit limits. The remaining seven articles are available as optional evidence:",
+      "Earlier implementation receipts remain separate: 80 new postings evaluated and 10 shortlisted in one real job-list run; a selected CV excluded an unsupported changed count. The digest recorded a real manual Discord post. The incident route had controlled local evidence at the December 26 snapshot; the later run screenshots do not prove external webhook admission. The Podcast publishing PR reports 10 checks against real test SSH/nginx and 23/23 n8n integration tests with stand-ins, alongside my own podcast playback. These are distinct proof surfaces, not new aggregated metrics."
      ],
      "heading": "The Implementation in Practice — Eight Technical Case Studies"
     },
@@ -6310,7 +6345,7 @@
      "id": "e-83",
      "kind": "text",
      "paragraphs": [
-      "I already had structured career and project data, a Journal, engineering evidence and skills for job search and CV matching. Instead of rebuilding those systems, I decided to compose them into a reusable application workspace. The intended application includes opportunity intake, evidence discovery, project-brief tracking, verification collection, application review and operational measurement. The three reading depths are projections from one canon. This is a separate application platform and six-workflow design, not an already completed integration. [I Just Wanted to Apply for a Job](https://blog.subzerodev.com/i-just-wanted-to-apply-for-a-job/) describes why I would have built it anyway."
+      "I already had structured career and project data, a Journal, engineering evidence and skills for job search and CV matching. Instead of rebuilding those systems, I decided to compose them into a reusable application workspace. The published three-depth application and its content contract, pin and rendering platform are now implemented. The intended n8n integration includes opportunity intake, evidence discovery, project-brief tracking, verification collection, application review and operational measurement. The six application-specific workflows remain proposed, separate from the actual Job list and CV draft workflows. [I Just Wanted to Apply for a Job](https://blog.subzerodev.com/i-just-wanted-to-apply-for-a-job/) describes why I would have built it anyway."
      ],
      "heading": "Application Studio: The Portfolio Project Behind the Application"
     },
@@ -6318,7 +6353,7 @@
      "id": "e-84",
      "kind": "text",
      "paragraphs": [
-      "I use a local n8n workflow to select a Journal article, orchestrate speech generation, review the result and publish an audio episode. I have listened to the published podcast in Apple Podcasts using the feed URL; voice quality is still being refined. BibleStudy already follows verses against audio. Those use cases led me to design a provider-neutral speech contract, a reusable player, stable character casting, alignment against final-render audio and optional speech input for Adventures. These shared capabilities are proposed. Inference never owns game state."
+      "I use n8n to select a Journal article, orchestrate speech generation, review the result and publish an audio episode. I have listened to the published podcast in Apple Podcasts using the feed URL; voice quality is still being refined. The successful Podcast execution screenshot separately records the generation and human-review path. BibleStudy already follows verses against audio. Those use cases led me to design a provider-neutral speech contract, a reusable player, stable character casting, alignment against final-render audio and optional speech input for Adventures. These shared capabilities are proposed. Inference never owns game state."
      ],
      "heading": "Narration: From an Actual Workflow to a Reusable Capability"
     },
@@ -6333,7 +6368,7 @@
      "id": "e-86",
      "kind": "text",
      "paragraphs": [
-      "In AgentKit, I moved a December 23 inspection-first principle into concrete code: snapshot locally supplied skill text, inspect it without execution, require deliberate review and approval of the digest, verify on every read, compare updates and allow revocation. The S66–S68 changes are merged. The latest S68 PR reports 522 passing tests, three Windows skips and independent review/re-review; the terminal interaction test is not a real human approval. A pinned digest does not establish provenance or benign intent, and the gate is not a sandbox."
+      "In AgentKit, I moved a December 23 inspection-first principle into concrete code: snapshot locally supplied skill text, inspect it without execution, require deliberate review and approval of the digest, verify on every read, compare updates and allow revocation. S66–S69 are merged; S69 separates the content digest and candidate revision and invalidates changed approvals. S68 reports 522 passing tests, three Windows skips and independent review/re-review; S69 follow-up #669 reports 253/258 changed tests passing (five skipped) and 161 successful churn probes. A pinned digest does not establish provenance or benign intent, and the gate is not a sandbox."
      ],
      "heading": "Optional Engineering Trust Case — Implemented Skill Intake"
     }
@@ -6359,7 +6394,7 @@
        "id": "o-lead-proofs",
        "kind": "list",
        "items": [
-        "**n8n in practice:** My local workflow turns Journal articles into reviewed, [published podcast episodes](https://podcasts.subzerodev.com/blog/feed.xml).",
+        "**n8n in practice:** [14 workflows, 13 published, 597 production executions](https://workflows.subzerodev.com/) (December 27 snapshot), including [reviewed podcast episodes](https://podcasts.subzerodev.com/blog/feed.xml).",
         "**Staff-level adoption:** At [Derivco](https://subzerodev.com/consulting/case-studies/derivco/), shared delivery tooling spread across eight teams and approximately 60 engineers.",
         "**Measured judgment:** [MemoryKit](https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md) passed 58/58 retrieval cases but missed its latency gate. I held off on cutover."
        ]
@@ -6613,6 +6648,10 @@
         [
          "PluginContract and PluginKit",
          "Versioned extension protocols and reusable plugin host/author implementations"
+        ],
+        [
+         "[SubZeroDev.Mcp](https://github.com/The-Running-Dev/SubZeroDev.Mcp)",
+         "Draft shared MCP contract and synthetic HTTP conformance; .NET digest-vector tests, not a released package"
         ]
        ]
       }
@@ -6861,14 +6900,14 @@
        "id": "e-79",
        "kind": "text",
        "paragraphs": [
-        "I run a personal n8n workflow system locally, combining a durable dispatcher with scoped AI workers. It includes engineering digest, job discovery and draft CVs, incident triage, approval and cancellation, failure reporting and podcast generation. There are 13 workflow definitions, including helper and test flows—not 13 independently qualified production runs. The code includes duplicate-request, worker coordination and recovery tests; test coverage does not establish a fresh execution result. The orchestration system itself is not deployed; the podcast media is publicly served separately. Blog-draft automation and production recovery remain future work."
+        "My personal n8n system combines a durable dispatcher with scoped AI workers. The [public workflow gallery](https://workflows.subzerodev.com/workflows) documents engineering digests, job discovery and draft CVs, incident triage, approvals, cancellation, failure reporting and podcast generation. On December 27, n8n's dashboard showed 14 workflows (13 published), 597 production executions, zero failed production executions and 2.2 s average runtime. These are n8n-reported snapshot metrics, not AI-job success, time saved or an SLA."
        ]
       },
       {
        "id": "e-82",
        "kind": "text",
        "paragraphs": [
-        "The job-list implementation recorded 80 new postings evaluated and 10 shortlisted in one real run; a real selected CV excluded an unsupported changed count. The digest recorded a real manual post in Discord. The incident route has controlled local evidence and is not deployed to accept real remote alerts. The Podcast publishing PR reports 10 checks against real test SSH/nginx and 23/23 n8n integration tests with stand-ins, alongside my own podcast playback. These are distinct proof surfaces, not new aggregated metrics."
+        "The [Ask AI test](https://workflows.subzerodev.com/workflows#ask-ai-test) shows execution #1, December 24 (5.079 s); [Digest](https://workflows.subzerodev.com/workflows#digest) shows a successful scheduled run December 27 (32.875 s). [Ask AI](https://workflows.subzerodev.com/workflows#ask-ai) and [Approve](https://workflows.subzerodev.com/workflows#approve) show a real submit/wait/callback and human-response path. A [Podcast](https://workflows.subzerodev.com/workflows#podcast) run completed after audio generation and a human wait; the [published feed](https://podcasts.subzerodev.com/blog/feed.xml) is separate output. The public documentation and actual runs do not establish that every worker path, exact-input approval or VPS recovery is qualified."
        ]
       }
      ]
