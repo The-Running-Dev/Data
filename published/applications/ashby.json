@@ -36,7 +36,7 @@
   "evidence": [
     {
       "id": "ev-derivco",
-      "title": "Derivco — delivery platform adoption",
+      "title": "Derivco — Delivery Platform Adoption",
       "access": "public",
       "href": "https://subzerodev.com/consulting/case-studies/derivco/",
       "summary": "Commercial case study: version-controlled delivery framework developed with contributors and adopted across a division.",
@@ -45,7 +45,7 @@
     },
     {
       "id": "ev-cv",
-      "title": "Published professional CV",
+      "title": "Published Professional CV",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/cvData.json",
       "summary": "Professional history: staff-level delivery ownership at Derivco, VistaPrint, Inventive, Contec, MXToolbox, Revionics and Symphony Video; AWS/Azure, SQL and application development.",
@@ -54,7 +54,7 @@
     },
     {
       "id": "ev-netassure",
-      "title": "NetAssure commercial architecture",
+      "title": "NetAssure Commercial Architecture",
       "access": "public",
       "href": "https://subzerodev.com/consulting/case-studies/netassure/",
       "summary": "Network assurance: monitoring, device data, support cases, notifications, an Angular/TypeScript client, Node/Express API with MariaDB and AWS services.",
@@ -63,7 +63,7 @@
     },
     {
       "id": "ev-netassure-code",
-      "title": "NetAssure API source",
+      "title": "NetAssure API Source",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/web-client/server",
       "summary": "Historical TypeScript/Express API, TypeORM with relational storage, API documentation, test and build scripts.",
@@ -72,7 +72,7 @@
     },
     {
       "id": "ev-netassure-notification",
-      "title": "NetAssure AWS notification service",
+      "title": "NetAssure AWS Notification Service",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/NotificationService",
       "summary": "Separately packaged AWS Lambda/SNS notification service.",
@@ -81,7 +81,7 @@
     },
     {
       "id": "ev-github",
-      "title": "Declarative GitHub governance",
+      "title": "Declarative GitHub Governance",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.GitHub",
       "summary": "OpenTofu repository standard, rulesets, per-repo differences, guarded plan/apply and one-command project scaffolding.",
@@ -90,7 +90,7 @@
     },
     {
       "id": "ev-templates",
-      "title": "Reusable GitHub Actions templates",
+      "title": "Reusable GitHub Actions Templates",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/GitHub-ActionTemplates",
       "summary": "Shared build, testing, versioning, packaging and container workflows with policy checking and pinned callers.",
@@ -99,7 +99,7 @@
     },
     {
       "id": "ev-ci-adoption",
-      "title": "October 5 delivery adoption report",
+      "title": "October 5 Delivery Adoption Report",
       "access": "public",
       "href": "https://blog.subzerodev.com/state-of-dev-2026-10-05/",
       "summary": "Sixteen repositories adopted callable common workflows in one reported week.",
@@ -108,7 +108,7 @@
     },
     {
       "id": "ev-runners",
-      "title": "Shared execution infrastructure",
+      "title": "Shared Execution Infrastructure",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Runners",
       "summary": "Windows/Linux runner lifecycle, reproducible tool setup, per-host configuration and operational documentation.",
@@ -117,7 +117,7 @@
     },
     {
       "id": "ev-runner-adoption",
-      "title": "November 23 operations report",
+      "title": "November 23 Operations Report",
       "access": "public",
       "href": "https://blog.subzerodev.com/state-of-dev-2026-11-23/",
       "summary": "Runner host acceptance and six consumers joining shared execution pool in the reported week.",
@@ -126,7 +126,7 @@
     },
     {
       "id": "ev-gitservice",
-      "title": "GitService — controlled repository access",
+      "title": "GitService — Controlled Repository Access",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.GitService",
       "summary": "Capability intersection, per-repository and writable-path grants, revocation and operation audit.",
@@ -135,7 +135,7 @@
     },
     {
       "id": "ev-platform",
-      "title": "Reusable application hosting and identity",
+      "title": "Reusable Application Hosting and Identity",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform",
       "summary": "Shared hosting, authorization, tenancy, storage, notifications, events and observability conventions.",
@@ -144,7 +144,7 @@
     },
     {
       "id": "ev-automation",
-      "title": "Independent operational acceptance",
+      "title": "Independent Operational Acceptance",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Automation",
       "summary": "Reusable disposable Hyper-V install, launch, recovery and uninstall scenarios with logs and verdicts.",
@@ -153,7 +153,7 @@
     },
     {
       "id": "ev-watchdog",
-      "title": "Docker health and recovery service",
+      "title": "Docker Health and Recovery Service",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog",
       "summary": "Node/NestJS and React service monitors container health, repairs unhealthy containers, integrates Uptime Kuma and notifications.",
@@ -162,7 +162,7 @@
     },
     {
       "id": "ev-benchmark",
-      "title": "GameEngine recorded session benchmark",
+      "title": "GameEngine Recorded Session Benchmark",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.GameEngine/blob/75689f5d6694ceac61870ac6d63f358f078c08d8/src/engine/benchmarks/results/README.md",
       "summary": "Reproducible same-source benchmark and raw results expose persistence write amplification: 1,024-action session, 116,188,074 bytes written by the reference adapter.",
@@ -171,7 +171,7 @@
     },
     {
       "id": "ev-agentkit",
-      "title": "AgentKit delivery workflow",
+      "title": "AgentKit Delivery Workflow",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit",
       "summary": "Written briefs, architecture, behavioral contracts, scoped work, independent review, test evidence and exact-head merge checks.",
@@ -180,7 +180,7 @@
     },
     {
       "id": "ev-telemetry",
-      "title": "August 24 engineering telemetry",
+      "title": "August 24 Engineering Telemetry",
       "access": "public",
       "href": "https://blog.subzerodev.com/state-of-dev-2026-08-24/",
       "summary": "324 primary sessions, including 219 housekeeping-only sessions, in a dated report; prompted automation of repeatable tasks.",
@@ -189,7 +189,7 @@
     },
     {
       "id": "ev-memory",
-      "title": "MemoryKit retrieval qualification",
+      "title": "MemoryKit Retrieval Qualification",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md",
       "summary": "Final selector passed 58/58 retrieval cases but cold p95 was 37.8 seconds against a 10-second readiness gate.",
@@ -198,7 +198,7 @@
     },
     {
       "id": "ev-composition",
-      "title": "Compositional architecture philosophy",
+      "title": "Compositional Architecture Philosophy",
       "access": "public",
       "href": "https://blog.subzerodev.com/ai-assisted-engineering-workflow/",
       "summary": "Public engineering method: written specification, implementation and operational feedback with independent verification.",
@@ -207,7 +207,7 @@
     },
     {
       "id": "ev-ensemble",
-      "title": "Ensemble Video — product and deployment history",
+      "title": "Ensemble Video — Product and Deployment History",
       "access": "public",
       "href": "https://subzerodev.com/consulting/case-studies/ensemble-video/",
       "summary": "Commercial software engineering leadership and automated installation and upgrades; reported reduction from about six hours to about 30 minutes.",
@@ -216,7 +216,7 @@
     },
     {
       "id": "ev-ashby-ai",
-      "title": "Ashby's published AI engineering approach",
+      "title": "Ashby's Published AI Engineering Approach",
       "access": "public",
       "href": "https://www.ashbyhq.com/blog/engineering/ai-ashby-engineering-and-the-future",
       "summary": "Ashby describes engineer accountability, shared abstractions, written collaboration, reusable AI skills and review tooling.",
@@ -225,7 +225,7 @@
     },
     {
       "id": "ev-adventures-retries",
-      "title": "Adventures — external GitHub GraphQL transport",
+      "title": "Adventures — External GitHub GraphQL Transport",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/server/src/discussions/github.ts",
       "summary": "Bounded transport retries for retryable reads; createDiscussion is never retried because GraphQL offers no idempotency key and a lost response could duplicate the post.",
@@ -234,7 +234,7 @@
     },
     {
       "id": "ev-adventures-offline",
-      "title": "Adventures — offline synchronization and acceptance",
+      "title": "Adventures — Offline Synchronization and Acceptance",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/docs/offline-play.md",
       "summary": "Idempotency keys bound to exact request, atomic receipts, locks and replay; test scenarios exercise recovery from a lost server response.",
@@ -243,7 +243,7 @@
     },
     {
       "id": "ev-adventures-e2e",
-      "title": "Adventures — real-browser offline acceptance harness",
+      "title": "Adventures — Real-Browser Offline Acceptance Harness",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/scripts/test-offline.mjs",
       "summary": "Checks browser offline play through restart, pinned runtime identity through update, lost-response retry, single receipt and expected authoritative state.",
@@ -252,7 +252,7 @@
     },
     {
       "id": "ev-derivco-onboarding",
-      "title": "Early Derivco automation proof",
+      "title": "Early Derivco Automation Proof",
       "access": "public",
       "href": "https://blog.subzerodev.com/three-cats-nine-stages-and-a-probation-period/",
       "summary": "Historical onboarding pipeline case: building, testing, containerization, ARM provisioning and Kubernetes deployment.",
@@ -261,7 +261,7 @@
     },
     {
       "id": "ev-vista-scale",
-      "title": "Cimpress FY2023 annual report — Vista commercial scale",
+      "title": "Cimpress FY2023 Annual Report — Vista Commercial Scale",
       "access": "public",
       "href": "https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm",
       "summary": "During the candidate’s VistaPrint tenure, the FY2023 annual report disclosed that the Vista business served more than 11 million small businesses annually. VistaPrint-branded e-commerce websites were a core part of that segment.",
@@ -270,7 +270,7 @@
     },
     {
       "id": "ev-mxtoolbox-scale",
-      "title": "MxToolbox — commercial diagnostics and monitoring scale",
+      "title": "MxToolbox — Commercial Diagnostics and Monitoring Scale",
       "access": "public",
       "href": "https://mxtoolbox.com/aboutus.aspx",
       "summary": "MxToolbox describes serving millions of technology professionals; its current site reports more than 55 million lookups monthly. The candidate reports working on the commercial flagship product during its earlier high-volume operation (2014–2016).",
@@ -279,7 +279,7 @@
     },
     {
       "id": "ev-catalogue",
-      "title": "Published portfolio catalogue",
+      "title": "Published Portfolio Catalogue",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/projects.json",
       "summary": "Commercial and independent projects, including Contec BI, production Repairs and Manual Tests, Code Generator, AliaSQL and the distributed video patent.",
@@ -288,7 +288,7 @@
     },
     {
       "id": "ev-revionics",
-      "title": "Revionics – 2014 retail pricing context",
+      "title": "Revionics – 2014 Retail Pricing Context",
       "access": "public",
       "href": "https://cdn2.hubspot.net/hubfs/160569/Library/market_guide_for_unified_pricing.pdf#page=14",
       "summary": "Gartner’s November 2014 market guide describes Revionics’ retail price, promotion and markdown optimization: store/SKU models and more than 100 reported multichannel implementations, with SaaS and cloud delivery.",
@@ -297,7 +297,7 @@
     },
     {
       "id": "ev-contec-bi",
-      "title": "Contec – commercial BI repository",
+      "title": "Contec – Commercial BI Repository",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/Contec-BusinessIntelligence/blob/ef77d9575d8167f02f424a5e635d95acfc3e7e90/Contec.Data/Repositories/BIReportsRepository.cs",
       "summary": "Historical source includes BI report and site associations, parameterized SQL/Dapper operations and report metadata; portfolio records a six-month BI tool evaluation and PowerBI interface.",
@@ -306,7 +306,7 @@
     },
     {
       "id": "ev-contec-repairs",
-      "title": "Contec – production equipment applications",
+      "title": "Contec – Production Equipment Applications",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/Contec-Repairs/tree/3002637598802121032738ee93e531d8f36ce408",
       "summary": "Archived Angular repairs application; candidate portfolio also records Manual Tests as a production equipment-testing application.",
@@ -315,7 +315,7 @@
     },
     {
       "id": "ev-code-generator",
-      "title": "Database-schema-driven code generator",
+      "title": "Database-Schema-Driven Code Generator",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/Tools-CodeGenerator/tree/608de9b1fc7679b4801f11a8ad885fb02ef8745e",
       "summary": "Razor templates produce model, interface and repository classes from MySQL metadata. Includes generator and formatter tests. The portfolio associates its purpose with standardizing a Dapper repository pattern within a team.",
@@ -324,7 +324,7 @@
     },
     {
       "id": "ev-aliasql",
-      "title": "AliaSQL database deployment contribution",
+      "title": "AliaSQL Database Deployment Contribution",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/Database-AliaSQL/tree/b2a1fbb6c9b040600855200a1e85f80d220a6375",
       "summary": "Public database deployment/versioning tool; portfolio records an open-source contribution.",
@@ -333,7 +333,7 @@
     },
     {
       "id": "ev-patent",
-      "title": "US9262545B2 – distributed video content management and sharing",
+      "title": "US9262545B2 – Distributed Video Content Management and Sharing",
       "access": "public",
       "href": "https://patents.google.com/patent/US9262545B2/en",
       "summary": "Named co-inventor on the patent granted in 2016, arising from earlier video content management work.",
@@ -342,7 +342,7 @@
     },
     {
       "id": "ev-platform-outbox",
-      "title": "Platform – durable event dispatch",
+      "title": "Platform – Durable Event Dispatch",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs",
       "summary": "Source implements migration gating, a bounded tick budget, transactional inbox duplicate suppression, deferred dispatch and capped retry backoff with poison handling.",
@@ -351,7 +351,7 @@
     },
     {
       "id": "ev-platform-outbox-tests",
-      "title": "Platform – outbox regression cases",
+      "title": "Platform – Outbox Regression Cases",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/tests/SubZeroDev.Platform.Tests/OutboxDispatchTests.cs",
       "summary": "Regression tests in the same pinned revision cover dispatch behavior and failure conditions.",
@@ -360,7 +360,7 @@
     },
     {
       "id": "ev-platform-observability",
-      "title": "Platform – shared observability and readiness",
+      "title": "Platform – Shared Observability and Readiness",
       "access": "public",
       "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md",
       "summary": "Documents OpenTelemetry traces/metrics, bounded structured logging with redaction, liveness versus readiness, and trace propagation across the outbox boundary.",
@@ -639,7 +639,7 @@
   "metrics": [
     {
       "id": "metric-projects",
-      "label": "Projects in Derivco delivery scope",
+      "label": "Projects in Derivco Delivery Scope",
       "value": "~430",
       "scope": "Historical division-wide delivery standardization, with contributors; historical scope reconfirmed from the candidate's published record at review",
       "asOf": "2026-12-27",
@@ -650,7 +650,7 @@
     },
     {
       "id": "metric-teams",
-      "label": "Engineering teams",
+      "label": "Engineering Teams",
       "value": "8",
       "scope": "Historical Derivco division; historical scope reconfirmed from the candidate's published record at review",
       "asOf": "2026-12-27",
@@ -672,7 +672,7 @@
     },
     {
       "id": "metric-ci",
-      "label": "Repositories adopting common CI",
+      "label": "Repositories Adopting Common CI",
       "value": "16",
       "scope": "Reported Oct 5 week, own project estate",
       "asOf": "2026-10-05",
@@ -682,7 +682,7 @@
     },
     {
       "id": "metric-runner",
-      "label": "Runner pool consumers joined",
+      "label": "Runner Pool Consumers Joined",
       "value": "6",
       "scope": "Reported Nov 23 week, own project estate",
       "asOf": "2026-11-23",
@@ -692,7 +692,7 @@
     },
     {
       "id": "metric-write",
-      "label": "Reference-adapter writes",
+      "label": "Reference-Adapter Writes",
       "value": "~110.8 MiB",
       "scope": "1,024-action world-graph benchmark, in-memory adapter",
       "asOf": "2026-12-01",
@@ -702,7 +702,7 @@
     },
     {
       "id": "metric-housekeeping",
-      "label": "Housekeeping-only agent sessions",
+      "label": "Housekeeping-Only Agent Sessions",
       "value": "219 / 324",
       "scope": "One reported week of personal engineering telemetry",
       "asOf": "2026-08-24",
@@ -713,7 +713,7 @@
     {
       "id": "metric-vista-customers",
       "value": ">11 million",
-      "label": "Vista small businesses served annually",
+      "label": "Vista Small Businesses Served Annually",
       "scope": "Cimpress FY2023 annual report; segment-wide scale during VistaPrint tenure, not individual payment-service traffic",
       "asOf": "2023-06-30",
       "evidence": [
@@ -722,7 +722,7 @@
     },
     {
       "id": "metric-ensemble-install",
-      "label": "Installation time after automation",
+      "label": "Installation Time After Automation",
       "value": "~30 min",
       "scope": "Historical commercial deployment improvement, from about six hours to about 30 minutes per installation, reported in the Ensemble case study",
       "asOf": "2026-12-27",
@@ -735,52 +735,52 @@
   "requirements": [
     {
       "id": "req-paved-road",
-      "group": "Platform ownership",
+      "group": "Platform Ownership",
       "text": "Create shared developer infrastructure that improves how engineers build and deploy."
     },
     {
       "id": "req-autonomy",
-      "group": "Platform ownership",
+      "group": "Platform Ownership",
       "text": "Own problem definition, design, code, deployment and outcomes independently."
     },
     {
       "id": "req-code",
-      "group": "Platform ownership",
+      "group": "Platform Ownership",
       "text": "Write and review application code, not just administer infrastructure."
     },
     {
       "id": "req-scale",
-      "group": "Reliability and scale",
+      "group": "Reliability and Scale",
       "text": "Have operated infrastructure through later-stage growth, millions of data points and meaningful customer impact."
     },
     {
       "id": "req-data",
-      "group": "Reliability and scale",
+      "group": "Reliability and Scale",
       "text": "Optimize complex SQL and data models; contribute to DSL-to-SQL compiler tooling."
     },
     {
       "id": "req-security",
-      "group": "Reliability and scale",
+      "group": "Reliability and Scale",
       "text": "Automate security and customer-data privacy guardrails."
     },
     {
       "id": "req-releases",
-      "group": "Reliability and scale",
+      "group": "Reliability and Scale",
       "text": "Enable fast, low-risk releases using gradual rollout, canaries and feature flags."
     },
     {
       "id": "req-slos",
-      "group": "Reliability and scale",
+      "group": "Reliability and Scale",
       "text": "Define business-aligned SLIs/SLOs and use observability to investigate incidents."
     },
     {
       "id": "req-resilience",
-      "group": "Reliability and scale",
+      "group": "Reliability and Scale",
       "text": "Make calls to external systems resilient using retries and circuit breakers."
     },
     {
       "id": "req-events",
-      "group": "Reliability and scale",
+      "group": "Reliability and Scale",
       "text": "Build event-driven infrastructure and data-warehouse foundations."
     },
     {
@@ -790,17 +790,17 @@
     },
     {
       "id": "req-collaboration",
-      "group": "Engineering culture",
+      "group": "Engineering Culture",
       "text": "Work asynchronously, communicate in writing and enable product engineers rather than prescribing every decision."
     },
     {
       "id": "req-judgment",
-      "group": "Engineering culture",
+      "group": "Engineering Culture",
       "text": "Diagnose difficult issues, manage risk and choose practical simplicity over unnecessary complexity."
     },
     {
       "id": "req-ai",
-      "group": "Engineering culture",
+      "group": "Engineering Culture",
       "text": "Contribute to shared AI-enabled engineering tooling and remain accountable for quality."
     }
   ],
@@ -991,7 +991,7 @@
   "sections": [
     {
       "id": "full-opening",
-      "title": "Why we should work together",
+      "title": "Why We Should Work Together",
       "blocks": [
         {
           "id": "full-intro",
@@ -1006,7 +1006,7 @@
     },
     {
       "id": "full-derivco",
-      "title": "1. A developer platform that other engineers actually adopted",
+      "title": "1. A Developer Platform That Other Engineers Actually Adopted",
       "blocks": [
         {
           "id": "full-derivco-story",
@@ -1038,7 +1038,7 @@
     },
     {
       "id": "full-customer",
-      "title": "2. Commercial products, data and operations",
+      "title": "2. Commercial Products, Data and Operations",
       "blocks": [
         {
           "id": "full-customer-text",
@@ -1081,7 +1081,7 @@
     },
     {
       "id": "full-modern",
-      "title": "3. The current platform: standards without uniformity",
+      "title": "3. The Current Platform: Standards Without Uniformity",
       "blocks": [
         {
           "id": "full-modern-text",
@@ -1096,7 +1096,7 @@
         {
           "id": "full-platform-diagram",
           "kind": "diagram",
-          "caption": "A reusable delivery path — current SubZeroDev design, not an Ashby architecture proposal",
+          "caption": "A Reusable Delivery Path — Current SubZeroDev Design, Not an Ashby Architecture Proposal",
           "source": "flowchart TD\n    Gov[\"Repository governance\"] --> Repo[\"Product repository\"]\n    Repo --> CI[\"Reusable CI workflows\"]\n    CI --> Runner[\"Windows or Linux execution\"]\n    CI --> Verify[\"Tests and artifact evidence\"]\n    Verify --> Gate[\"Exact-revision release decision\"]\n    Gate --> Consumer[\"Independent product delivery\"]"
         },
         {
@@ -1122,7 +1122,7 @@
     },
     {
       "id": "full-reliability",
-      "title": "4. Reliability and performance: measure the actual behavior",
+      "title": "4. Reliability and Performance: Measure the Actual Behavior",
       "blocks": [
         {
           "id": "full-reliability-text",
@@ -1157,7 +1157,7 @@
     },
     {
       "id": "full-security",
-      "title": "5. Make the safe path practical",
+      "title": "5. Make the Safe Path Practical",
       "blocks": [
         {
           "id": "full-security-text",
@@ -1180,7 +1180,7 @@
     },
     {
       "id": "full-culture",
-      "title": "6. Engineering judgment, autonomy and AI",
+      "title": "6. Engineering Judgment, Autonomy and AI",
       "blocks": [
         {
           "id": "full-culture-text",
@@ -1212,7 +1212,7 @@
     },
     {
       "id": "full-alignment",
-      "title": "7. Your requirements against my evidence",
+      "title": "7. Your Requirements Against My Evidence",
       "blocks": [
         {
           "id": "full-alignment-note",
@@ -1245,7 +1245,7 @@
     },
     {
       "id": "full-collaboration",
-      "title": "8. What we could explore together",
+      "title": "8. What We Could Explore Together",
       "blocks": [
         {
           "id": "full-next-text",
@@ -1265,7 +1265,7 @@
       "sections": [
         {
           "id": "overview-opening",
-          "title": "A shared engineering problem",
+          "title": "A Shared Engineering Problem",
           "blocks": [
             {
               "id": "overview-intro",
@@ -1278,9 +1278,9 @@
               "id": "overview-proofs",
               "kind": "list",
               "items": [
-                "**Shared infrastructure:** [Derivco](https://subzerodev.com/consulting/case-studies/derivco/) — delivery standardization across about 430 projects, eight teams and 60 engineers.",
-                "**Commercial products at scale:** VistaPrint payments (11M+ small businesses annually, FY2023), MXToolbox diagnostics, Revionics retail pricing and NetAssure network assurance.",
-                "**Hands-on platform design:** [Reusable CI](https://github.com/The-Running-Dev/GitHub-ActionTemplates), [durable events](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs), [security](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md) and [measured performance](https://github.com/The-Running-Dev/SubZeroDev.GameEngine/blob/75689f5d6694ceac61870ac6d63f358f078c08d8/src/engine/benchmarks/results/README.md)."
+                "**Shared Infrastructure:** [Derivco](https://subzerodev.com/consulting/case-studies/derivco/) — delivery standardization across about 430 projects, eight teams and 60 engineers.",
+                "**Commercial Products at Scale:** VistaPrint payments (11M+ small businesses annually, FY2023), MXToolbox diagnostics, Revionics retail pricing and NetAssure network assurance.",
+                "**Hands-On Platform Design:** [Reusable CI](https://github.com/The-Running-Dev/GitHub-ActionTemplates), [durable events](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs), [security](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md) and [measured performance](https://github.com/The-Running-Dev/SubZeroDev.GameEngine/blob/75689f5d6694ceac61870ac6d63f358f078c08d8/src/engine/benchmarks/results/README.md)."
               ]
             },
             {
@@ -1299,7 +1299,7 @@
       "sections": [
         {
           "id": "mid-intro",
-          "title": "The engineering problem we have in common",
+          "title": "The Engineering Problem We Have in Common",
           "blocks": [
             {
               "id": "mid-intro-text",
@@ -1312,7 +1312,7 @@
         },
         {
           "id": "mid-derivco",
-          "title": "From one team's problem to shared infrastructure",
+          "title": "From One Team's Problem to Shared Infrastructure",
           "blocks": [
             {
               "id": "mid-derivco-text",
@@ -1326,7 +1326,7 @@
         },
         {
           "id": "mid-products",
-          "title": "Software engineering and the systems behind it",
+          "title": "Software Engineering and the Systems Behind It",
           "blocks": [
             {
               "id": "mid-products-text",
@@ -1343,7 +1343,7 @@
         },
         {
           "id": "mid-platform",
-          "title": "Making good engineering the easier default",
+          "title": "Making Good Engineering the Easier Default",
           "blocks": [
             {
               "id": "mid-platform-text",
@@ -1358,7 +1358,7 @@
         },
         {
           "id": "mid-measure",
-          "title": "The engineering judgment matters",
+          "title": "The Engineering Judgment Matters",
           "blocks": [
             {
               "id": "mid-measure-text",
@@ -1373,7 +1373,7 @@
         },
         {
           "id": "mid-ai",
-          "title": "AI, without surrendering accountability",
+          "title": "AI, Without Surrendering Accountability",
           "blocks": [
             {
               "id": "mid-ai-text",
@@ -1387,7 +1387,7 @@
         },
         {
           "id": "mid-next",
-          "title": "What I would bring — and what I would learn",
+          "title": "What I Would Bring — And What I Would Learn",
           "blocks": [
             {
               "id": "mid-next-text",

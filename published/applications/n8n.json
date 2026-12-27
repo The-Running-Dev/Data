@@ -24,7 +24,7 @@
  "evidence": [
   {
    "id": "podcast-output",
-   "title": "Journal podcast feed",
+   "title": "Journal Podcast Feed",
    "access": "public",
    "href": "https://podcasts.subzerodev.com/blog/feed.xml",
    "summary": "Published podcast output from my running n8n workflow with human review.",
@@ -33,7 +33,7 @@
   },
   {
    "id": "derivco-adoption",
-   "title": "Derivco developer-platform case study",
+   "title": "Derivco Developer-Platform Case Study",
    "access": "public",
    "href": "https://subzerodev.com/consulting/case-studies/derivco/",
    "summary": "Shared delivery tooling adopted across eight teams, approximately 60 engineers and 430 projects.",
@@ -42,7 +42,7 @@
   },
   {
    "id": "memorykit-qualification",
-   "title": "MemoryKit semantic recall qualification",
+   "title": "MemoryKit Semantic Recall Qualification",
    "access": "public",
    "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md",
    "summary": "Updated Codex selector passed 58/58 retrieval cases. Cold p95 was 37.8 seconds against a 10-second readiness threshold.",
@@ -51,7 +51,7 @@
   },
   {
    "id": "workflows-executions",
-   "title": "n8n workflows and recorded executions",
+   "title": "n8n Workflows and Recorded Executions",
    "access": "public",
    "href": "https://workflows.subzerodev.com/workflows",
    "summary": "Fourteen workflow definitions, 13 marked Published, and 597 production executions in the December 27 dashboard snapshot; 13 individual workflows have at least one successful saved execution shown, including the manual test.",
@@ -126,7 +126,7 @@
     {
      "id": "f-8",
      "kind": "table",
-     "caption": "December 23 GitHub audit",
+     "caption": "December 23 GitHub Audit",
      "columns": [
       "Metric",
       "Value",
@@ -208,21 +208,21 @@
     {
      "id": "f-11",
      "kind": "diagram",
-     "caption": "Repository composition",
-     "source": "pie showData\n    title Audited repositories\n    \"Public repositories\" : 47\n    \"Private repositories\" : 17",
+     "caption": "Repository Composition",
+     "source": "pie showData\n    title Audited Repositories\n    \"Public repositories\" : 47\n    \"Private repositories\" : 17",
      "heading": "Repository Composition"
     },
     {
      "id": "f-12",
      "kind": "diagram",
-     "caption": "0.1. The scale of the ecosystem",
-     "source": "pie showData\n    title Six-month merged PR composition\n    \"Repositories other than Journal and Notes\" : 4485\n    \"Journal\" : 280\n    \"Notes\" : 49"
+     "caption": "0.1. The Scale of the Ecosystem",
+     "source": "pie showData\n    title Six-Month Merged PR Composition\n    \"Repositories other than Journal and Notes\" : 4485\n    \"Journal\" : 280\n    \"Notes\" : 49"
     },
     {
      "id": "f-13",
      "kind": "diagram",
-     "caption": "Engineering infrastructure and repository coverage",
-     "source": "xychart-beta\n    title \"Engineering infrastructure and repository coverage\"\n    x-axis [\"Merged PR activity\", \"CI definitions\", \"Governance definitions\", \"Design document sets\", \"Test-related files\"]\n    y-axis \"Repositories\" 0 --> 64\n    bar [51, 45, 56, 32, 39]",
+     "caption": "Engineering Infrastructure and Repository Coverage",
+     "source": "xychart-beta\n    title \"Engineering Infrastructure and Repository Coverage\"\n    x-axis [\"Merged PR activity\", \"CI definitions\", \"Governance definitions\", \"Design document sets\", \"Test-related files\"]\n    y-axis \"Repositories\" 0 --> 64\n    bar [51, 45, 56, 32, 39]",
      "heading": "Repository Breadth"
     },
     {
@@ -235,7 +235,7 @@
     {
      "id": "f-15",
      "kind": "table",
-     "caption": "Repository categories",
+     "caption": "Repository Categories",
      "columns": [
       "Category",
       "Repositories",
@@ -283,8 +283,8 @@
     {
      "id": "f-16",
      "kind": "diagram",
-     "caption": "Repository categories — merged PR activity",
-     "source": "xychart-beta\n    title \"Repository categories — merged PR activity\"\n    x-axis [\"Agentic platform\", \"Delivery\", \"Shared platform\", \"Products\", \"Web and data\", \"Release and probes\"]\n    y-axis \"Merged PRs\" 0 --> 1750\n    bar [1647, 618, 639, 1550, 359, 1]"
+     "caption": "Repository Categories — Merged PR Activity",
+     "source": "xychart-beta\n    title \"Repository Categories — Merged PR Activity\"\n    x-axis [\"Agentic platform\", \"Delivery\", \"Shared platform\", \"Products\", \"Web and data\", \"Release and probes\"]\n    y-axis \"Merged PRs\" 0 --> 1750\n    bar [1647, 618, 639, 1550, 359, 1]"
     },
     {
      "id": "f-17",
@@ -303,8 +303,8 @@
     {
      "id": "f-19",
      "kind": "diagram",
-     "caption": "Selected higher-activity repositories",
-     "source": "xychart-beta\n    title \"Selected higher-activity repositories\"\n    x-axis [\"GameEngine\", \"AgentKit\", \"Platform\", \"SkyNetHR\", \"Journal\", \"GitService\", \"HotCorners\", \"Dashboard\", \"Adventures\", \"SubZeroDev.com\", \"Licensing\", \"WinGet\"]\n    y-axis \"Merged PRs\" 0 --> 650\n    bar [618, 447, 392, 329, 280, 233, 179, 150, 148, 131, 128, 120]",
+     "caption": "Selected Higher-Activity Repositories",
+     "source": "xychart-beta\n    title \"Selected Higher-Activity Repositories\"\n    x-axis [\"GameEngine\", \"AgentKit\", \"Platform\", \"SkyNetHR\", \"Journal\", \"GitService\", \"HotCorners\", \"Dashboard\", \"Adventures\", \"SubZeroDev.com\", \"Licensing\", \"WinGet\"]\n    y-axis \"Merged PRs\" 0 --> 650\n    bar [618, 447, 392, 329, 280, 233, 179, 150, 148, 131, 128, 120]",
      "heading": "Project-Level Activity"
     },
     {
@@ -435,7 +435,7 @@
     {
      "id": "f-34",
      "kind": "diagram",
-     "caption": "1.1. Original December 9 snapshot and December 23 reassessment",
+     "caption": "1.1. Original December 9 Snapshot and December 23 Reassessment",
      "source": "flowchart TD\n    Problem[\"Concrete product requirement\"] --> Implementation[\"Working implementation\"]\n    Implementation --> Reuse[\"Recurring requirement\"]\n    Reuse --> Capability[\"Extract reusable capability\"]\n    Capability --> Contract[\"Define interface, tests and ownership\"]\n    Contract --> Adoption[\"Additional product consumers\"]\n    Adoption --> Feedback[\"Consumer failures and operational evidence\"]\n    Feedback --> Improvement[\"Improve shared capability\"]\n    Improvement --> Adoption"
     },
     {
@@ -458,7 +458,7 @@
      "paragraphs": [
       "I began looking for reusable pieces ten to fifteen years ago, long before today's language models. My experience with opinionated frameworks taught me that getting the first application running quickly is not the same as keeping the tenth application flexible. When later requirements exceed a framework's assumptions, workarounds can become their own maintenance burden. My objective is to compose independently useful capabilities around an application's needs, not shape every application around one framework."
      ],
-     "heading": "Composition over Prescription — The Architectural Choice Behind the Atlas"
+     "heading": "Composition Over Prescription — The Architectural Choice Behind the Atlas"
     },
     {
      "id": "f-38",
@@ -546,17 +546,17 @@
     {
      "id": "f-49",
      "kind": "diagram",
-     "caption": "1.2. Domain A — Game engine, authoring, content and contracts",
+     "caption": "1.2. Domain A — Game Engine, Authoring, Content and Contracts",
      "source": "flowchart TD\n    Studio[\"Studio — campaign authoring\"] -->|\"Engine models and validation\"| Engine[\"GameEngine\"]\n    Studio -->|\"Creates and edits\"| Documents[\"Campaign documents\"]\n\n    Documents -.->|\"Authored content workflow\"| Content[\"Adventures.Content\"]\n    Content -->|\"Published campaign JSON\"| Adventures[\"Adventures\"]\n\n    Adventures -->|\"Embedded engine\"| Engine\n    Adventures -->|\"Vendored service schemas\"| Contract[\"ServiceContract\"]\n\n    Content -->|\"Submodule\"| Engine\n    Content -->|\"Schema validation\"| Contract\n\n    Hosted[\"Platform Game Service\"] -->|\"Vendored engine\"| Engine\n    Hosted -->|\"Vendored schemas\"| Contract\n    Contract -->|\"Schema generation\"| Engine\n\n    Life[\"GameOfLife\"] -->|\"Pinned engine\"| Engine\n    Sun[\"SunTrap\"] -.->|\"Planned integration\"| Engine\n    Engine -.->|\"Adapted campaign provenance\"| Moon[\"HollowMoon desktop\"]"
     },
     {
      "id": "f-50",
      "kind": "table",
-     "caption": "Inspected version evidence",
+     "caption": "Inspected Version Evidence",
      "columns": [
       "Component",
-      "December 9 context",
-      "December 23 inspected source"
+      "December 9 Context",
+      "December 23 Inspected Source"
      ],
      "rows": [
       [
@@ -653,7 +653,7 @@
     {
      "id": "f-57",
      "kind": "diagram",
-     "caption": "1.3. Domain B — Hosted games, state ownership and identity",
+     "caption": "1.3. Domain B — Hosted Games, State Ownership and Identity",
      "source": "flowchart TD\n    Browser[\"Adventures browser\"] --> AdventureEdge[\"Adventures edge\"]\n    AdventureEdge --> AdventureAPI[\"Adventures API\"]\n\n    AdventureAPI -->|\"Member sign-in\"| Identity[\"Keycloak\"]\n    AdventureAPI -->|\"Embedded execution\"| Engine[\"GameEngine\"]\n    AdventureAPI -->|\"Published campaign feed\"| Content[\"Adventures.Content\"]\n    AdventureAPI -->|\"Owned player progress and saves\"| PlayerState[\"Player persistence\"]\n\n    CLI[\"Game API clients\"] --> GameEdge[\"Game API edge\"]\n    GameEdge -->|\"Signed assertion\"| GameService[\"Platform Game Service\"]\n    GameEdge -.->|\"Configured realm-key trust\"| Identity\n\n    GameService -->|\"Embedded engine\"| Engine\n    GameService -->|\"Owned sessions\"| Sessions[\"Session persistence\"]\n\n    Dashboard[\"Dashboard\"] -->|\"Operator sign-in\"| Identity"
     },
     {
@@ -728,7 +728,7 @@
     {
      "id": "f-66",
      "kind": "diagram",
-     "caption": "1.4. Domain C — Desktop applications, shared updates and licensing",
+     "caption": "1.4. Domain C — Desktop Applications, Shared Updates and Licensing",
      "source": "flowchart TD\n    Cleaner[\"Cleaner\"] --> Update[\"Platform.Updater\"]\n    Cleaner --> License[\"Licensing client\"]\n\n    HotCorners[\"HotCorners\"] --> Update\n    HotCorners --> License\n\n    Moon[\"HollowMoon\"] --> Update\n    Moon --> License\n\n    Media[\"Media\"] --> Update\n    Media --> License\n\n    FileManager[\"FileManager\"] --> Update\n    FileManager --> Platform[\"Platform packages\"]\n\n    FileManager -.->|\"Planned provider integration\"| WinGet[\"WinGet library\"]\n\n    License -->|\"Activation and offline verification\"| Authority[\"Licensing authority\"]\n\n    FileManager --> Host[\"Authorized file-operation host\"]\n    Desktop[\"Desktop interface\"] --> Host\n    Browser[\"Browser interface\"] --> Host\n\n    WindowManager[\"WindowManager\"] --> Windows[\"Windows desktop and shell lifecycle\"]"
     },
     {
@@ -801,7 +801,7 @@
     {
      "id": "f-75",
      "kind": "diagram",
-     "caption": "1.5. Domain D — Websites, knowledge flows and reusable UI",
+     "caption": "1.5. Domain D — Websites, Knowledge Flows and Reusable UI",
      "source": "flowchart TD\n    Data[\"Data repository\"] -->|\"Publishes structured JSON\"| Feed[\"Content feeds\"]\n\n    Site[\"SubZeroDev.com\"] -->|\"Consumes pitch deck\"| Feed\n    Portfolio[\"Portfolio website\"] -->|\"CV and project content\"| Feed\n\n    Site --> Landing[\"LandingPage\"]\n    Site --> Loader[\"Data.Json\"]\n    Site --> Masthead[\"Masthead\"]\n\n    Landing --> Loader\n    Portfolio --> Masthead\n\n    Journal[\"Journal\"] -->|\"Pinned documentation image\"| Template[\"Docs-Template\"]\n    Template --> Masthead\n    Template --> Loader\n\n    Dashboard[\"Dashboard\"] --> PortfolioUI[\"Portfolio UI\"]\n    PortfolioUI --> Loader\n\n    Dashboard -->|\"Evidence import\"| Notes[\"Notes\"]\n    Dashboard -->|\"Vendored collector\"| Plugin[\"Plugins.GitHub\"]\n\n    Journal -->|\"Controlled repository integration\"| GitService[\"GitService\"]\n\n    Memory[\"MemoryKit\"] -.->|\"Planned Notes cutover\"| Notes"
     },
     {
@@ -918,7 +918,7 @@
     {
      "id": "f-86",
      "kind": "diagram",
-     "caption": "1.6. Domain E — Build, deployment, governance and operations",
+     "caption": "1.6. Domain E — Build, Deployment, Governance and Operations",
      "source": "flowchart TD\n    Governance[\"GitHub repository governance\"] -->|\"Settings and rulesets\"| Repos[\"Project repositories\"]\n    Governance -->|\"Artifact retention policy\"| CI[\"Application CI\"]\n\n    Repos --> CI\n\n    CI --> Templates[\"GitHub ActionTemplates\"]\n    CI -.->|\"Eligible jobs\"| Runners[\"Self-hosted runners\"]\n    Runners -->|\"Linux build image\"| BuildAgent[\"Docker-BuildAgent\"]\n\n    Deploy[\"Application deployment roots\"] --> Infra[\"Shared OpenTofu modules\"]\n\n    Infra -->|\"Reusable deployment workflows\"| Templates\n    Infra --> Cloudflare[\"Cloudflare tunnel and DNS\"]\n    Infra --> Portainer[\"Portainer stacks\"]\n\n    Uptime[\"Uptime monitoring\"] -->|\"Monitor webhooks\"| Watchdog[\"DockerWatchDog\"]\n    Watchdog -->|\"Health and recovery operations\"| Containers[\"Application containers\"]"
     },
     {
@@ -927,7 +927,7 @@
      "caption": "Figures",
      "columns": [
       "Measure",
-      "Recorded evidence"
+      "Recorded Evidence"
      ],
      "rows": [
       [
@@ -1012,7 +1012,7 @@
     {
      "id": "f-94",
      "kind": "diagram",
-     "caption": "1.7. Domain F — Agentic developer infrastructure",
+     "caption": "1.7. Domain F — Agentic Developer Infrastructure",
      "source": "flowchart TD\n    Workspace[\"Workspace\"] -->|\"Reproducible development environment\"| AgentKit[\"AgentKit\"]\n    Workspace -->|\"Project provisioning\"| GitHub[\"GitHub governance\"]\n    Workspace -->|\"Documentation foundation\"| Docs[\"Docs-Template\"]\n\n    Proof[\"AgentKit execution proof\"] -->|\"Exercises lifecycle\"| AgentKit\n\n    AgentKit -->|\"Browse and select durable context\"| Memory[\"MemoryKit\"]\n    AgentKit -->|\"Bounded implementation attempts\"| Local[\"Local coding models\"]\n\n    Local -->|\"Candidate changes\"| Review[\"Independent review\"]\n    Review -->|\"Accepted result or explicit escalation\"| AgentKit\n\n    SkyNet[\"SkyNetHR\"] -->|\"Coordinates operator sessions\"| Providers[\"Agent provider adapters\"]\n\n    GitService[\"GitService\"] -->|\"Authorized Git operations\"| Repos[\"Declared repositories\"]\n    Journal[\"Journal integration\"] --> GitService\n\n    Collector[\"Plugins.GitHub\"] -->|\"Implements\"| Contract[\"PluginContract\"]\n    PluginKit[\"PluginKit\"] -->|\"Reusable host and author implementation\"| Contract\n\n    Architecture[\"Architecture\"] -.->|\"Planned design\"| Automator[\"Automator\"]\n    Automator -.->|\"Planned plugin protocol\"| Contract"
     },
     {
@@ -1253,7 +1253,7 @@
     {
      "id": "f-122",
      "kind": "diagram",
-     "caption": "1.8. Domain G — Engineering verification and independent acceptance",
+     "caption": "1.8. Domain G — Engineering Verification and Independent Acceptance",
      "source": "flowchart TD\n    Cleaner[\"Cleaner\"] --> Candidate[\"Pinned application candidate\"]\n    FileManager[\"FileManager\"] --> Candidate\n    Moon[\"HollowMoon\"] --> Candidate\n    WindowManager[\"WindowManager\"] --> Candidate\n\n    Candidate --> Scenario[\"Consumer-owned acceptance scenario\"]\n    Scenario --> Workflow[\"Shared Automation workflow\"]\n\n    Independent[\"Automation.Acceptance\"] -->|\"Positive and negative controls\"| Workflow\n\n    Workflow --> Runner[\"Windows Hyper-V runner\"]\n    Runner --> Fixture[\"Disposable Windows VM\"]\n\n    Fixture --> Install[\"Install and launch\"]\n    Fixture --> Upgrade[\"Upgrade and recovery\"]\n    Fixture --> Uninstall[\"Uninstall and restore\"]\n\n    Install --> Evidence[\"Logs, screenshots and recorded verdicts\"]\n    Upgrade --> Evidence\n    Uninstall --> Evidence\n\n    Evidence --> Decision[\"Acceptance and release decision\"]\n\n    Physical[\"Separate physical-machine qualification\"] --> Decision"
     },
     {
@@ -1339,7 +1339,7 @@
     {
      "id": "f-132",
      "kind": "diagram",
-     "caption": "1.9. Domain H — Commercial applications of the engineering ecosystem",
+     "caption": "1.9. Domain H — Commercial Applications of the Engineering Ecosystem",
      "source": "flowchart TD\n    Experience[\"Commercial engineering experience\"] --> Foundations[\"Shared engineering capabilities\"]\n\n    Foundations --> Agents[\"Agentic engineering\"]\n    Foundations --> Delivery[\"Delivery and verification\"]\n    Foundations --> Runtime[\"Shared application components\"]\n\n    Agents --> Products[\"Existing products and initiatives\"]\n    Delivery --> Products\n    Runtime --> Products\n\n    Products --> Desktop[\"Desktop applications\"]\n    Products --> Developer[\"Developer tools\"]\n    Products --> Games[\"Games and interactive applications\"]\n\n    Experience -.->|\"Potential professional engagements\"| Consultancy[\"Engineering consultancy\"]\n    Foundations -.->|\"Reusable delivery capability\"| Consultancy\n\n    Desktop -.->|\"Product opportunity\"| Studio[\"Product studio\"]\n    Developer -.->|\"Product opportunity\"| Studio\n\n    Games --> Engine[\"GodComplex engine\"]\n    Engine --> Authoring[\"Creation tools\"]\n    Engine --> Execution[\"Player and hosted execution\"]\n\n    Authoring -.->|\"Platform opportunity\"| Ecosystem[\"GodComplex creation ecosystem\"]\n    Execution -.->|\"Platform opportunity\"| Ecosystem"
     },
     {
@@ -1374,7 +1374,7 @@
      "id": "f-137",
      "kind": "text",
      "paragraphs": [
-      "**December 26 update:** the [Consulting section](https://subzerodev.com/consulting/) is no longer merely a planned commercial direction; the owner reports it is live, and the deployment read-back has been reported passing after correction. Its eight service categories, four engagement models, three historical commercial case studies and seven independent engineering examples explain the relationship between the engineering ecosystem and potential engagements. This is a published offer, not evidence that the consultancy has booked clients or generated revenue. Historical case studies concern prior commercial employment, not new SubZeroDev engagements. See Section 13.4."
+      "**December 26 Update:** the [Consulting section](https://subzerodev.com/consulting/) is no longer merely a planned commercial direction; the owner reports it is live, and the deployment read-back has been reported passing after correction. Its eight service categories, four engagement models, three historical commercial case studies and seven independent engineering examples explain the relationship between the engineering ecosystem and potential engagements. This is a published offer, not evidence that the consultancy has booked clients or generated revenue. Historical case studies concern prior commercial employment, not new SubZeroDev engagements. See Section 13.4."
      ]
     }
    ]
@@ -1403,7 +1403,7 @@
      "caption": "Figures",
      "columns": [
       "Article",
-      "Relevant capability"
+      "Relevant Capability"
      ],
      "rows": [
       [
@@ -1464,7 +1464,7 @@
     {
      "id": "f-144",
      "kind": "diagram",
-     "caption": "2.2. The actual engineering lifecycle",
+     "caption": "2.2. The Actual Engineering Lifecycle",
      "source": "flowchart TD\n    Explore[\"Explore the actual problem\"] --> Interview[\"Interview and scope\"]\n    Interview --> Brief[\"Brief and non-goals\"]\n    Brief --> Design[\"Architecture and alternatives\"]\n    Design --> Contract[\"Behavioral contract and invariants\"]\n\n    Contract --> RedTeam[\"Independent design review\"]\n    RedTeam --> Decision{\"Material issue?\"}\n\n    Decision -->|\"Yes\"| Design\n    Decision -->|\"No\"| Plan[\"Ordered implementation slices\"]\n\n    Plan --> Assign[\"Choose implementation agent and effort\"]\n    Assign --> Execute[\"Bounded implementation\"]\n\n    Execute --> Test[\"Test actual behavior\"]\n    Test --> PR[\"Pull request and precise evidence\"]\n    PR --> CI[\"Automated gates\"]\n\n    CI --> Review[\"Independent review\"]\n    Review --> Defect{\"Evidenced defect?\"}\n\n    Defect -->|\"Yes\"| Correct[\"Consolidated remediation\"]\n    Correct --> Test\n\n    Defect -->|\"No\"| Release[\"Authorized acceptance or release\"]\n    Release --> Record[\"Verified outcome and next task\"]\n\n    Record --> Extract[\"Extract recurring mechanical operations\"]\n    Extract --> Improve[\"Refine shared engineering infrastructure\"]"
     },
     {
@@ -1497,7 +1497,7 @@
     {
      "id": "f-148",
      "kind": "diagram",
-     "caption": "2.3. The chronological progression",
+     "caption": "2.3. The Chronological Progression",
      "source": "flowchart LR\n    July[\"July — define the methodology\"] --> August[\"August — instrument and diagnose\"]\n    August --> September[\"September — standardize and distribute\"]\n    September --> October[\"October — refine review, context and model policy\"]\n    October --> November[\"November — qualify infrastructure and consumers\"]\n    November --> December[\"December — consolidate the architecture and local implementation experiments\"]"
     },
     {
@@ -1579,8 +1579,8 @@
     {
      "id": "f-155",
      "kind": "diagram",
-     "caption": "August 10 — concentrated token consumption",
-     "source": "xychart-beta\n    title \"August 10 — concentrated token consumption\"\n    x-axis [\"Share of measured sessions\", \"Share of token consumption\"]\n    y-axis \"Percentage\" 0 --> 100\n    bar [8, 37]"
+     "caption": "August 10 — Concentrated Token Consumption",
+     "source": "xychart-beta\n    title \"August 10 — Concentrated Token Consumption\"\n    x-axis [\"Share of measured sessions\", \"Share of token consumption\"]\n    y-axis \"Percentage\" 0 --> 100\n    bar [8, 37]"
     },
     {
      "id": "f-156",
@@ -1607,8 +1607,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Measured quantity",
-      "Recorded result"
+      "Measured Quantity",
+      "Recorded Result"
      ],
      "rows": [
       [
@@ -1685,15 +1685,15 @@
     {
      "id": "f-162",
      "kind": "diagram",
-     "caption": "Context warning distribution",
-     "source": "pie showData\n    title Primary sessions by context-warning classification\n    \"Exceeded the warning threshold\" : 70\n    \"Did not exceed the threshold\" : 254",
+     "caption": "Context Warning Distribution",
+     "source": "pie showData\n    title Primary Sessions by Context-Warning Classification\n    \"Exceeded the warning threshold\" : 70\n    \"Did not exceed the threshold\" : 254",
      "heading": "Context Warning Distribution"
     },
     {
      "id": "f-163",
      "kind": "diagram",
-     "caption": "3.2. August 24 — Estate-wide telemetry",
-     "source": "pie showData\n    title Cache-read distribution\n    \"70 threshold-exceeding sessions\" : 69\n    \"Remaining sessions\" : 31"
+     "caption": "3.2. August 24 — Estate-Wide Telemetry",
+     "source": "pie showData\n    title Cache-Read Distribution\n    \"70 threshold-exceeding sessions\" : 69\n    \"Remaining sessions\" : 31"
     },
     {
      "id": "f-164",
@@ -1701,8 +1701,8 @@
      "caption": "Figures",
      "columns": [
       "Population",
-      "Share of sessions",
-      "Share of cache-read volume"
+      "Share of Sessions",
+      "Share of Cache-Read Volume"
      ],
      "rows": [
       [
@@ -1720,8 +1720,8 @@
     {
      "id": "f-165",
      "kind": "diagram",
-     "caption": "Housekeeping overhead",
-     "source": "pie showData\n    title Primary-session classification\n    \"Housekeeping-only sessions\" : 219\n    \"Other sessions\" : 105",
+     "caption": "Housekeeping Overhead",
+     "source": "pie showData\n    title Primary-Session Classification\n    \"Housekeeping-only sessions\" : 219\n    \"Other sessions\" : 105",
      "heading": "Housekeeping Overhead"
     },
     {
@@ -1734,8 +1734,8 @@
     {
      "id": "f-167",
      "kind": "diagram",
-     "caption": "Repeated cleanup",
-     "source": "pie showData\n    title Recorded cleanup invocations\n    \"Repeat cleanup in already-cleaned sessions\" : 42\n    \"Other cleanup invocations\" : 92",
+     "caption": "Repeated Cleanup",
+     "source": "pie showData\n    title Recorded Cleanup Invocations\n    \"Repeat cleanup in already-cleaned sessions\" : 42\n    \"Other cleanup invocations\" : 92",
      "heading": "Repeated Cleanup"
     },
     {
@@ -1819,7 +1819,7 @@
      "caption": "Figures",
      "columns": [
       "Capability",
-      "Representative implementation"
+      "Representative Implementation"
      ],
      "rows": [
       [
@@ -1913,12 +1913,12 @@
     {
      "id": "f-184",
      "kind": "table",
-     "caption": "Subsequent retrieval evaluations",
+     "caption": "Subsequent Retrieval Evaluations",
      "columns": [
-      "Model/profile",
-      "Initial correct results",
-      "Final correct results",
-      "Total cases"
+      "Model/Profile",
+      "Initial Correct Results",
+      "Final Correct Results",
+      "Total Cases"
      ],
      "rows": [
       [
@@ -1939,18 +1939,18 @@
     {
      "id": "f-185",
      "kind": "diagram",
-     "caption": "MemoryKit retrieval accuracy",
-     "source": "xychart-beta\n    title \"MemoryKit retrieval accuracy\"\n    x-axis [\"Qwen initial\", \"Qwen improved\", \"Codex initial\", \"Codex final\"]\n    y-axis \"Correct results out of 58\" 0 --> 58\n    bar [44, 52, 57, 58]"
+     "caption": "MemoryKit Retrieval Accuracy",
+     "source": "xychart-beta\n    title \"MemoryKit Retrieval Accuracy\"\n    x-axis [\"Qwen initial\", \"Qwen improved\", \"Codex initial\", \"Codex final\"]\n    y-axis \"Correct results out of 58\" 0 --> 58\n    bar [44, 52, 57, 58]"
     },
     {
      "id": "f-186",
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Model/profile",
-      "Initial cold p95",
-      "Final cold p95",
-      "Required threshold"
+      "Model/Profile",
+      "Initial Cold p95",
+      "Final Cold p95",
+      "Required Threshold"
      ],
      "rows": [
       [
@@ -1970,8 +1970,8 @@
     {
      "id": "f-187",
      "kind": "diagram",
-     "caption": "MemoryKit p95 cold retrieval latency",
-     "source": "xychart-beta\n    title \"MemoryKit p95 cold retrieval latency\"\n    x-axis [\"Qwen initial\", \"Qwen improved\", \"Codex initial\", \"Codex final\"]\n    y-axis \"Seconds\" 0 --> 125\n    bar [120.1, 29.2, 54.8, 37.8]\n    line [10, 10, 10, 10]"
+     "caption": "MemoryKit p95 Cold Retrieval Latency",
+     "source": "xychart-beta\n    title \"MemoryKit p95 Cold Retrieval Latency\"\n    x-axis [\"Qwen initial\", \"Qwen improved\", \"Codex initial\", \"Codex final\"]\n    y-axis \"Seconds\" 0 --> 125\n    bar [120.1, 29.2, 54.8, 37.8]\n    line [10, 10, 10, 10]"
     },
     {
      "id": "f-188",
@@ -2007,9 +2007,9 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Retrieval mode",
-      "Synthetic targets found",
-      "CLI calls"
+      "Retrieval Mode",
+      "Synthetic Targets Found",
+      "CLI Calls"
      ],
      "rows": [
       [
@@ -2027,14 +2027,14 @@
     {
      "id": "f-193",
      "kind": "diagram",
-     "caption": "Synthetic memory-navigation recall",
-     "source": "xychart-beta\n    title \"Synthetic memory-navigation recall\"\n    x-axis [\"Automatic context\", \"Explicit selection\"]\n    y-axis \"Targets found\" 0 --> 3\n    bar [1, 3]"
+     "caption": "Synthetic Memory-Navigation Recall",
+     "source": "xychart-beta\n    title \"Synthetic Memory-Navigation Recall\"\n    x-axis [\"Automatic context\", \"Explicit selection\"]\n    y-axis \"Targets found\" 0 --> 3\n    bar [1, 3]"
     },
     {
      "id": "f-194",
      "kind": "diagram",
-     "caption": "Synthetic memory-navigation operational cost",
-     "source": "xychart-beta\n    title \"Synthetic memory-navigation operational cost\"\n    x-axis [\"Automatic context\", \"Explicit selection\"]\n    y-axis \"CLI calls\" 0 --> 10\n    bar [2, 10]"
+     "caption": "Synthetic Memory-Navigation Operational Cost",
+     "source": "xychart-beta\n    title \"Synthetic Memory-Navigation Operational Cost\"\n    x-axis [\"Automatic context\", \"Explicit selection\"]\n    y-axis \"CLI calls\" 0 --> 10\n    bar [2, 10]"
     },
     {
      "id": "f-195",
@@ -2092,7 +2092,7 @@
     {
      "id": "f-201",
      "kind": "diagram",
-     "caption": "3.5. Local-model implementation — A real engineering task",
+     "caption": "3.5. Local-Model Implementation — A Real Engineering Task",
      "source": "flowchart LR\n    Defect[\"Actual observed process identity defect\"] --> Task[\"Bounded implementation task\"]\n    Task --> Model[\"Local coding model\"]\n    Model --> Candidate[\"Candidate implementation\"]\n    Candidate --> Regression[\"Regression verification\"]\n    Regression --> Review[\"Independent review\"]\n    Review --> Merge[\"Accepted and merged PR\"]"
     },
     {
@@ -2147,7 +2147,7 @@
     {
      "id": "f-208",
      "kind": "table",
-     "caption": "Qualification evidence",
+     "caption": "Qualification Evidence",
      "columns": [
       "Measure",
       "Result"
@@ -2216,14 +2216,14 @@
     {
      "id": "f-211",
      "kind": "table",
-     "caption": "Simulation latency by accepted-action history",
+     "caption": "Simulation Latency by Accepted-Action History",
      "columns": [
-      "Accepted actions before command",
+      "Accepted Actions Before Command",
       "Samples",
       "Command p50 ms",
       "Command p95 ms",
       "Command p99 ms",
-      "Engine-only p50 ms"
+      "Engine-Only p50 ms"
      ],
      "rows": [
       [
@@ -2272,8 +2272,8 @@
     {
      "id": "f-212",
      "kind": "diagram",
-     "caption": "Simulation command latency as session history grows",
-     "source": "xychart-beta\n    title \"Simulation command latency as session history grows\"\n    x-axis [\"0–99\", \"100–249\", \"250–499\", \"500–999\", \"1000+\"]\n    y-axis \"Milliseconds\" 0 --> 8\n    line [0.54, 0.94, 1.57, 2.87, 3.79]\n    line [1.22, 1.85, 2.90, 4.93, 5.58]\n    line [1.67, 2.38, 3.65, 6.16, 7.06]"
+     "caption": "Simulation Command Latency as Session History Grows",
+     "source": "xychart-beta\n    title \"Simulation Command Latency as Session History Grows\"\n    x-axis [\"0–99\", \"100–249\", \"250–499\", \"500–999\", \"1000+\"]\n    y-axis \"Milliseconds\" 0 --> 8\n    line [0.54, 0.94, 1.57, 2.87, 3.79]\n    line [1.22, 1.85, 2.90, 4.93, 5.58]\n    line [1.67, 2.38, 3.65, 6.16, 7.06]"
     },
     {
      "id": "f-213",
@@ -2299,12 +2299,12 @@
     {
      "id": "f-216",
      "kind": "table",
-     "caption": "Session state and adapter write volume",
+     "caption": "Session State and Adapter Write Volume",
      "columns": [
       "Scenario",
-      "Accepted actions",
-      "Final state size",
-      "Session bytes written"
+      "Accepted Actions",
+      "Final State Size",
+      "Session Bytes Written"
      ],
      "rows": [
       [
@@ -2383,11 +2383,11 @@
     {
      "id": "f-221",
      "kind": "table",
-     "caption": "Map density",
+     "caption": "Map Density",
      "columns": [
-      "Map dimension",
-      "Command p95 ms, history 0–49",
-      "Command p95 ms, history 50+"
+      "Map Dimension",
+      "Command p95 ms, History 0–49",
+      "Command p95 ms, History 50+"
      ],
      "rows": [
       [
@@ -2416,8 +2416,8 @@
     {
      "id": "f-222",
      "kind": "diagram",
-     "caption": "World-graph map-density baseline",
-     "source": "xychart-beta\n    title \"World-graph map-density baseline\"\n    x-axis [\"8x8\", \"16x16\", \"32x32\", \"64x64\"]\n    y-axis \"Command p95 milliseconds\" 0 --> 550\n    line [4.37, 14.57, 100.09, 515.85]\n    line [3.55, 10.09, 56.76, 345.70]"
+     "caption": "World-Graph Map-Density Baseline",
+     "source": "xychart-beta\n    title \"World-Graph Map-Density Baseline\"\n    x-axis [\"8x8\", \"16x16\", \"32x32\", \"64x64\"]\n    y-axis \"Command p95 milliseconds\" 0 --> 550\n    line [4.37, 14.57, 100.09, 515.85]\n    line [3.55, 10.09, 56.76, 345.70]"
     },
     {
      "id": "f-223",
@@ -2436,14 +2436,14 @@
     {
      "id": "f-225",
      "kind": "table",
-     "caption": "Concurrent sessions",
+     "caption": "Concurrent Sessions",
      "columns": [
-      "Concurrent sessions",
+      "Concurrent Sessions",
       "Commands",
       "Command p50 ms",
       "Command p95 ms",
       "Command p99 ms",
-      "Median commands/sec"
+      "Median Commands/Sec"
      ],
      "rows": [
       [
@@ -2484,14 +2484,14 @@
     {
      "id": "f-226",
      "kind": "diagram",
-     "caption": "Concurrent session command latency",
-     "source": "xychart-beta\n    title \"Concurrent session command latency\"\n    x-axis [\"1\", \"4\", \"16\", \"64\"]\n    y-axis \"p95 milliseconds\" 0 --> 2100\n    line [51.50, 122.52, 555.00, 1963.50]"
+     "caption": "Concurrent Session Command Latency",
+     "source": "xychart-beta\n    title \"Concurrent Session Command Latency\"\n    x-axis [\"1\", \"4\", \"16\", \"64\"]\n    y-axis \"p95 milliseconds\" 0 --> 2100\n    line [51.50, 122.52, 555.00, 1963.50]"
     },
     {
      "id": "f-227",
      "kind": "diagram",
-     "caption": "Concurrent session throughput",
-     "source": "xychart-beta\n    title \"Concurrent session throughput\"\n    x-axis [\"1\", \"4\", \"16\", \"64\"]\n    y-axis \"Median commands per second\" 0 --> 300\n    bar [207.5, 275.1, 245.6, 263.2]"
+     "caption": "Concurrent Session Throughput",
+     "source": "xychart-beta\n    title \"Concurrent Session Throughput\"\n    x-axis [\"1\", \"4\", \"16\", \"64\"]\n    y-axis \"Median commands per second\" 0 --> 300\n    bar [207.5, 275.1, 245.6, 263.2]"
     },
     {
      "id": "f-228",
@@ -2510,13 +2510,13 @@
     {
      "id": "f-230",
      "kind": "table",
-     "caption": "Cache experiments",
+     "caption": "Cache Experiments",
      "columns": [
-      "Cache limit",
+      "Cache Limit",
       "Hits",
       "Reloads",
       "Evictions",
-      "Median heap per cached session"
+      "Median Heap per Cached Session"
      ],
      "rows": [
       [
@@ -2546,8 +2546,8 @@
     {
      "id": "f-231",
      "kind": "diagram",
-     "caption": "Cache behavior by configured session limit",
-     "source": "xychart-beta\n    title \"Cache behavior by configured session limit\"\n    x-axis [\"8\", \"16\", \"24\"]\n    y-axis \"Recorded operations\" 0 --> 225\n    line [68, 141, 196]\n    line [188, 115, 60]\n    line [212, 131, 68]"
+     "caption": "Cache Behavior by Configured Session Limit",
+     "source": "xychart-beta\n    title \"Cache Behavior by Configured Session Limit\"\n    x-axis [\"8\", \"16\", \"24\"]\n    y-axis \"Recorded operations\" 0 --> 225\n    line [68, 141, 196]\n    line [188, 115, 60]\n    line [212, 131, 68]"
     },
     {
      "id": "f-232",
@@ -2577,7 +2577,7 @@
      "caption": "Figures",
      "columns": [
       "Scenario",
-      "Matching digest prefix"
+      "Matching Digest Prefix"
      ],
      "rows": [
       [
@@ -2713,8 +2713,8 @@
     {
      "id": "f-245",
      "kind": "diagram",
-     "caption": "WindowManager r45 raw qualification observations",
-     "source": "xychart-beta\n    title \"WindowManager r45 raw qualification observations\"\n    x-axis [\"Pass\", \"Fail\", \"Inconclusive\", \"Skipped\"]\n    y-axis \"Observations\" 0 --> 130\n    bar [123, 0, 6, 6]"
+     "caption": "WindowManager r45 Raw Qualification Observations",
+     "source": "xychart-beta\n    title \"WindowManager r45 Raw Qualification Observations\"\n    x-axis [\"Pass\", \"Fail\", \"Inconclusive\", \"Skipped\"]\n    y-axis \"Observations\" 0 --> 130\n    bar [123, 0, 6, 6]"
     },
     {
      "id": "f-246",
@@ -2763,8 +2763,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Candidate/run",
-      "Significant result"
+      "Candidate/Run",
+      "Significant Result"
      ],
      "rows": [
       [
@@ -2855,7 +2855,7 @@
      "caption": "Figures",
      "columns": [
       "Qualification",
-      "Recorded outcome"
+      "Recorded Outcome"
      ],
      "rows": [
       [
@@ -2996,16 +2996,16 @@
     {
      "id": "f-269",
      "kind": "diagram",
-     "caption": "Recorded weekly merged PR activity",
-     "source": "xychart-beta\n    title \"Recorded weekly merged PR activity\"\n    x-axis [\"Sep 7\", \"Sep 21\", \"Sep 28\", \"Oct 5\", \"Oct 12\", \"Oct 19\", \"Oct 26\", \"Nov 2\", \"Nov 9\", \"Nov 16\", \"Nov 23\", \"Nov 30\"]\n    y-axis \"Merged PRs\" 0 --> 275\n    bar [141, 161, 254, 253, 123, 35, 176, 133, 125, 36, 153, 245]"
+     "caption": "Recorded Weekly Merged PR Activity",
+     "source": "xychart-beta\n    title \"Recorded Weekly Merged PR Activity\"\n    x-axis [\"Sep 7\", \"Sep 21\", \"Sep 28\", \"Oct 5\", \"Oct 12\", \"Oct 19\", \"Oct 26\", \"Nov 2\", \"Nov 9\", \"Nov 16\", \"Nov 23\", \"Nov 30\"]\n    y-axis \"Merged PRs\" 0 --> 275\n    bar [141, 161, 254, 253, 123, 35, 176, 133, 125, 36, 153, 245]"
     },
     {
      "id": "f-270",
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Week beginning",
-      "Reported merged PRs"
+      "Week Beginning",
+      "Reported Merged PRs"
      ],
      "rows": [
       [
@@ -3076,8 +3076,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Report week",
-      "Documented engineering evidence"
+      "Report Week",
+      "Documented Engineering Evidence"
      ],
      "rows": [
       [
@@ -3157,8 +3157,8 @@
     {
      "id": "f-273",
      "kind": "diagram",
-     "caption": "Selected GameEngine reported test-suite snapshots",
-     "source": "xychart-beta\n    title \"Selected GameEngine reported test-suite snapshots\"\n    x-axis [\"Aug 24\", \"Sep 7\", \"Sep 21\", \"Dec 1\"]\n    y-axis \"Tests recorded\" 0 --> 3500\n    bar [1395, 1618, 1705, 3273]",
+     "caption": "Selected GameEngine Reported Test-Suite Snapshots",
+     "source": "xychart-beta\n    title \"Selected GameEngine Reported Test-Suite Snapshots\"\n    x-axis [\"Aug 24\", \"Sep 7\", \"Sep 21\", \"Dec 1\"]\n    y-axis \"Tests recorded\" 0 --> 3500\n    bar [1395, 1618, 1705, 3273]",
      "heading": "Example Test-Suite Snapshots"
     },
     {
@@ -3246,8 +3246,8 @@
     {
      "id": "f-283",
      "kind": "diagram",
-     "caption": "4.4. Shared CI adoption",
-     "source": "pie showData\n    title Shared CI infrastructure adoption — 16 consumers\n    \"Documentation CI\" : 9\n    \"Application/package CI\" : 7"
+     "caption": "4.4. Shared CI Adoption",
+     "source": "pie showData\n    title Shared CI Infrastructure Adoption — 16 Consumers\n    \"Documentation CI\" : 9\n    \"Application/package CI\" : 7"
     },
     {
      "id": "f-284",
@@ -3272,7 +3272,7 @@
     {
      "id": "f-286",
      "kind": "diagram",
-     "caption": "4.5. Review economics",
+     "caption": "4.5. Review Economics",
      "source": "flowchart TD\n    Review[\"One independent review\"] --> Correction[\"One consolidated correction\"]\n    Correction --> ReReview[\"One targeted re-review\"]\n    ReReview --> Check{\"Further review materially needed?\"}\n    Check -->|\"No\"| Deliver[\"Proceed with verified result\"]\n    Check -->|\"Yes\"| Authorization[\"Require explicit renewed authorization\"]"
     },
     {
@@ -3427,8 +3427,8 @@
      "caption": "Figures",
      "columns": [
       "Article",
-      "Failure mode",
-      "Engineering response"
+      "Failure Mode",
+      "Engineering Response"
      ],
      "rows": [
       [
@@ -3481,7 +3481,7 @@
     {
      "id": "f-305",
      "kind": "diagram",
-     "caption": "6.1. Experienced failure modes",
+     "caption": "6.1. Experienced Failure Modes",
      "source": "flowchart LR\n    Failure[\"Observed engineering failure\"] --> Investigate[\"Investigation and evidence\"]\n    Investigate --> Decision[\"Architectural or process decision\"]\n    Decision --> Implement[\"Tooling or workflow correction\"]\n    Implement --> Verify[\"Independent verification\"]\n    Verify --> Learn[\"Documented outcome\"]"
     },
     {
@@ -3514,7 +3514,7 @@
     {
      "id": "f-309",
      "kind": "diagram",
-     "caption": "6.2. Security and controlled capabilities",
+     "caption": "6.2. Security and Controlled Capabilities",
      "source": "flowchart TD\n    Operator[\"Authorized human operator\"] --> Session[\"Agent session\"]\n    Session --> Request[\"Requested operation\"]\n\n    Policy[\"Deployment and task policy\"] --> Check[\"Capability and permission evaluation\"]\n    Request --> Check\n    Grants[\"Repository-scoped grants\"] --> Check\n\n    Check --> Decision{\"Authorized?\"}\n    Decision -->|\"No\"| Refuse[\"Refuse and record\"]\n    Decision -->|\"Yes\"| Execute[\"Bounded operation\"]\n\n    Execute --> Audit[\"Recorded evidence and audit\"]\n    Execute --> Result[\"Result returned to agent\"]\n\n    Sensitive[\"Sensitive operation requiring human judgment\"] --> Approval[\"Explicit approval boundary\"]\n    Approval --> Check"
     },
     {
@@ -3652,7 +3652,7 @@
     {
      "id": "f-324",
      "kind": "diagram",
-     "caption": "7.2. Intentional model selection",
+     "caption": "7.2. Intentional Model Selection",
      "source": "flowchart TD\n    Task[\"Agreed engineering task\"] --> Assess{\"Required reasoning and risk\"}\n\n    Assess -->|\"Consequential design or review\"| Strong[\"High-capability reasoning model\"]\n    Assess -->|\"Bounded implementation\"| Local[\"Suitable local or lower-cost model\"]\n    Assess -->|\"Established mechanical operation\"| Tool[\"Deterministic tool\"]\n\n    Local --> Verify[\"Independent verification\"]\n    Verify --> Result{\"Acceptance satisfied?\"}\n\n    Result -->|\"Yes\"| Deliver[\"Accept outcome\"]\n    Result -->|\"No\"| Escalate[\"Explicit escalation decision\"]\n    Escalate --> Strong\n\n    Strong --> Review[\"Independent verification and human authority\"]\n    Tool --> Evidence[\"Recorded execution evidence\"]"
     },
     {
@@ -3687,8 +3687,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "November 2026 measure",
-      "Recorded value"
+      "November 2026 Measure",
+      "Recorded Value"
      ],
      "rows": [
       [
@@ -3766,7 +3766,7 @@
      "caption": "Figures",
      "columns": [
       "Period",
-      "Commercial and historical experience"
+      "Commercial and Historical Experience"
      ],
      "rows": [
       [
@@ -3824,8 +3824,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Archived evidence",
-      "Recorded count"
+      "Archived Evidence",
+      "Recorded Count"
      ],
      "rows": [
       [
@@ -3853,7 +3853,7 @@
     {
      "id": "f-340",
      "kind": "diagram",
-     "caption": "8.1. NetAssure — Commercial TypeScript and integration architecture",
+     "caption": "8.1. NetAssure — Commercial TypeScript and Integration Architecture",
      "source": "flowchart TD\n    Client[\"Angular client\"] --> API[\"TypeScript / Node / Express API\"]\n    API --> Database[\"MariaDB / TypeORM\"]\n    API --> Monitoring[\"Zabbix and monitoring integrations\"]\n    API --> Salesforce[\"Salesforce integration\"]\n    API --> Notification[\"Notification and telemetry processing\"]\n    Notification --> Lambda[\"Separate packaged AWS Lambda service\"]\n\n    Pipeline[\"TeamCity, Octopus and Serverless tooling\"] --> API\n    Pipeline --> Lambda"
     },
     {
@@ -3911,7 +3911,7 @@
      "caption": "Figures",
      "columns": [
       "Article",
-      "Historical work and evidence"
+      "Historical Work and Evidence"
      ],
      "rows": [
       [
@@ -3993,8 +3993,8 @@
     {
      "id": "f-353",
      "kind": "diagram",
-     "caption": "Historical media installation improvement — reported recollection",
-     "source": "xychart-beta\n    title \"Historical media installation improvement — reported recollection\"\n    x-axis [\"Original installation\", \"Automated installation\"]\n    y-axis \"Minutes\" 0 --> 360\n    bar [360, 30]"
+     "caption": "Historical Media Installation Improvement — Reported Recollection",
+     "source": "xychart-beta\n    title \"Historical Media Installation Improvement — Reported Recollection\"\n    x-axis [\"Original installation\", \"Automated installation\"]\n    y-axis \"Minutes\" 0 --> 360\n    bar [360, 30]"
     },
     {
      "id": "f-354",
@@ -4116,7 +4116,7 @@
     {
      "id": "f-367",
      "kind": "diagram",
-     "caption": "9.2. Expansion through real use",
+     "caption": "9.2. Expansion Through Real Use",
      "source": "flowchart LR\n    Need[\"Actual delivery problem\"] --> Team[\"Initial engineering team\"]\n    Team --> Framework[\"Reusable pipeline templates\"]\n    Framework --> Dogfood[\"Real project consumption\"]\n    Dogfood --> Feedback[\"Engineer feedback\"]\n    Feedback --> Improvement[\"Framework improvements\"]\n    Improvement --> Contributors[\"Additional contributors\"]\n    Contributors --> Division[\"Division-wide delivery standardization\"]\n    Division --> Others[\"Assistance to additional divisions\"]"
     }
    ]
@@ -4130,8 +4130,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Historical snapshot",
-      "Recorded extent"
+      "Historical Snapshot",
+      "Recorded Extent"
      ],
      "rows": [
       [
@@ -4159,16 +4159,16 @@
     {
      "id": "f-369",
      "kind": "diagram",
-     "caption": "Ultimate Pipeline retained framework growth",
-     "source": "xychart-beta\n    title \"Ultimate Pipeline retained framework growth\"\n    x-axis [\"June 2020\", \"March 2022\"]\n    y-axis \"Tracked files\" 0 --> 225\n    bar [9, 217]"
+     "caption": "Ultimate Pipeline Retained Framework Growth",
+     "source": "xychart-beta\n    title \"Ultimate Pipeline Retained Framework Growth\"\n    x-axis [\"June 2020\", \"March 2022\"]\n    y-axis \"Tracked files\" 0 --> 225\n    bar [9, 217]"
     },
     {
      "id": "f-370",
      "kind": "table",
-     "caption": "Organizational scope",
+     "caption": "Organizational Scope",
      "columns": [
       "Measure",
-      "Reported extent"
+      "Reported Extent"
      ],
      "rows": [
       [
@@ -4411,11 +4411,11 @@
     {
      "id": "f-398",
      "kind": "table",
-     "caption": "Six-month audit — public examples and aggregate remainder",
+     "caption": "Six-Month Audit — Public Examples and Aggregate Remainder",
      "columns": [
       "Repository",
       "Merged PRs",
-      "Engineering purpose"
+      "Engineering Purpose"
      ],
      "rows": [
       [
@@ -4476,11 +4476,11 @@
     {
      "id": "f-400",
      "kind": "table",
-     "caption": "Six-month audit — public examples and aggregate remainder",
+     "caption": "Six-Month Audit — Public Examples and Aggregate Remainder",
      "columns": [
       "Repository",
       "Merged PRs",
-      "Engineering purpose"
+      "Engineering Purpose"
      ],
      "rows": [
       [
@@ -4568,11 +4568,11 @@
     {
      "id": "f-403",
      "kind": "table",
-     "caption": "Six-month audit — public examples and aggregate remainder",
+     "caption": "Six-Month Audit — Public Examples and Aggregate Remainder",
      "columns": [
       "Repository",
       "Merged PRs",
-      "Engineering purpose"
+      "Engineering Purpose"
      ],
      "rows": [
       [
@@ -4628,11 +4628,11 @@
     {
      "id": "f-405",
      "kind": "table",
-     "caption": "Six-month audit — public examples and aggregate remainder",
+     "caption": "Six-Month Audit — Public Examples and Aggregate Remainder",
      "columns": [
       "Repository",
       "Merged PRs",
-      "Engineering purpose and status"
+      "Engineering Purpose and Status"
      ],
      "rows": [
       [
@@ -4719,7 +4719,7 @@
     {
      "id": "f-410",
      "kind": "table",
-     "caption": "Six-month audit — public examples and aggregate remainder",
+     "caption": "Six-Month Audit — Public Examples and Aggregate Remainder",
      "columns": [
       "Repository",
       "Merged PRs",
@@ -4774,11 +4774,11 @@
     {
      "id": "f-412",
      "kind": "table",
-     "caption": "Six-month audit — public examples and aggregate remainder",
+     "caption": "Six-Month Audit — Public Examples and Aggregate Remainder",
      "columns": [
       "Repository",
       "Merged PRs",
-      "Evidence classification"
+      "Evidence Classification"
      ],
      "rows": [
       [
@@ -4893,7 +4893,7 @@
      "caption": "Figures",
      "columns": [
       "Requirement",
-      "Corresponding evidence",
+      "Corresponding Evidence",
       "Assessment"
      ],
      "rows": [
@@ -4951,7 +4951,7 @@
      "caption": "Figures",
      "columns": [
       "Requirement",
-      "Corresponding evidence",
+      "Corresponding Evidence",
       "Assessment"
      ],
      "rows": [
@@ -4999,7 +4999,7 @@
      "caption": "Figures",
      "columns": [
       "Responsibility",
-      "Evidence and application"
+      "Evidence and Application"
      ],
      "rows": [
       [
@@ -5036,7 +5036,7 @@
      "caption": "Figures",
      "columns": [
       "Responsibility",
-      "Evidence and application"
+      "Evidence and Application"
      ],
      "rows": [
       [
@@ -5065,7 +5065,7 @@
      "caption": "Figures",
      "columns": [
       "Responsibility",
-      "Evidence and application"
+      "Evidence and Application"
      ],
      "rows": [
       [
@@ -5102,7 +5102,7 @@
      "caption": "Figures",
      "columns": [
       "Responsibility",
-      "Evidence and application"
+      "Evidence and Application"
      ],
      "rows": [
       [
@@ -5128,7 +5128,7 @@
     {
      "id": "f-426",
      "kind": "diagram",
-     "caption": "12.7. Visual alignment map",
+     "caption": "12.7. Visual Alignment Map",
      "source": "flowchart LR\n    ACDC[\"n8n ACDC\"]\n\n    ACDC --> Direction[\"Direction and outcomes\"]\n    ACDC --> Foundations[\"Foundations and trust\"]\n    ACDC --> Integration[\"Integration and adoption\"]\n    ACDC --> Evaluation[\"Measurement and improvement\"]\n\n    Direction --> Method[\"Projects as Code and commercial platform leadership\"]\n    Direction --> Derivco[\"Derivco organizational adoption\"]\n\n    Foundations --> Workspace[\"Workspace and GitHub governance\"]\n    Foundations --> Security[\"GitService, SkyNetHR and controlled execution\"]\n\n    Integration --> AgentKit[\"AgentKit lifecycle\"]\n    Integration --> CI[\"Reusable CI, Runners and Automation\"]\n    Integration --> Consumers[\"Real product and knowledge-flow consumers\"]\n\n    Evaluation --> Telemetry[\"Agent telemetry and context economics\"]\n    Evaluation --> MemoryKit[\"MemoryKit and workflow evaluations\"]\n    Evaluation --> Qualification[\"GameEngine and desktop acceptance evidence\"]"
     },
     {
@@ -5194,8 +5194,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Workflow family",
-      "Status and qualification"
+      "Workflow Family",
+      "Status and Qualification"
      ],
      "rows": [
       [
@@ -5261,7 +5261,7 @@
     {
      "id": "f-438",
      "kind": "diagram",
-     "caption": "13.1. Application Studio and six application-specific proposed workflows",
+     "caption": "13.1. Application Studio and Six Application-Specific Proposed Workflows",
      "source": "flowchart TD\n    CV[\"Structured CV and project data\"] --> Match[\"Evidence and requirement mapping\"]\n    J[\"Journal, architecture decisions and verification\"] --> Match\n    O[\"Actual vacancy and job-search skills\"] --> Match\n    Match --> Studio[\"Application platform - implemented\"]\n    Studio --> Canon[\"One reviewed technical dossier\"]\n    Canon --> Short[\"30-second overview\"]\n    Canon --> Mid[\"Engineering evidence\"]\n    Canon --> Full[\"Full technical dossier\"]\n    N8N[\"Personal n8n and worker infrastructure - actual runs\"] -.-> Studio\n    Human[\"Human review and disclosure approval\"] --> Canon"
     },
     {
@@ -5274,11 +5274,11 @@
     {
      "id": "f-440",
      "kind": "table",
-     "caption": "Six proposed application-specific workflows",
+     "caption": "Six Proposed Application-Specific Workflows",
      "columns": [
       "Workflow",
-      "Intended purpose",
-      "Relevant requirements"
+      "Intended Purpose",
+      "Relevant Requirements"
      ],
      "rows": [
       [
@@ -5317,7 +5317,7 @@
     {
      "id": "f-441",
      "kind": "diagram",
-     "caption": "13.1. Application Studio and six application-specific proposed workflows",
+     "caption": "13.1. Application Studio and Six Application-Specific Proposed Workflows",
      "source": "flowchart TD\n    W01[\"W01 — Opportunity intake\"] --> W02[\"W02 — Evidence discovery\"]\n    W02 --> W03[\"W03 — Brief and implementation tracking\"]\n\n    GitHub[\"Actual repository and PR events\"] --> W04[\"W04 — Engineering evidence collector\"]\n\n    W03 --> W05[\"W05 — Review and publication preparation\"]\n    W04 --> W05\n\n    W01 --> W06[\"W06 — Measurement and feedback\"]\n    W02 --> W06\n    W03 --> W06\n    W04 --> W06\n    W05 --> W06"
     },
     {
@@ -5377,7 +5377,7 @@
     {
      "id": "f-451",
      "kind": "diagram",
-     "caption": "13.3. Narration & Voice Interaction — applied AI orchestration case study (December 25–26)",
+     "caption": "13.3. Narration & Voice Interaction — Applied AI Orchestration Case Study (December 25–26)",
      "source": "flowchart TD\n    J[\"Journal article\"] --> W[\"n8n Podcast workflow - existing source\"]\n    W --> T[\"Local TTS - existing source\"]\n    T --> H[\"Human preview and decision - existing source\"]\n    H --> F[\"Conditional MP3 and RSS publishing path - existing source\"]\n    B[\"BibleStudy\"] --> V[\"Existing verse cue playback\"]\n    T -.-> S[\"Proposed Narration service and provider adapters\"]\n    W -.-> S\n    V -.-> UI[\"Proposed reusable Narration UI\"]\n    S -.-> A[\"Final-audio alignment and immutable cue artifacts\"]\n    S -.-> C[\"Voice registry, pinned cast and authorized voices\"]\n    S -.-> STT[\"Speech recognition adapter\"]\n    A -.-> UI\n    C -.-> UI\n    UI -.-> J\n    UI -.-> B\n    UI -.-> G[\"Adventures player - proposed integration\"]\n    STT -.-> G\n    G --> E[\"Existing legal action / deterministic engine boundary\"]"
     },
     {
@@ -5390,10 +5390,10 @@
     {
      "id": "f-453",
      "kind": "table",
-     "caption": "Engineering choices and qualification",
+     "caption": "Engineering Choices and Qualification",
      "columns": [
       "Concern",
-      "Design/evidence"
+      "Design/Evidence"
      ],
      "rows": [
       [
@@ -5429,11 +5429,11 @@
     {
      "id": "f-455",
      "kind": "table",
-     "caption": "Candidate public n8n showcase — release-gated",
+     "caption": "Candidate Public n8n Showcase — Release-Gated",
      "columns": [
       "Candidate",
       "Demonstrates",
-      "Current qualification"
+      "Current Qualification"
      ],
      "rows": [
       [
@@ -5503,7 +5503,7 @@
      "paragraphs": [
       "The early workflow orchestration, durable jobs and speech generation ran locally while audio output was accessible outside that system. On December 27 the public [Workflows documentation](https://workflows.subzerodev.com/) includes actual n8n execution screenshots for the 14 definitions; the dispatcher and VPS hosting configuration are implemented. The screenshots do not independently establish the location of the captured instance or full remote worker qualification. I listen to the Journal podcast in Apple Podcasts using its feed URL and am refining the voices."
      ],
-     "heading": "Publishing and Operating a Product without Deploying the Workflow Controller"
+     "heading": "Publishing and Operating a Product Without Deploying the Workflow Controller"
     },
     {
      "id": "f-460",
@@ -5525,8 +5525,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Historical commercial case",
-      "Evidence worth carrying into the application",
+      "Historical Commercial Case",
+      "Evidence Worth Carrying into the Application",
       "Scope"
      ],
      "rows": [
@@ -5669,8 +5669,8 @@
      "id": "f-478",
      "kind": "list",
      "items": [
-      "**Podcast pacing experiment (later implementation):** same Pocket TTS takes, pauses at least 140 ms total 47.9 → 32.3 seconds; total recording 212.2 → 208.7 seconds, last line gained about 1.2 seconds. It reported wording preserved for 34,920 parts across 320 posts, 168 tests passing and additional audio tests. This is not a listener-quality rating or a 320-audio test. No new release claim.",
-      "**Project Air cue and timing correction (later implementation):** cue no longer waits for all moves to finish; margin checked using delayed press and jump; tight timing is labelled. Reported 315 unit and 22 browser tests; only three affected browser tests rerun after final CSS adjustment. Initial timing at 0.1 s reaction delay 0/11 before, 3/5 after; suggested timing 9/15 at 0.1 s and 6/15 at 0.2 s. Unequal samples, scripted not human performance; physical phone and 50-attempt interactive acceptance remain outstanding."
+      "**Podcast Pacing Experiment (Later Implementation):** same Pocket TTS takes, pauses at least 140 ms total 47.9 → 32.3 seconds; total recording 212.2 → 208.7 seconds, last line gained about 1.2 seconds. It reported wording preserved for 34,920 parts across 320 posts, 168 tests passing and additional audio tests. This is not a listener-quality rating or a 320-audio test. No new release claim.",
+      "**Project Air Cue and Timing Correction (Later Implementation):** cue no longer waits for all moves to finish; margin checked using delayed press and jump; tight timing is labelled. Reported 315 unit and 22 browser tests; only three affected browser tests rerun after final CSS adjustment. Initial timing at 0.1 s reaction delay 0/11 before, 3/5 after; suggested timing 9/15 at 0.1 s and 6/15 at 0.2 s. Unequal samples, scripted not human performance; physical phone and 50-attempt interactive acceptance remain outstanding."
      ]
     },
     {
@@ -5680,7 +5680,7 @@
      "columns": [
       "Evidence",
       "Article",
-      "Content and qualification"
+      "Content and Qualification"
      ],
      "rows": [
       [
@@ -5751,7 +5751,7 @@
      "caption": "Figures",
      "columns": [
       "Article",
-      "Why it matters"
+      "Why It Matters"
      ],
      "rows": [
       [
@@ -5953,8 +5953,8 @@
     {
      "id": "e-13",
      "kind": "diagram",
-     "caption": "Engineering activity by system",
-     "source": "xychart-beta\n    title \"Engineering activity by system\"\n    x-axis [\"GameEngine\", \"AgentKit\", \"Platform\", \"SkyNetHR\", \"GitService\", \"HotCorners\", \"Adventures\", \"WinGet\", \"Cleaner\", \"WindowManager\"]\n    y-axis \"Merged PRs\" 0 --> 650\n    bar [618, 447, 392, 329, 233, 179, 148, 120, 97, 91]"
+     "caption": "Engineering Activity by System",
+     "source": "xychart-beta\n    title \"Engineering Activity by System\"\n    x-axis [\"GameEngine\", \"AgentKit\", \"Platform\", \"SkyNetHR\", \"GitService\", \"HotCorners\", \"Adventures\", \"WinGet\", \"Cleaner\", \"WindowManager\"]\n    y-axis \"Merged PRs\" 0 --> 650\n    bar [618, 447, 392, 329, 233, 179, 148, 120, 97, 91]"
     },
     {
      "id": "e-14",
@@ -5973,8 +5973,8 @@
     {
      "id": "e-16",
      "kind": "diagram",
-     "caption": "Selected State of Dev weekly development reports",
-     "source": "xychart-beta\n    title \"Selected State of Dev weekly development reports\"\n    x-axis [\"Sep 7\", \"Sep 21\", \"Sep 28\", \"Oct 5\", \"Oct 12\", \"Oct 19\", \"Oct 26\", \"Nov 2\", \"Nov 9\", \"Nov 16\", \"Nov 23\", \"Nov 30\"]\n    y-axis \"Merged PRs reported\" 0 --> 275\n    bar [141, 161, 254, 253, 123, 35, 176, 133, 125, 36, 153, 245]",
+     "caption": "Selected State of Dev Weekly Development Reports",
+     "source": "xychart-beta\n    title \"Selected State of Dev Weekly Development Reports\"\n    x-axis [\"Sep 7\", \"Sep 21\", \"Sep 28\", \"Oct 5\", \"Oct 12\", \"Oct 19\", \"Oct 26\", \"Nov 2\", \"Nov 9\", \"Nov 16\", \"Nov 23\", \"Nov 30\"]\n    y-axis \"Merged PRs reported\" 0 --> 275\n    bar [141, 161, 254, 253, 123, 35, 176, 133, 125, 36, 153, 245]",
      "heading": "Longitudinal Development Record"
     },
     {
@@ -6013,7 +6013,7 @@
     {
      "id": "o-6",
      "kind": "diagram",
-     "caption": "The engineering system behind the output",
+     "caption": "The Engineering System Behind the Output",
      "source": "flowchart TD\n    Intent[\"Human product intent and architecture\"] --> Contract[\"Projects as Code — contracts and implementation slices\"]\n\n    Contract --> AgentKit[\"AgentKit — specialized agent workflows\"]\n    Context[\"MemoryKit — durable project context\"] --> AgentKit\n    Workspace[\"Workspace — reproducible environments\"] --> AgentKit\n\n    Operator[\"SkyNetHR — multi-user agent coordination\"] --> Agents[\"Agent execution\"]\n    AgentKit --> Agents\n\n    Agents --> Review[\"Independent review and verification\"]\n    GitService[\"GitService — controlled repository access\"] --> Agents\n    Review --> Delivery[\"GitHub, CI/CD and qualified delivery\"]\n\n    Delivery --> Products[\"Real software products and platform consumers\"]\n    Delivery --> Evidence[\"Measurements, operational evidence and improvements\"]\n    Evidence --> Contract"
     },
     {
@@ -6060,7 +6060,7 @@
     {
      "id": "e-32",
      "kind": "diagram",
-     "caption": "4. The products give the infrastructure a purpose",
+     "caption": "4. The Products Give the Infrastructure a Purpose",
      "source": "flowchart TD\n    Core[\"Shared engineering methodology\"] --> Agent[\"Agentic engineering\"]\n    Core --> Delivery[\"Infrastructure and delivery\"]\n    Core --> Verify[\"Independent acceptance and verification\"]\n\n    Agent --> Products[\"Product development\"]\n    Delivery --> Products\n    Verify --> Products\n\n    Products --> Games[\"Game engine, authoring and content\"]\n    Products --> Hosted[\"Hosted services and identity\"]\n    Products --> Desktop[\"Desktop applications\"]\n    Products --> Web[\"Websites and knowledge flows\"]\n\n    Games -.-> Opportunities[\"Prospective commercial applications\"]\n    Hosted -.-> Opportunities\n    Desktop -.-> Opportunities\n    Web -.-> Opportunities"
     },
     {
@@ -6115,10 +6115,10 @@
     {
      "id": "e-39",
      "kind": "table",
-     "caption": "August development telemetry",
+     "caption": "August Development Telemetry",
      "columns": [
-      "Measured quantity",
-      "Recorded result"
+      "Measured Quantity",
+      "Recorded Result"
      ],
      "rows": [
       [
@@ -6173,8 +6173,8 @@
     {
      "id": "e-42",
      "kind": "diagram",
-     "caption": "Context concentration — August 24 telemetry",
-     "source": "xychart-beta\n    title \"Context concentration — August 24 telemetry\"\n    x-axis [\"Sessions over warning threshold\", \"Their share of cache reads\"]\n    y-axis \"Percentage\" 0 --> 100\n    bar [21.6, 69]"
+     "caption": "Context Concentration — August 24 Telemetry",
+     "source": "xychart-beta\n    title \"Context Concentration — August 24 Telemetry\"\n    x-axis [\"Sessions over warning threshold\", \"Their share of cache reads\"]\n    y-axis \"Percentage\" 0 --> 100\n    bar [21.6, 69]"
     },
     {
      "id": "e-43",
@@ -6186,8 +6186,8 @@
     {
      "id": "e-44",
      "kind": "diagram",
-     "caption": "5. Measurement changes the engineering process",
-     "source": "pie showData\n    title Session classification — 324 primary sessions\n    \"Housekeeping only\" : 219\n    \"Other sessions\" : 105"
+     "caption": "5. Measurement Changes the Engineering Process",
+     "source": "pie showData\n    title Session Classification — 324 Primary Sessions\n    \"Housekeeping only\" : 219\n    \"Other sessions\" : 105"
     },
     {
      "id": "e-45",
@@ -6244,8 +6244,8 @@
      "kind": "table",
      "caption": "Figures",
      "columns": [
-      "Qualification result",
-      "Measured value"
+      "Qualification Result",
+      "Measured Value"
      ],
      "rows": [
       [
@@ -6394,9 +6394,9 @@
        "id": "o-lead-proofs",
        "kind": "list",
        "items": [
-        "**n8n in practice:** [14 workflows, 13 published, 597 production executions](https://workflows.subzerodev.com/) (December 27 snapshot), including [reviewed podcast episodes](https://podcasts.subzerodev.com/blog/feed.xml).",
-        "**Staff-level adoption:** At [Derivco](https://subzerodev.com/consulting/case-studies/derivco/), shared delivery tooling spread across eight teams and approximately 60 engineers.",
-        "**Measured judgment:** [MemoryKit](https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md) passed 58/58 retrieval cases but missed its latency gate. I held off on cutover."
+        "**n8n in Practice:** [14 workflows, 13 published, 597 production executions](https://workflows.subzerodev.com/) (December 27 snapshot), including [reviewed podcast episodes](https://podcasts.subzerodev.com/blog/feed.xml).",
+        "**Staff-Level Adoption:** At [Derivco](https://subzerodev.com/consulting/case-studies/derivco/), shared delivery tooling spread across eight teams and approximately 60 engineers.",
+        "**Measured Judgment:** [MemoryKit](https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md) passed 58/58 retrieval cases but missed its latency gate. I held off on cutover."
        ]
       },
       {
@@ -6544,8 +6544,8 @@
       {
        "id": "o-5",
        "kind": "diagram",
-       "caption": "Selected projects — merged PRs over six months",
-       "source": "xychart-beta\n    title \"Selected projects — merged PRs over six months\"\n    x-axis [\"GameEngine\", \"AgentKit\", \"Platform\", \"SkyNetHR\", \"GitService\", \"Adventures\"]\n    y-axis \"Merged PRs\" 0 --> 650\n    bar [618, 447, 392, 329, 233, 148]"
+       "caption": "Selected Projects — Merged PRs Over Six Months",
+       "source": "xychart-beta\n    title \"Selected Projects — Merged PRs Over Six Months\"\n    x-axis [\"GameEngine\", \"AgentKit\", \"Platform\", \"SkyNetHR\", \"GitService\", \"Adventures\"]\n    y-axis \"Merged PRs\" 0 --> 650\n    bar [618, 447, 392, 329, 233, 148]"
       }
      ]
     },
@@ -6672,14 +6672,14 @@
       {
        "id": "e-50",
        "kind": "diagram",
-       "caption": "MemoryKit retrieval accuracy — 58 cases",
-       "source": "xychart-beta\n    title \"MemoryKit retrieval accuracy — 58 cases\"\n    x-axis [\"Qwen initial\", \"Qwen improved\", \"Codex initial\", \"Codex final\"]\n    y-axis \"Correct cases\" 0 --> 58\n    bar [44, 52, 57, 58]"
+       "caption": "MemoryKit Retrieval Accuracy — 58 Cases",
+       "source": "xychart-beta\n    title \"MemoryKit Retrieval Accuracy — 58 Cases\"\n    x-axis [\"Qwen initial\", \"Qwen improved\", \"Codex initial\", \"Codex final\"]\n    y-axis \"Correct cases\" 0 --> 58\n    bar [44, 52, 57, 58]"
       },
       {
        "id": "e-51",
        "kind": "diagram",
-       "caption": "MemoryKit cold p95 latency",
-       "source": "xychart-beta\n    title \"MemoryKit cold p95 latency\"\n    x-axis [\"Qwen initial\", \"Qwen improved\", \"Codex initial\", \"Codex final\"]\n    y-axis \"Seconds\" 0 --> 125\n    bar [120.1, 29.2, 54.8, 37.8]\n    line [10, 10, 10, 10]"
+       "caption": "MemoryKit Cold p95 Latency",
+       "source": "xychart-beta\n    title \"MemoryKit Cold p95 Latency\"\n    x-axis [\"Qwen initial\", \"Qwen improved\", \"Codex initial\", \"Codex final\"]\n    y-axis \"Seconds\" 0 --> 125\n    bar [120.1, 29.2, 54.8, 37.8]\n    line [10, 10, 10, 10]"
       },
       {
        "id": "e-52",
@@ -6718,8 +6718,8 @@
       {
        "id": "e-61",
        "kind": "diagram",
-       "caption": "6. Qualifying actual software behavior",
-       "source": "pie showData\n    title WindowManager r45 raw observations\n    \"Pass\" : 123\n    \"Inconclusive\" : 6\n    \"Skipped\" : 6\n    \"Fail\" : 0"
+       "caption": "6. Qualifying Actual Software Behavior",
+       "source": "pie showData\n    title WindowManager r45 Raw Observations\n    \"Pass\" : 123\n    \"Inconclusive\" : 6\n    \"Skipped\" : 6\n    \"Fail\" : 0"
       },
       {
        "id": "e-62",
@@ -6765,7 +6765,7 @@
       {
        "id": "e-68",
        "kind": "diagram",
-       "caption": "7. Organizational adoption and technical leadership",
+       "caption": "7. Organizational Adoption and Technical Leadership",
        "source": "flowchart LR\n    Team[\"Initial team and internal applications\"] --> Templates[\"Reusable delivery templates\"]\n    Templates --> Dogfood[\"Use in real projects\"]\n    Dogfood --> Feedback[\"Engineer feedback and contributions\"]\n    Feedback --> Framework[\"Ultimate Pipeline framework\"]\n    Framework --> Division[\"Eight teams and approximately 60 engineers\"]\n    Division --> Scope[\"Approximately 430 projects\"]"
       },
       {
@@ -6781,7 +6781,7 @@
        "caption": "Figures",
        "columns": [
         "Measure",
-        "Recorded extent"
+        "Recorded Extent"
        ],
        "rows": [
         [
@@ -6845,8 +6845,8 @@
        "kind": "table",
        "caption": "Figures",
        "columns": [
-        "n8n responsibility",
-        "Corresponding experience"
+        "n8n Responsibility",
+        "Corresponding Experience"
        ],
        "rows": [
         [
