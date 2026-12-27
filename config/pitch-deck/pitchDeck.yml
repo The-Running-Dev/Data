@@ -151,7 +151,7 @@ sections:
         text: "Shared engineering foundations are intended to shorten the path from an idea to a working product."
       - title: "Validate"
         text: "Test selected products with audiences through demonstrations, pilots and customer discovery."
-      - title: "Distribute and partner"
+      - title: "Distribute and Partner"
         text: "Explore licensing, distribution and product partnerships for products that show promise."
     closing:
       - "The later slides show the products that ground this proposition."
@@ -167,28 +167,28 @@ sections:
     lead:
       - "Reusable engineering foundations are intended to shorten the path from an idea to a working product."
     items:
-      - title: "Application foundations"
+      - title: "Application Foundations"
         status: preview
         text: "Reusable application capabilities covering identity, user access, application infrastructure and shared components."
         links:
           - label: "SubZeroDev.Platform"
             href: "https://github.com/The-Running-Dev/SubZeroDev.Platform"
-      - title: "Software distribution"
+      - title: "Software Distribution"
         status: in-development
         text: "Shared foundations for software releases, installation, updating and licensing."
-      - title: "Engineering automation"
+      - title: "Engineering Automation"
         status: preview
         text: "Reusable development workflows, automated delivery processes and software acceptance tooling."
         links:
           - label: "Development automation"
             href: "https://github.com/The-Running-Dev/SubZeroDev.Automation"
-      - title: "AI-assisted engineering"
+      - title: "AI-Assisted Engineering"
         status: available
         text: "Structured engineering workflows that combine architectural decisions, implementation automation, independent review and verification."
         links:
           - label: "SubZeroDev.AgentKit"
             href: "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
-      - title: "Creation ecosystem"
+      - title: "Creation Ecosystem"
         status: preview
         text: "A deterministic engine, creator tooling for authoring campaigns and a browser player for finished content, together forming the foundation for interactive worlds and simulation-driven experiences. The engine, the authoring tools and the player are at different stages."
         links:
@@ -241,22 +241,22 @@ sections:
     lead:
       - "The existing creation ecosystem provides a foundation for exploring additional delivery channels and commercial applications."
     items:
-      - title: "Interactive publishing"
+      - title: "Interactive Publishing"
         status: proposed
         text: "Enable writers, game designers and independent creators to publish original scenarios, campaigns and interactive stories, with possible premium content and subscriptions."
-      - title: "Embedded experiences"
+      - title: "Embedded Experiences"
         status: proposed
         text: "Allow interactive experiences to become part of third-party websites, applications and digital products, through possible API access and integrations."
-      - title: "Developer integrations"
+      - title: "Developer Integrations"
         status: proposed
         text: "Explore SDK licensing and integrations for game and simulation developers who want to build on reusable interactive technology, subject to readiness and rights."
-      - title: "White-label experiences"
+      - title: "White-Label Experiences"
         status: proposed
         text: "Explore branded interactive experiences for publishers, media companies, educators and other organizations, through possible white-label licensing."
-      - title: "Creator distribution"
+      - title: "Creator Distribution"
         status: proposed
         text: "Enable creators to share and distribute their authorized original work, through a possible marketplace."
-      - title: "Education and simulation"
+      - title: "Education and Simulation"
         status: concept
         text: "Explore interactive learning, training exercises, decision-based scenarios and industry-specific simulations."
     closing:
@@ -277,19 +277,19 @@ sections:
       - label: "Playable experience"
         status: available
     items:
-      - title: "Existing creation tooling"
+      - title: "Existing Creation Tooling"
         status: preview
         text: "Studio provides a foundation for authoring, editing and balancing interactive campaigns."
-      - title: "Natural-language creation"
+      - title: "Natural-Language Creation"
         status: proposed
         text: "Explore workflows that turn creators' ideas into structured, editable, validated content that plays through the same deterministic ecosystem."
-      - title: "AI interoperability"
+      - title: "AI Interoperability"
         status: proposed
         text: "Enable compatible external AI agents and model providers to take part in creation, including through MCP-compatible clients."
-      - title: "Independent playback"
+      - title: "Independent Playback"
         status: available
         text: "Authored campaign content already plays deterministically in the browser, without calling an AI service during play."
-      - title: "Flexible AI services"
+      - title: "Flexible AI Services"
         status: proposed
         text: "Explore optional bring-your-own-key use, managed usage credits and subscriptions for creators who prefer them."
     closing:
@@ -330,7 +330,7 @@ sections:
         links:
           - label: "Explore the game"
             href: "https://ogrelife.subzerodev.com/"
-      - title: "Original games and creator platform"
+      - title: "Original Games and Creator Platform"
         status: concept
         text: "Explore a broader ecosystem of original games, reusable creation tools and independently published creator content."
     closing:
@@ -409,7 +409,7 @@ sections:
         links:
           - label: "Explore the platform"
             href: "https://github.com/The-Running-Dev/SubZeroDev.Platform"
-      - title: "Engineering automation"
+      - title: "Engineering Automation"
         status: preview
         text: "Reusable engineering tooling for development workflows, software distribution and application verification, available as public source rather than a packaged release."
         links:
@@ -429,19 +429,19 @@ sections:
     lead:
       - "Beyond the current product portfolio, SubZeroDev is exploring additional opportunities that may benefit from its existing engineering capabilities."
     items:
-      - title: "Real-world social connections"
+      - title: "Real-World Social Connections"
         status: concept
         text: "An offline-first social platform centered on meeting people through conversation, shared interests and real-world activities."
-      - title: "AI development coordination"
+      - title: "AI Development Coordination"
         status: concept
         text: "Software for coordinating engineering tasks, AI-assisted development workflows, implementation evidence and collaboration between developers and agents."
-      - title: "Desktop operating environment"
+      - title: "Desktop Operating Environment"
         status: concept
         text: "Explore a broader desktop operating environment built around reusable desktop software and a customizable user experience."
-      - title: "Original games and creative experiences"
+      - title: "Original Games and Creative Experiences"
         status: concept
         text: "Develop additional original games and explore reusable creation workflows that allow creators to produce and distribute their own interactive content."
-      - title: "Industry-specific interactive systems"
+      - title: "Industry-Specific Interactive Systems"
         status: concept
         text: "Explore applying interactive and simulation technology to education, training, decision-making and specialized business scenarios."
     closing:
@@ -492,11 +492,11 @@ sections:
       - "Explore opportunities to commercialize existing technology, bring selected products to market, and expand the creation ecosystem through strategic partnerships and investment."
       - "For prospective clients, commercial partners and investors: additional resources, partners and people could help enable the following. These are areas for discussion, not commitments."
     items:
-      - title: "Customer discovery and pilots"
+      - title: "Customer Discovery and Pilots"
         text: "Commercial execution, pilot projects and market validation to learn which offerings customers value."
-      - title: "Product readiness and distribution"
+      - title: "Product Readiness and Distribution"
         text: "Bringing selected products to market with the readiness and distribution they need."
-      - title: "Creative and business partnerships"
+      - title: "Creative and Business Partnerships"
         text: "Creator and publishing partnerships, and business and creative capabilities that complement the engineering."
     closing:
       - "Explore the work. Discuss a specific opportunity. See where a partnership could begin."
