@@ -1,0 +1,1408 @@
+{
+  "schemaVersion": 1,
+  "id": "ashby-staff-platform",
+  "slug": "ashby",
+  "title": "Why We Should Work Together",
+  "description": "A role-specific proposal for Staff Platform Engineer – EU at Ashby, grounded in commercial product engineering and reusable platform work.",
+  "reviewedOn": "2026-12-27",
+  "role": {
+    "company": "Ashby",
+    "title": "Staff Platform Engineer – EU",
+    "retrievedOn": "2026-12-27",
+    "postingUrl": "https://jobs.ashbyhq.com/ashby/fa001346-ea81-41b2-bfbe-2271d3faac1a"
+  },
+  "links": [
+    {
+      "label": "Job listing",
+      "href": "https://jobs.ashbyhq.com/ashby/fa001346-ea81-41b2-bfbe-2271d3faac1a"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "Derivco case study",
+      "href": "https://subzerodev.com/consulting/case-studies/derivco/"
+    },
+    {
+      "label": "NetAssure case study",
+      "href": "https://subzerodev.com/consulting/case-studies/netassure/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-derivco",
+      "title": "Derivco — delivery platform adoption",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/derivco/",
+      "summary": "Commercial case study: version-controlled delivery framework developed with contributors and adopted across a division.",
+      "observedOn": "2026-12-27",
+      "limitation": "Approximately 430 projects, eight teams and 60 engineers are retained historical records/recollection; no measured delivery-time uplift or SaaS traffic claim."
+    },
+    {
+      "id": "ev-cv",
+      "title": "Published professional CV",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/cvData.json",
+      "summary": "Professional history: staff-level delivery ownership at Derivco, VistaPrint, Inventive, Contec, MXToolbox, Revionics and Symphony Video; AWS/Azure, SQL and application development.",
+      "observedOn": "2026-12-27",
+      "limitation": "Candidate-authored career history; does not by itself establish production workload volume, SLO performance or current Kubernetes depth."
+    },
+    {
+      "id": "ev-netassure",
+      "title": "NetAssure commercial architecture",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/netassure/",
+      "summary": "Network assurance: monitoring, device data, support cases, notifications, an Angular/TypeScript client, Node/Express API with MariaDB and AWS services.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical commercial work; retained code is not a currently operated service."
+    },
+    {
+      "id": "ev-netassure-code",
+      "title": "NetAssure API source",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/web-client/server",
+      "summary": "Historical TypeScript/Express API, TypeORM with relational storage, API documentation, test and build scripts.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical source; not a new test execution or production qualification."
+    },
+    {
+      "id": "ev-netassure-notification",
+      "title": "NetAssure AWS notification service",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/NotificationService",
+      "summary": "Separately packaged AWS Lambda/SNS notification service.",
+      "observedOn": "2026-12-27",
+      "limitation": "Source evidence of notification integration, not current scale or complete event-driven architecture."
+    },
+    {
+      "id": "ev-github",
+      "title": "Declarative GitHub governance",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitHub",
+      "summary": "OpenTofu repository standard, rulesets, per-repo differences, guarded plan/apply and one-command project scaffolding.",
+      "observedOn": "2026-12-27",
+      "limitation": "Documentation and source show policy mechanisms; deployed enforcement needs consumer-specific read-back."
+    },
+    {
+      "id": "ev-templates",
+      "title": "Reusable GitHub Actions templates",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/GitHub-ActionTemplates",
+      "summary": "Shared build, testing, versioning, packaging and container workflows with policy checking and pinned callers.",
+      "observedOn": "2026-12-27",
+      "limitation": "Repository and documentation; not a measured organization-wide deployment frequency."
+    },
+    {
+      "id": "ev-ci-adoption",
+      "title": "October 5 delivery adoption report",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/state-of-dev-2026-10-05/",
+      "summary": "Sixteen repositories adopted callable common workflows in one reported week.",
+      "observedOn": "2026-10-05",
+      "limitation": "Independent portfolio consumers; not sixteen commercial clients or teams."
+    },
+    {
+      "id": "ev-runners",
+      "title": "Shared execution infrastructure",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Runners",
+      "summary": "Windows/Linux runner lifecycle, reproducible tool setup, per-host configuration and operational documentation.",
+      "observedOn": "2026-12-27",
+      "limitation": "Self-hosted single-host portfolio infrastructure, not a production Kubernetes fleet."
+    },
+    {
+      "id": "ev-runner-adoption",
+      "title": "November 23 operations report",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/state-of-dev-2026-11-23/",
+      "summary": "Runner host acceptance and six consumers joining shared execution pool in the reported week.",
+      "observedOn": "2026-11-23",
+      "limitation": "Candidate-authored report with scoped observations; not an external customer workload benchmark."
+    },
+    {
+      "id": "ev-gitservice",
+      "title": "GitService — controlled repository access",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitService",
+      "summary": "Capability intersection, per-repository and writable-path grants, revocation and operation audit.",
+      "observedOn": "2026-12-27",
+      "limitation": "Repository tool access boundary; not a hostile-code sandbox or certification of customer-data compliance."
+    },
+    {
+      "id": "ev-platform",
+      "title": "Reusable application hosting and identity",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform",
+      "summary": "Shared hosting, authorization, tenancy, storage, notifications, events and observability conventions.",
+      "observedOn": "2026-12-27",
+      "limitation": "Public work in progress with packages released privately; no blanket production multi-tenant certification."
+    },
+    {
+      "id": "ev-automation",
+      "title": "Independent operational acceptance",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Automation",
+      "summary": "Reusable disposable Hyper-V install, launch, recovery and uninstall scenarios with logs and verdicts.",
+      "observedOn": "2026-12-27",
+      "limitation": "Windows application acceptance context; not a SaaS canary or Kubernetes rollout."
+    },
+    {
+      "id": "ev-watchdog",
+      "title": "Docker health and recovery service",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog",
+      "summary": "Node/NestJS and React service monitors container health, repairs unhealthy containers, integrates Uptime Kuma and notifications.",
+      "observedOn": "2026-12-27",
+      "limitation": "Single-host Docker operations; restart/recreate is not rollback or formal incident-management coverage."
+    },
+    {
+      "id": "ev-benchmark",
+      "title": "GameEngine recorded session benchmark",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GameEngine/blob/75689f5d6694ceac61870ac6d63f358f078c08d8/src/engine/benchmarks/results/README.md",
+      "summary": "Reproducible same-source benchmark and raw results expose persistence write amplification: 1,024-action session, 116,188,074 bytes written by the reference adapter.",
+      "observedOn": "2026-12-01",
+      "limitation": "Local in-memory reference-adapter measurements, not disk throughput, an advertised SLO or production traffic."
+    },
+    {
+      "id": "ev-agentkit",
+      "title": "AgentKit delivery workflow",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit",
+      "summary": "Written briefs, architecture, behavioral contracts, scoped work, independent review, test evidence and exact-head merge checks.",
+      "observedOn": "2026-12-27",
+      "limitation": "Source demonstrates tooling and contracts; adoption across own project estate is distinct from company-wide adoption."
+    },
+    {
+      "id": "ev-telemetry",
+      "title": "August 24 engineering telemetry",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/state-of-dev-2026-08-24/",
+      "summary": "324 primary sessions, including 219 housekeeping-only sessions, in a dated report; prompted automation of repeatable tasks.",
+      "observedOn": "2026-08-24",
+      "limitation": "Candidate's measured estate report, not a productivity uplift or causal experiment."
+    },
+    {
+      "id": "ev-memory",
+      "title": "MemoryKit retrieval qualification",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md",
+      "summary": "Final selector passed 58/58 retrieval cases but cold p95 was 37.8 seconds against a 10-second readiness gate.",
+      "observedOn": "2026-11-05",
+      "limitation": "Single synthetic qualification run on shared laptop; cutover was deferred."
+    },
+    {
+      "id": "ev-composition",
+      "title": "Compositional architecture philosophy",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/ai-assisted-engineering-workflow/",
+      "summary": "Public engineering method: written specification, implementation and operational feedback with independent verification.",
+      "observedOn": "2026-12-27",
+      "limitation": "Authored methodology rather than proof of every claimed outcome."
+    },
+    {
+      "id": "ev-ensemble",
+      "title": "Ensemble Video — product and deployment history",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/ensemble-video/",
+      "summary": "Commercial software engineering leadership and automated installation and upgrades; reported reduction from about six hours to about 30 minutes.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical candidate-reported durations, not an independently repeated benchmark or Ashby deployment equivalent."
+    },
+    {
+      "id": "ev-ashby-ai",
+      "title": "Ashby's published AI engineering approach",
+      "access": "public",
+      "href": "https://www.ashbyhq.com/blog/engineering/ai-ashby-engineering-and-the-future",
+      "summary": "Ashby describes engineer accountability, shared abstractions, written collaboration, reusable AI skills and review tooling.",
+      "observedOn": "2026-12-27",
+      "limitation": "Employer context, not evidence of candidate experience."
+    },
+    {
+      "id": "ev-adventures-retries",
+      "title": "Adventures — external GitHub GraphQL transport",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/server/src/discussions/github.ts",
+      "summary": "Bounded transport retries for retryable reads; createDiscussion is never retried because GraphQL offers no idempotency key and a lost response could duplicate the post.",
+      "observedOn": "2026-12-27",
+      "limitation": "Actual source inspected; no new execution or general circuit-breaker claim."
+    },
+    {
+      "id": "ev-adventures-offline",
+      "title": "Adventures — offline synchronization and acceptance",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/docs/offline-play.md",
+      "summary": "Idempotency keys bound to exact request, atomic receipts, locks and replay; test scenarios exercise recovery from a lost server response.",
+      "observedOn": "2026-12-27",
+      "limitation": "Implementation and documented tests inspected. The candidate reports actual acceptance in the earlier application record; no new run performed."
+    },
+    {
+      "id": "ev-adventures-e2e",
+      "title": "Adventures — real-browser offline acceptance harness",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/scripts/test-offline.mjs",
+      "summary": "Checks browser offline play through restart, pinned runtime identity through update, lost-response retry, single receipt and expected authoritative state.",
+      "observedOn": "2026-12-27",
+      "limitation": "Harness source inspected; not a new executed regression run."
+    },
+    {
+      "id": "ev-derivco-onboarding",
+      "title": "Early Derivco automation proof",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/three-cats-nine-stages-and-a-probation-period/",
+      "summary": "Historical onboarding pipeline case: building, testing, containerization, ARM provisioning and Kubernetes deployment.",
+      "observedOn": "2026-12-27",
+      "limitation": "Early scoped demonstration; not sustained production Kubernetes fleet ownership."
+    },
+    {
+      "id": "ev-vista-scale",
+      "title": "Cimpress FY2023 annual report — Vista commercial scale",
+      "access": "public",
+      "href": "https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm",
+      "summary": "During the candidate’s VistaPrint tenure, the FY2023 annual report disclosed that the Vista business served more than 11 million small businesses annually. VistaPrint-branded e-commerce websites were a core part of that segment.",
+      "observedOn": "2026-12-27",
+      "limitation": "Contemporaneous company-segment disclosure, not the throughput of the particular payments services or an attribution of all customer volumes to the candidate."
+    },
+    {
+      "id": "ev-mxtoolbox-scale",
+      "title": "MxToolbox — commercial diagnostics and monitoring scale",
+      "access": "public",
+      "href": "https://mxtoolbox.com/aboutus.aspx",
+      "summary": "MxToolbox describes serving millions of technology professionals; its current site reports more than 55 million lookups monthly. The candidate reports working on the commercial flagship product during its earlier high-volume operation (2014–2016).",
+      "observedOn": "2026-12-27",
+      "limitation": "Current lookups are present-day company context, not a measured traffic figure from 2014–2016. The candidate’s role is documented in the published CV."
+    },
+    {
+      "id": "ev-catalogue",
+      "title": "Published portfolio catalogue",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/projects.json",
+      "summary": "Commercial and independent projects, including Contec BI, production Repairs and Manual Tests, Code Generator, AliaSQL and the distributed video patent.",
+      "observedOn": "2026-12-27",
+      "limitation": "Candidate-authored catalogue; historical source and employer-specific context are linked separately."
+    },
+    {
+      "id": "ev-revionics",
+      "title": "Revionics – 2014 retail pricing context",
+      "access": "public",
+      "href": "https://cdn2.hubspot.net/hubfs/160569/Library/market_guide_for_unified_pricing.pdf#page=14",
+      "summary": "Gartner’s November 2014 market guide describes Revionics’ retail price, promotion and markdown optimization: store/SKU models and more than 100 reported multichannel implementations, with SaaS and cloud delivery.",
+      "observedOn": "2026-12-27",
+      "limitation": "Employer context, not a personal throughput figure or claim of developing its pricing algorithms."
+    },
+    {
+      "id": "ev-contec-bi",
+      "title": "Contec – commercial BI repository",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Contec-BusinessIntelligence/blob/ef77d9575d8167f02f424a5e635d95acfc3e7e90/Contec.Data/Repositories/BIReportsRepository.cs",
+      "summary": "Historical source includes BI report and site associations, parameterized SQL/Dapper operations and report metadata; portfolio records a six-month BI tool evaluation and PowerBI interface.",
+      "observedOn": "2026-12-27",
+      "limitation": "Evidence of report delivery and data access, not a claim of implementing a warehouse or measured query-plan improvement."
+    },
+    {
+      "id": "ev-contec-repairs",
+      "title": "Contec – production equipment applications",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Contec-Repairs/tree/3002637598802121032738ee93e531d8f36ce408",
+      "summary": "Archived Angular repairs application; candidate portfolio also records Manual Tests as a production equipment-testing application.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical commercial application, not a newly run test."
+    },
+    {
+      "id": "ev-code-generator",
+      "title": "Database-schema-driven code generator",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Tools-CodeGenerator/tree/608de9b1fc7679b4801f11a8ad885fb02ef8745e",
+      "summary": "Razor templates produce model, interface and repository classes from MySQL metadata. Includes generator and formatter tests. The portfolio associates its purpose with standardizing a Dapper repository pattern within a team.",
+      "observedOn": "2026-12-27",
+      "limitation": "Code generation from schema and templates, not a query optimizer or a DSL-to-SQL compiler."
+    },
+    {
+      "id": "ev-aliasql",
+      "title": "AliaSQL database deployment contribution",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Database-AliaSQL/tree/b2a1fbb6c9b040600855200a1e85f80d220a6375",
+      "summary": "Public database deployment/versioning tool; portfolio records an open-source contribution.",
+      "observedOn": "2026-12-27",
+      "limitation": "No claim of project authorship or responsibility for all features."
+    },
+    {
+      "id": "ev-patent",
+      "title": "US9262545B2 – distributed video content management and sharing",
+      "access": "public",
+      "href": "https://patents.google.com/patent/US9262545B2/en",
+      "summary": "Named co-inventor on the patent granted in 2016, arising from earlier video content management work.",
+      "observedOn": "2026-12-27",
+      "limitation": "Co-invention, not sole authorship or measured production load."
+    },
+    {
+      "id": "ev-platform-outbox",
+      "title": "Platform – durable event dispatch",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs",
+      "summary": "Source implements migration gating, a bounded tick budget, transactional inbox duplicate suppression, deferred dispatch and capped retry backoff with poison handling.",
+      "observedOn": "2026-12-27",
+      "limitation": "Source-level evidence of shared event infrastructure; no production-volume or warehouse claim."
+    },
+    {
+      "id": "ev-platform-outbox-tests",
+      "title": "Platform – outbox regression cases",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/tests/SubZeroDev.Platform.Tests/OutboxDispatchTests.cs",
+      "summary": "Regression tests in the same pinned revision cover dispatch behavior and failure conditions.",
+      "observedOn": "2026-12-27",
+      "limitation": "Inspected historical repository snapshot; tests not rerun for this application."
+    },
+    {
+      "id": "ev-platform-observability",
+      "title": "Platform – shared observability and readiness",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md",
+      "summary": "Documents OpenTelemetry traces/metrics, bounded structured logging with redaction, liveness versus readiness, and trace propagation across the outbox boundary.",
+      "observedOn": "2026-12-27",
+      "limitation": "Framework-level instrumentation and guardrails; not a claim of customer-specific SLO or compliance certification."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-derivco",
+      "statement": "At Derivco I initiated and championed the move to version-controlled Azure DevOps YAML pipelines, co-developed reusable delivery templates, and helped standardize delivery across approximately 430 projects, eight teams and 60 engineers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ],
+      "caveat": "Historical professional scope; not a claim of sole authorship or measured per-project savings."
+    },
+    {
+      "id": "cl-shared",
+      "statement": "My current portfolio separates repository standards, reusable CI, execution hosts and independent acceptance so consumer repositories can use common capabilities without copying entire pipelines.",
+      "kind": "documented",
+      "evidence": [
+        "ev-github",
+        "ev-templates",
+        "ev-runners",
+        "ev-automation",
+        "ev-ci-adoption"
+      ]
+    },
+    {
+      "id": "cl-security",
+      "statement": "I built repository-scoped Git access with capability and writable-path limits and audit; my application platform includes shared authorization and tenancy conventions.",
+      "kind": "documented",
+      "evidence": [
+        "ev-gitservice",
+        "ev-platform",
+        "ev-platform-observability"
+      ],
+      "caveat": "These are specific controls, not evidence of audited SaaS security compliance or arbitrary-agent isolation."
+    },
+    {
+      "id": "cl-netassure",
+      "statement": "I architected and implemented commercial NetAssure using TypeScript, Node/Express, Angular, MariaDB/TypeORM, AWS Lambda/SNS, monitoring and external integrations.",
+      "kind": "documented",
+      "evidence": [
+        "ev-netassure",
+        "ev-netassure-code",
+        "ev-netassure-notification",
+        "ev-cv"
+      ],
+      "caveat": "Historical technology and client work, not a current deployment."
+    },
+    {
+      "id": "cl-sql",
+      "statement": "My commercial and independent data work spans SQL Server, VoltDB, MariaDB/MySQL and PostgreSQL: retail-pricing application data, business intelligence, relational modeling, parameterized SQL, schema-driven tooling and data-backed APIs.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure-code",
+        "ev-netassure",
+        "ev-contec-bi",
+        "ev-code-generator",
+        "ev-revionics"
+      ],
+      "caveat": "No specific Ashby-style DSL-to-SQL compiler or quantified PostgreSQL query-tuning case is established."
+    },
+    {
+      "id": "cl-observe",
+      "statement": "I have built monitoring and alerting capabilities in NetAssure and BlueLionHeart and operational health/recovery tooling in DockerWatchDog.",
+      "kind": "documented",
+      "evidence": [
+        "ev-netassure",
+        "ev-cv",
+        "ev-watchdog",
+        "ev-platform-observability"
+      ],
+      "caveat": "Not a claim of formal production SLO ownership, on-call rotation or Datadog/Sentry expertise."
+    },
+    {
+      "id": "cl-performance",
+      "statement": "In a recorded GameEngine benchmark, the 1,024-action world-graph case wrote about 110.8 MiB through an in-memory reference adapter, revealing write amplification despite small persisted state.",
+      "kind": "measured",
+      "evidence": [
+        "ev-benchmark"
+      ],
+      "caveat": "Local reference-adapter benchmark; not physical I/O, customer traffic or a published service-level objective."
+    },
+    {
+      "id": "cl-delivery",
+      "statement": "I have owned release and test automation in commercial environments and developed reusable CI and independent installation/recovery qualification in my own systems.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble",
+        "ev-templates",
+        "ev-automation"
+      ],
+      "caveat": "No established production canary or feature-flag rollout case."
+    },
+    {
+      "id": "cl-events",
+      "statement": "At Derivco my work included Azure Functions and Service Bus; NetAssure used an independently packaged AWS notification service; BlueLionHeart involved sensor ingestion and alerts.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure-notification",
+        "ev-netassure",
+        "ev-platform-outbox"
+      ],
+      "caveat": "Adjacent event-driven experience; no claim of an enterprise data-warehouse platform."
+    },
+    {
+      "id": "cl-ownership",
+      "statement": "I have owned architecture and implementation in commercial product teams and independent products; I make designs, constraints, acceptance checks and decisions durable in repositories.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-agentkit",
+        "ev-composition",
+        "ev-patent",
+        "ev-contec-bi"
+      ]
+    },
+    {
+      "id": "cl-ai",
+      "statement": "AgentKit combines human-owned engineering intent with bounded agent implementation, independent review and merge checks for the exact revision.",
+      "kind": "documented",
+      "evidence": [
+        "ev-agentkit",
+        "ev-gitservice"
+      ],
+      "caveat": "AI-assisted implementation is not equivalent to delegating accountability."
+    },
+    {
+      "id": "cl-telemetry",
+      "statement": "In a reported week, 219 of 324 primary agent sessions were entirely housekeeping. I used this observation to move repeatable cleanup into tools instead of repeated model sessions.",
+      "kind": "measured",
+      "evidence": [
+        "ev-telemetry",
+        "ev-agentkit"
+      ],
+      "caveat": "Within my own project estate; no measured causal productivity uplift claimed."
+    },
+    {
+      "id": "cl-memory",
+      "statement": "I held off on replacing the existing retrieval path despite 58/58 correct cases because cold p95 was 37.8 seconds against a 10-second gate.",
+      "kind": "measured",
+      "evidence": [
+        "ev-memory"
+      ],
+      "caveat": "Synthetic qualification; not a production service-level result."
+    },
+    {
+      "id": "cl-composition",
+      "statement": "I build reusable primitives and independently deployable consumers, keeping product-specific decisions outside the shared platform.",
+      "kind": "documented",
+      "evidence": [
+        "ev-platform",
+        "ev-templates",
+        "ev-github"
+      ],
+      "caveat": "Framework boundaries and source evidence; not every listed capability is deployed in every consumer."
+    },
+    {
+      "id": "cl-kube",
+      "statement": "My commercial CV reflects AWS and Azure delivery experience, Docker and Kubernetes deployment work in the early Derivco pipeline case; my current runner and host automation is primarily Docker/Windows/Linux.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-runners",
+        "ev-watchdog",
+        "ev-derivco-onboarding"
+      ],
+      "caveat": "Kubernetes troubleshooting and current large AWS fleet operations require additional evidence."
+    },
+    {
+      "id": "cl-ensemble",
+      "statement": "As engineering director at Symphony Video I automated installation and upgrade workflows; the retained case study reports installation declining from about six hours to around 30 minutes.",
+      "kind": "recollection",
+      "evidence": [
+        "ev-ensemble",
+        "ev-cv"
+      ],
+      "caveat": "Historical reported timings, not newly measured."
+    },
+    {
+      "id": "cl-resilience",
+      "statement": "I implemented a PostgreSQL-backed offline sync design where a retried identical request returns its original receipt and cannot duplicate player progress; the external GitHub GraphQL adapter retries only suitable transport failures and deliberately does not retry non-idempotent discussion creation.",
+      "kind": "documented",
+      "evidence": [
+        "ev-adventures-retries",
+        "ev-adventures-offline",
+        "ev-adventures-e2e"
+      ],
+      "caveat": "Specific retry and idempotency behavior, not a general circuit-breaker framework. The earlier acceptance was candidate-reported; no test was rerun for this application."
+    },
+    {
+      "id": "cl-commercial-scale",
+      "statement": "I have worked directly on large customer-facing commercial platforms: as Technical Lead in VistaPrint’s payments team (2022–2023), I architected and implemented payment methods across React and .NET services; as Technical Architect at MXToolbox (2014–2016), I led R&D, maintained the flagship network-diagnostics product and introduced continuous deployment. Cimpress reported that its Vista business served more than 11 million small businesses annually in FY2023. MXToolbox serves millions of technology professionals.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-vista-scale",
+        "ev-mxtoolbox-scale"
+      ],
+      "caveat": "These are commercial platform and company-scale facts. I do not attribute every customer, request, or the company-wide infrastructure to my own services. MxToolbox’s present-day lookup count is not retroactively assigned to my tenure."
+    },
+    {
+      "id": "cl-revionics",
+      "statement": "At Revionics (2013–2014) I helped develop mission-critical retail pricing and markdown applications and maintained database and infrastructure layers, prototyping new business applications with SQL Server and VoltDB. This was commercial data-intensive pricing software.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-revionics"
+      ],
+      "caveat": "Employer product scale is independent context; I do not claim authorship of the entire optimization engine."
+    },
+    {
+      "id": "cl-contec",
+      "statement": "At Contec I spent six months evaluating business-intelligence tools for the company’s collected data, built its PowerBI reporting interface and delivered production equipment-testing and repairs applications. I set reusable architecture standards, modernized delivery and worked across AWS and relational data systems.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-catalogue",
+        "ev-contec-bi",
+        "ev-contec-repairs"
+      ],
+      "caveat": "The historical BI implementation shows data/report access; no data warehouse ownership is asserted."
+    },
+    {
+      "id": "cl-data-tooling",
+      "statement": "I introduced a Dapper repository pattern to a team and built a Razor-based generator to generate reusable .NET models, interfaces and repositories from database metadata. I also contributed to the AliaSQL database versioning project.",
+      "kind": "documented",
+      "evidence": [
+        "ev-catalogue",
+        "ev-code-generator",
+        "ev-aliasql"
+      ],
+      "caveat": "Schema-driven source generation and database deployment/versioning are transferable to compiler tooling; this is not a DSL-to-SQL compiler."
+    },
+    {
+      "id": "cl-distributed-video",
+      "statement": "As engineering director at Symphony Video (2007–2013), I led development of the commercial Ensemble Video product, worked directly with its customers and am a named co-inventor on the distributed video content management and sharing patent.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble",
+        "ev-patent"
+      ],
+      "caveat": "Co-invention and role scope; company customer/throughput totals not asserted."
+    },
+    {
+      "id": "cl-outbox",
+      "statement": "My current Platform implements reusable event infrastructure: bounded outbox dispatch, transactional inbox deduplication, migration readiness checks, deferred messages, capped retries and poison handling.",
+      "kind": "documented",
+      "evidence": [
+        "ev-platform-outbox",
+        "ev-platform-outbox-tests"
+      ],
+      "caveat": "Implementation and regression source, without claims of a commercial event traffic level."
+    },
+    {
+      "id": "cl-platform-observe",
+      "statement": "My Platform supplies common OpenTelemetry instrumentation, structured logs with secret redaction, separate liveness/readiness checks and trace propagation through event dispatch.",
+      "kind": "documented",
+      "evidence": [
+        "ev-platform-observability",
+        "ev-platform-outbox"
+      ],
+      "caveat": "Concrete shared telemetry and data-safety primitives; customer-specific SLO targets and compliance remain distinct."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "metric-projects",
+      "label": "Projects in Derivco delivery scope",
+      "value": "~430",
+      "scope": "Historical division-wide delivery standardization, with contributors; historical scope reconfirmed from the candidate's published record at review",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "metric-teams",
+      "label": "Engineering teams",
+      "value": "8",
+      "scope": "Historical Derivco division; historical scope reconfirmed from the candidate's published record at review",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "metric-engineers",
+      "label": "Engineers",
+      "value": "~60",
+      "scope": "Historical Derivco adoption; historical scope reconfirmed from the candidate's published record at review",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "metric-ci",
+      "label": "Repositories adopting common CI",
+      "value": "16",
+      "scope": "Reported Oct 5 week, own project estate",
+      "asOf": "2026-10-05",
+      "evidence": [
+        "ev-ci-adoption"
+      ]
+    },
+    {
+      "id": "metric-runner",
+      "label": "Runner pool consumers joined",
+      "value": "6",
+      "scope": "Reported Nov 23 week, own project estate",
+      "asOf": "2026-11-23",
+      "evidence": [
+        "ev-runner-adoption"
+      ]
+    },
+    {
+      "id": "metric-write",
+      "label": "Reference-adapter writes",
+      "value": "~110.8 MiB",
+      "scope": "1,024-action world-graph benchmark, in-memory adapter",
+      "asOf": "2026-12-01",
+      "evidence": [
+        "ev-benchmark"
+      ]
+    },
+    {
+      "id": "metric-housekeeping",
+      "label": "Housekeeping-only agent sessions",
+      "value": "219 / 324",
+      "scope": "One reported week of personal engineering telemetry",
+      "asOf": "2026-08-24",
+      "evidence": [
+        "ev-telemetry"
+      ]
+    },
+    {
+      "id": "metric-vista-customers",
+      "value": ">11 million",
+      "label": "Vista small businesses served annually",
+      "scope": "Cimpress FY2023 annual report; segment-wide scale during VistaPrint tenure, not individual payment-service traffic",
+      "asOf": "2023-06-30",
+      "evidence": [
+        "ev-vista-scale"
+      ]
+    },
+    {
+      "id": "metric-ensemble-install",
+      "label": "Installation time after automation",
+      "value": "~30 min",
+      "scope": "Historical commercial deployment improvement, from about six hours to about 30 minutes per installation, reported in the Ensemble case study",
+      "asOf": "2026-12-27",
+      "evidence": [
+        "ev-ensemble",
+        "ev-cv"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "req-paved-road",
+      "group": "Platform ownership",
+      "text": "Create shared developer infrastructure that improves how engineers build and deploy."
+    },
+    {
+      "id": "req-autonomy",
+      "group": "Platform ownership",
+      "text": "Own problem definition, design, code, deployment and outcomes independently."
+    },
+    {
+      "id": "req-code",
+      "group": "Platform ownership",
+      "text": "Write and review application code, not just administer infrastructure."
+    },
+    {
+      "id": "req-scale",
+      "group": "Reliability and scale",
+      "text": "Have operated infrastructure through later-stage growth, millions of data points and meaningful customer impact."
+    },
+    {
+      "id": "req-data",
+      "group": "Reliability and scale",
+      "text": "Optimize complex SQL and data models; contribute to DSL-to-SQL compiler tooling."
+    },
+    {
+      "id": "req-security",
+      "group": "Reliability and scale",
+      "text": "Automate security and customer-data privacy guardrails."
+    },
+    {
+      "id": "req-releases",
+      "group": "Reliability and scale",
+      "text": "Enable fast, low-risk releases using gradual rollout, canaries and feature flags."
+    },
+    {
+      "id": "req-slos",
+      "group": "Reliability and scale",
+      "text": "Define business-aligned SLIs/SLOs and use observability to investigate incidents."
+    },
+    {
+      "id": "req-resilience",
+      "group": "Reliability and scale",
+      "text": "Make calls to external systems resilient using retries and circuit breakers."
+    },
+    {
+      "id": "req-events",
+      "group": "Reliability and scale",
+      "text": "Build event-driven infrastructure and data-warehouse foundations."
+    },
+    {
+      "id": "req-stack",
+      "group": "Technology",
+      "text": "Handle TypeScript traces, Node/React, PostgreSQL, AWS infrastructure, Kubernetes troubleshooting and related tools."
+    },
+    {
+      "id": "req-collaboration",
+      "group": "Engineering culture",
+      "text": "Work asynchronously, communicate in writing and enable product engineers rather than prescribing every decision."
+    },
+    {
+      "id": "req-judgment",
+      "group": "Engineering culture",
+      "text": "Diagnose difficult issues, manage risk and choose practical simplicity over unnecessary complexity."
+    },
+    {
+      "id": "req-ai",
+      "group": "Engineering culture",
+      "text": "Contribute to shared AI-enabled engineering tooling and remain accountable for quality."
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "req-paved-road",
+      "status": "direct",
+      "summary": "Derivco’s cross-team delivery framework is the central proof. Symphony Video installation automation, Contec’s multi-team standards and the current shared platform establish a sustained pattern.",
+      "claims": [
+        "cl-derivco",
+        "cl-shared",
+        "cl-ensemble",
+        "cl-contec",
+        "cl-distributed-video",
+        "cl-data-tooling"
+      ],
+      "boundary": "Do not equate personal project consumers with commercial teams."
+    },
+    {
+      "requirement": "req-autonomy",
+      "status": "direct",
+      "summary": "Commercial architecture and technical leadership across VistaPrint, MXToolbox, Revionics, Contec, Symphony Video, and Inventive; founder/product ownership and durable written designs.",
+      "claims": [
+        "cl-ownership",
+        "cl-shared",
+        "cl-revionics",
+        "cl-contec",
+        "cl-distributed-video"
+      ],
+      "boundary": "Prepare a concrete example of independent decision, trade-off and result."
+    },
+    {
+      "requirement": "req-code",
+      "status": "direct",
+      "summary": "Commercial full-stack NetAssure, Contec applications, VistaPrint React/.NET payments, data tooling and current TypeScript/Node products.",
+      "claims": [
+        "cl-netassure",
+        "cl-ownership",
+        "cl-ai",
+        "cl-commercial-scale",
+        "cl-contec",
+        "cl-data-tooling"
+      ],
+      "boundary": "Describe hands-on coding and AI-assisted delivery accurately."
+    },
+    {
+      "requirement": "req-scale",
+      "status": "direct",
+      "summary": "VistaPrint payments and MXToolbox flagship diagnostics are direct large customer-facing product experience. Revionics adds data-intensive retail pricing SaaS; Symphony Video adds commercial distributed product architecture and client implementations. Derivco independently establishes cross-team infrastructure adoption.",
+      "claims": [
+        "cl-commercial-scale",
+        "cl-derivco",
+        "cl-netassure",
+        "cl-performance",
+        "cl-revionics",
+        "cl-distributed-video"
+      ],
+      "boundary": "Customer and platform figures describe employer context, not personal service throughput."
+    },
+    {
+      "requirement": "req-data",
+      "status": "partial",
+      "summary": "Commercial pricing/markdown data work at Revionics (SQL Server, VoltDB), Contec PowerBI and parameterized Dapper data access, schema-driven MySQL code generation, database versioning, PostgreSQL and measured performance analysis.",
+      "claims": [
+        "cl-sql",
+        "cl-performance",
+        "cl-revionics",
+        "cl-contec",
+        "cl-data-tooling"
+      ],
+      "boundary": "The database and developer-tooling experience transfers to Ashby’s compiler; not a claim of having implemented a DSL-to-SQL optimizer."
+    },
+    {
+      "requirement": "req-security",
+      "status": "direct",
+      "summary": "Scoped GitService capabilities, declarative repository governance, shared tenancy/authorization, and OpenTelemetry/log redaction that keeps secret values and sensitive payloads out of telemetry.",
+      "claims": [
+        "cl-security",
+        "cl-shared",
+        "cl-platform-observe"
+      ],
+      "boundary": "Relevant guardrails, not a customer-data compliance certification."
+    },
+    {
+      "requirement": "req-releases",
+      "status": "partial",
+      "summary": "Commercial delivery modernization, automated Symphony installations and upgrades, AliaSQL database deployments, shared templates and repeatable recovery acceptance.",
+      "claims": [
+        "cl-delivery",
+        "cl-derivco",
+        "cl-shared",
+        "cl-data-tooling",
+        "cl-ensemble",
+        "cl-contec"
+      ],
+      "boundary": "Progressive production canary and feature-flag mechanisms are not established in the reviewed sources."
+    },
+    {
+      "requirement": "req-slos",
+      "status": "partial",
+      "summary": "Commercial NetAssure and BlueLionHeart monitoring; shared OpenTelemetry metrics, bounded logging, health/readiness and trace propagation; explicit performance readiness gates.",
+      "claims": [
+        "cl-observe",
+        "cl-performance",
+        "cl-memory",
+        "cl-platform-observe"
+      ],
+      "boundary": "SLI building blocks and measured thresholds are demonstrated; specific customer SLO/error-budget ownership remains to discuss."
+    },
+    {
+      "requirement": "req-resilience",
+      "status": "partial",
+      "summary": "Exact-input sync receipts and safe external GraphQL retry, commercial integrations, and implemented Platform bounded outbox retries, poison handling and inbox deduplication.",
+      "claims": [
+        "cl-netassure",
+        "cl-events",
+        "cl-delivery",
+        "cl-resilience",
+        "cl-outbox"
+      ],
+      "boundary": "Circuit-breaker implementation is not established by these examples."
+    },
+    {
+      "requirement": "req-events",
+      "status": "partial",
+      "summary": "Commercial Service Bus/Functions, Lambda/SNS and sensor ingestion; implemented transactional outbox/inbox dispatch and Contec analytics delivery, with Revionics pricing data work.",
+      "claims": [
+        "cl-events",
+        "cl-sql",
+        "cl-outbox",
+        "cl-contec",
+        "cl-revionics"
+      ],
+      "boundary": "Event infrastructure and analytics experience are established; end-to-end warehouse implementation is not evidenced."
+    },
+    {
+      "requirement": "req-stack",
+      "status": "partial",
+      "summary": "Commercial TypeScript/Node/Angular, VistaPrint React, SQL Server/VoltDB/MariaDB and AWS; PostgreSQL, GraphQL transport, container delivery and modern application platform.",
+      "claims": [
+        "cl-netassure",
+        "cl-sql",
+        "cl-kube",
+        "cl-observe",
+        "cl-commercial-scale",
+        "cl-revionics",
+        "cl-resilience",
+        "cl-outbox"
+      ],
+      "boundary": "Exact stack is not mandatory; Redis and Datadog/Sentry production depth and Kubernetes operating scope remain to discuss."
+    },
+    {
+      "requirement": "req-collaboration",
+      "status": "direct",
+      "summary": "Cross-team Derivco adoption and Contec standards, customer collaboration at Symphony, commercial leadership and reusable written system contracts.",
+      "claims": [
+        "cl-derivco",
+        "cl-ownership",
+        "cl-composition",
+        "cl-contec",
+        "cl-distributed-video"
+      ],
+      "boundary": "Use human team examples as well as independent repository work."
+    },
+    {
+      "requirement": "req-judgment",
+      "status": "direct",
+      "summary": "Benchmark exposed write amplification; held MemoryKit cutover; moved repeatable housekeeping to deterministic tools.",
+      "claims": [
+        "cl-performance",
+        "cl-memory",
+        "cl-telemetry"
+      ],
+      "boundary": "Measured examples are scoped engineering experiments, not production incident impact metrics."
+    },
+    {
+      "requirement": "req-ai",
+      "status": "direct",
+      "summary": "AgentKit exact-revision CI gate, capability-scoped GitService, telemetry and retrieval quality gates.",
+      "claims": [
+        "cl-ai",
+        "cl-telemetry",
+        "cl-memory"
+      ],
+      "boundary": "Supporting alignment with Ashby's engineering culture; not the central job's defining qualification."
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-opening",
+      "title": "Why we should work together",
+      "blocks": [
+        {
+          "id": "full-intro",
+          "kind": "text",
+          "paragraphs": [
+            "What drew me to Ashby is your approach to platform engineering: improve the environment in which capable engineers work, rather than take ownership away from them. I have spent much of my career doing exactly that, in commercial product teams and more recently across my own engineering ecosystem.",
+            "I am a hands-on architect and technical leader with more than 20 years of software engineering experience. I led payment-system engineering at VistaPrint and flagship product engineering at MXToolbox; I worked on retail pricing and analytics at Revionics, commercial network assurance at Inventive, and distributed video at Symphony Video. At Derivco I helped establish shared infrastructure used across a division. I want to bring both the commercial experience and the platform-building experience to Ashby.",
+            "The strongest evidence combines commercial product scale, cross-team developer-platform adoption and my current engineering practice. It starts well before coding agents were part of my workflow."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-derivco",
+      "title": "1. A developer platform that other engineers actually adopted",
+      "blocks": [
+        {
+          "id": "full-derivco-story",
+          "kind": "text",
+          "paragraphs": [
+            "At Derivco Sports, our division relied on GUI-configured Azure DevOps pipelines. I initiated and championed a transition to reusable, version-controlled YAML. My team first used the templates for our own products and integration workloads. We found their gaps in practical use, generalized the useful pieces, and incorporated contributions from other engineers.",
+            "The value was not the number of YAML files. It was that engineers could get a known delivery path without reinventing it, still retaining control over legitimate project differences. The resulting shared framework helped standardize delivery across an estimated 430 projects, eight teams and approximately 60 engineers.",
+            "That is the experience I would bring to Ashby's developer platform: build something useful, make it discoverable and maintainable, let product teams contribute, and change it when its assumptions no longer match their needs. [Derivco case study](https://subzerodev.com/consulting/case-studies/derivco/)"
+          ]
+        },
+        {
+          "id": "full-derivco-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "metric-projects",
+            "metric-teams",
+            "metric-engineers"
+          ]
+        },
+        {
+          "id": "full-derivco-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-derivco",
+            "cl-ensemble"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-customer",
+      "title": "2. Commercial products, data and operations",
+      "blocks": [
+        {
+          "id": "full-customer-text",
+          "kind": "text",
+          "paragraphs": [
+            "At VistaPrint (2022–2023), I was Technical Lead for an agile payments team, architecting and implementing new payment methods across React and .NET services and aligning frontend and backend integrations. This was an established international e-commerce business, not a portfolio demo. Cimpress’s FY2023 annual report documents more than 11 million small businesses served annually by the Vista business. [FY2023 annual report](https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm).",
+            "At MXToolbox (2014–2016), I was Technical Architect, leading product R&D and delivery, maintaining the flagship network-diagnostics service, and introducing Git/GitHub, Jenkins, TeamCity and automated deployment. The service supports Internet and email-infrastructure operations used by millions of technology professionals. [MXToolbox company overview](https://mxtoolbox.com/aboutus.aspx). This is direct experience with software whose reliability matters to customers.",
+            "NetAssure complements those experiences. At Inventive Group I architected and implemented a commercial network-assurance system with an Angular/TypeScript client, an Express/Node API, MariaDB/TypeORM, and a separately packaged AWS Lambda/SNS notification service. It integrated device monitoring, support cases, operational signals and alerts. Docker, ECS, TeamCity and Octopus supported its delivery.",
+            "At Revionics (2013–2014), I worked on mission-critical retail-pricing and markdown applications, database and infrastructure layers, and prototypes on SQL Server and VoltDB. The 2014 industry market guide describes Revionics’ SaaS retail optimization products operating at store/SKU granularity across more than 100 reported retail implementations. [2014 Gartner market guide](https://cdn2.hubspot.net/hubfs/160569/Library/market_guide_for_unified_pricing.pdf#page=14).",
+            "At Contec (2016–2017), I spent six months evaluating business-intelligence tools, built a PowerBI reporting interface and delivered equipment-testing and repairs applications used in production. The archived [BI repository](https://github.com/The-Running-Dev/Contec-BusinessIntelligence/blob/ef77d9575d8167f02f424a5e635d95acfc3e7e90/Contec.Data/Repositories/BIReportsRepository.cs) shows parameterized data access and site-to-report mapping. I also set common architecture and deployment standards across teams. Separately, introducing Dapper to a team led me to create a [schema-driven code generator](https://github.com/The-Running-Dev/Tools-CodeGenerator/tree/608de9b1fc7679b4801f11a8ad885fb02ef8745e) for models, interfaces and repositories, and I contributed to [AliaSQL](https://github.com/The-Running-Dev/Database-AliaSQL/tree/b2a1fbb6c9b040600855200a1e85f80d220a6375), a database deployment/versioning tool.",
+            "At Symphony Video (2007–2013), I directed development of Ensemble Video, worked with commercial customers on requirements and deployment, and automated installations and upgrades. I am a named co-inventor on [US9262545B2](https://patents.google.com/patent/US9262545B2/en), a distributed video content management and sharing system. The retained case study records an installation reduction from approximately six hours to around thirty minutes.",
+            "At BlueLionHeart, I owned technical direction for real-time sewer-level sensor ingestion, cloud processing, predictive analytics and automated alerts, using AWS and SQL Server. Together with NetAssure this is hands-on work with processing and operational signals, not just CI automation.",
+            "[Professional CV](https://portfolio.subzerodev.com/) · [NetAssure case study](https://subzerodev.com/consulting/case-studies/netassure/) · [Archived API source](https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/web-client/server)"
+          ]
+        },
+        {
+          "id": "full-vista-scale-metric",
+          "kind": "metrics",
+          "metrics": [
+            "metric-vista-customers",
+            "metric-ensemble-install"
+          ]
+        },
+        {
+          "id": "full-customer-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-commercial-scale",
+            "cl-revionics",
+            "cl-contec",
+            "cl-distributed-video",
+            "cl-netassure",
+            "cl-sql",
+            "cl-data-tooling",
+            "cl-events",
+            "cl-kube"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-modern",
+      "title": "3. The current platform: standards without uniformity",
+      "blocks": [
+        {
+          "id": "full-modern-text",
+          "kind": "text",
+          "paragraphs": [
+            "I have since applied the same principle to my own projects. A repository should not need a bespoke governance mechanism, a copied build pipeline, or a separately invented release process. The shared layers define common behavior; each consumer declares only what makes it different.",
+            "[SubZeroDev.GitHub](https://github.com/The-Running-Dev/SubZeroDev.GitHub) defines repository settings and rulesets in OpenTofu, with guarded changes and project scaffolding. [GitHub ActionTemplates](https://github.com/The-Running-Dev/GitHub-ActionTemplates) provides versioned reusable builds, tests, packaging and container delivery. [Runners](https://github.com/The-Running-Dev/SubZeroDev.Runners) provides shared Windows/Linux execution. [Automation](https://github.com/The-Running-Dev/SubZeroDev.Automation) separates the independently repeatable acceptance mechanism from each application's specific scenario.",
+            "The shared Platform also implements reusable event and telemetry capabilities: transactional outbox/inbox dispatch, bounded retries, duplicate suppression and poison handling, together with OpenTelemetry logs, traces and metrics, trace propagation and separate readiness/liveness checks. These are concrete platform primitives that directly relate to Ashby’s event-driven architecture and operational guardrails. [Outbox dispatcher](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs) · [Observability](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md)",
+            "These are real consumers within my own estate, not a commercial deployment at Ashby's scale. This work reinforces a delivery philosophy I learned in earlier teams: the common platform should absorb repeated work and make good practice accessible without becoming an unnecessary coupling point."
+          ]
+        },
+        {
+          "id": "full-platform-diagram",
+          "kind": "diagram",
+          "caption": "A reusable delivery path — current SubZeroDev design, not an Ashby architecture proposal",
+          "source": "flowchart TD\n    Gov[\"Repository governance\"] --> Repo[\"Product repository\"]\n    Repo --> CI[\"Reusable CI workflows\"]\n    CI --> Runner[\"Windows or Linux execution\"]\n    CI --> Verify[\"Tests and artifact evidence\"]\n    Verify --> Gate[\"Exact-revision release decision\"]\n    Gate --> Consumer[\"Independent product delivery\"]"
+        },
+        {
+          "id": "full-modern-adoption",
+          "kind": "metrics",
+          "metrics": [
+            "metric-ci",
+            "metric-runner"
+          ]
+        },
+        {
+          "id": "full-modern-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-shared",
+            "cl-composition",
+            "cl-delivery",
+            "cl-outbox",
+            "cl-platform-observe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-reliability",
+      "title": "4. Reliability and performance: measure the actual behavior",
+      "blocks": [
+        {
+          "id": "full-reliability-text",
+          "kind": "text",
+          "paragraphs": [
+            "Monitoring is valuable when it changes the next engineering decision. I have built monitoring and alerting systems commercially at NetAssure and BlueLionHeart, and in my current work DockerWatchDog monitors container health and performs scoped recovery. Platform’s shared instrumentation adds metrics, logs, traces, readiness/liveness, and redaction. Shared acceptance tooling exercises real installation, recovery and uninstall paths in disposable environments.",
+            "A concrete diagnostic example is the GameEngine session benchmark. The 1,024-action world-graph case wrote 116,188,074 bytes through a reference adapter while ending with a state of approximately 144 KB. That finding pointed toward the persistence lifecycle, not simply the cost of executing individual game rules. The recorded baseline distinguishes in-memory adapter writes from physical storage throughput.",
+            "Another example is the retry boundary in Adventures. An offline synchronization request is bound to an exact idempotency key and persists its authoritative receipt atomically with the accepted history. When a server response is lost, the same request can be retried without duplicating progress. A separate GitHub GraphQL adapter retries eligible transport failures for reads, but deliberately refuses to retry a non-idempotent discussion creation. That is the distinction between adding retries and designing safe retries. [Synchronization design](https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/docs/offline-play.md) · [GraphQL adapter](https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/server/src/discussions/github.ts).",
+            "In MemoryKit, retrieval accuracy reached 58/58 but a cold p95 of 37.8 seconds failed the 10-second readiness threshold. I did not treat a perfect quality score as permission to replace the existing path. I want the same clarity when discussing production SLIs, SLOs and performance risk, using real service measurements rather than idealized experiments."
+          ]
+        },
+        {
+          "id": "full-perf",
+          "kind": "metrics",
+          "metrics": [
+            "metric-write"
+          ]
+        },
+        {
+          "id": "full-reliability-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-observe",
+            "cl-performance",
+            "cl-memory",
+            "cl-resilience",
+            "cl-outbox",
+            "cl-platform-observe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-security",
+      "title": "5. Make the safe path practical",
+      "blocks": [
+        {
+          "id": "full-security-text",
+          "kind": "text",
+          "paragraphs": [
+            "The point of security automation is not to add a central approval to every operation. It is to make the allowed operations explicit, keep the default narrow, and make exceptions deliberate and observable.",
+            "GitService provides capability-level and repository-level access, writable path restrictions and audit records. My reusable application Platform separates common identity, authorization, tenancy, storage and event conventions from consumer implementations. Its shared telemetry redacts secret configuration values and avoids collecting sensitive HTTP bodies, headers, SQL parameters and event payloads. [Observability contract](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md)",
+            "[GitService](https://github.com/The-Running-Dev/SubZeroDev.GitService) · [Platform](https://github.com/The-Running-Dev/SubZeroDev.Platform)"
+          ]
+        },
+        {
+          "id": "full-security-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-security",
+            "cl-platform-observe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-culture",
+      "title": "6. Engineering judgment, autonomy and AI",
+      "blocks": [
+        {
+          "id": "full-culture-text",
+          "kind": "text",
+          "paragraphs": [
+            "Ashby's engineering writing resonates with me because it places responsibility for the result on the engineer rather than the tool. Your shared abstractions, async engineering model, written proposals and AI-supported code review are approaches I have pursued in my own work.",
+            "AgentKit makes the engineering lifecycle explicit: requirements, architecture and behavioral contracts are decided before scoped implementation, independently reviewed and checked at the actual merge revision. I use AI-assisted implementation, but I own the architectural choices, verification and consequences.",
+            "One week of recorded telemetry showed 219 of 324 primary agent sessions doing nothing but housekeeping. I moved repeatable operations into scripts and changed how work is handed off. That is a lesson in leverage: adding another intelligent tool is not always the solution. Sometimes the most useful platform work is deleting a step or making it deterministic.",
+            "AI tooling is a way to increase the leverage of a good engineering platform, not the reason a platform should exist. [AgentKit](https://github.com/The-Running-Dev/SubZeroDev.AgentKit) · [Ashby's engineering approach](https://www.ashbyhq.com/blog/engineering/ai-ashby-engineering-and-the-future)"
+          ]
+        },
+        {
+          "id": "full-overhead",
+          "kind": "metrics",
+          "metrics": [
+            "metric-housekeeping"
+          ]
+        },
+        {
+          "id": "full-culture-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-ownership",
+            "cl-ai",
+            "cl-telemetry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-alignment",
+      "title": "7. Your requirements against my evidence",
+      "blocks": [
+        {
+          "id": "full-alignment-note",
+          "kind": "text",
+          "paragraphs": [
+            "The following mapping is deliberately specific. Direct evidence means that I have demonstrated a relevant capability; partial or transferable evidence means the underlying experience is relevant but the exact operating context or technique needs further discussion."
+          ]
+        },
+        {
+          "id": "full-all-requirements",
+          "kind": "requirements",
+          "requirements": [
+            "req-paved-road",
+            "req-autonomy",
+            "req-code",
+            "req-scale",
+            "req-data",
+            "req-security",
+            "req-releases",
+            "req-slos",
+            "req-resilience",
+            "req-events",
+            "req-stack",
+            "req-collaboration",
+            "req-judgment",
+            "req-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-collaboration",
+      "title": "8. What we could explore together",
+      "blocks": [
+        {
+          "id": "full-next-text",
+          "kind": "text",
+          "paragraphs": [
+            "I would start by listening to the engineers who use the platform: where existing tools make work harder, which reliability risks are real, and where a change would improve customer outcomes. I am interested in understanding your workload, operational baselines and engineering priorities before choosing an architecture.",
+            "There are three relevant areas for a conversation: extending safe self-service delivery without introducing process overhead; diagnosing data and reliability bottlenecks using reproducible evidence; and integrating AI-powered engineering assistance only where it creates measurable value. I would expect the solutions to come from our shared understanding of your systems, not from importing mine wholesale.",
+            "I am applying because I want to work with committed engineers on problems that require good judgment, useful abstractions, and ownership of the result. I would welcome a technical conversation about your platform and the work I could contribute to it."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "overview-opening",
+          "title": "A shared engineering problem",
+          "blocks": [
+            {
+              "id": "overview-intro",
+              "kind": "text",
+              "paragraphs": [
+                "Ashby wants a platform that helps engineers deliver independently and safely. That has been a recurring theme of my career, from commercial delivery systems to the tooling I build today."
+              ]
+            },
+            {
+              "id": "overview-proofs",
+              "kind": "list",
+              "items": [
+                "**Shared infrastructure:** [Derivco](https://subzerodev.com/consulting/case-studies/derivco/) — delivery standardization across about 430 projects, eight teams and 60 engineers.",
+                "**Commercial products at scale:** VistaPrint payments (11M+ small businesses annually, FY2023), MXToolbox diagnostics, Revionics retail pricing and NetAssure network assurance.",
+                "**Hands-on platform design:** [Reusable CI](https://github.com/The-Running-Dev/GitHub-ActionTemplates), [durable events](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs), [security](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md) and [measured performance](https://github.com/The-Running-Dev/SubZeroDev.GameEngine/blob/75689f5d6694ceac61870ac6d63f358f078c08d8/src/engine/benchmarks/results/README.md)."
+              ]
+            },
+            {
+              "id": "overview-close",
+              "kind": "text",
+              "paragraphs": [
+                "I'd like to bring that experience to your engineers and build the next iteration together."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "4–5 minutes",
+      "sections": [
+        {
+          "id": "mid-intro",
+          "title": "The engineering problem we have in common",
+          "blocks": [
+            {
+              "id": "mid-intro-text",
+              "kind": "text",
+              "paragraphs": [
+                "Ashby's approach to platform engineering is unusually close to what I have done at several stages of my career: build useful capabilities that other engineers can adopt without giving up ownership of their work. I am a hands-on architect and technical lead with more than 20 years of software development, delivery and engineering infrastructure experience."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-derivco",
+          "title": "From one team's problem to shared infrastructure",
+          "blocks": [
+            {
+              "id": "mid-derivco-text",
+              "kind": "text",
+              "paragraphs": [
+                "At Derivco Sports, I initiated the move away from GUI-configured Azure DevOps delivery toward version-controlled YAML. My team used reusable templates first, other engineers contributed, and adoption grew through actual requirements and feedback. The resulting delivery foundation helped standardize work across approximately 430 projects, eight teams and 60 engineers.",
+                "This is not a claim that I single-handedly migrated every project or that I measured a specific delivery-speed increase. It is evidence of introducing a platform capability that teams chose to use. [Commercial case study](https://subzerodev.com/consulting/case-studies/derivco/)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-products",
+          "title": "Software engineering and the systems behind it",
+          "blocks": [
+            {
+              "id": "mid-products-text",
+              "kind": "text",
+              "paragraphs": [
+                "At VistaPrint I was Technical Lead in payments, building payment integrations across React and .NET in a global e-commerce business. Cimpress’s FY2023 annual report confirms that its Vista business served more than 11 million small businesses annually. Earlier, as Technical Architect at MXToolbox, I led R&D and maintained the commercial flagship diagnostics product used by millions of professionals while introducing automated delivery. Those roles give me experience in environments where customer-facing reliability matters.",
+                "Revionics adds mission-critical retail pricing and markdown application work on SQL Server and VoltDB; at Contec I evaluated BI tools for six months and built a PowerBI interface plus production test/repair applications. At Symphony Video I led a commercial distributed video product, co-invented the [distributed video content management patent](https://patents.google.com/patent/US9262545B2/en), and helped reduce installations from about six hours to thirty minutes. These examples predate generative AI.",
+                "NetAssure added commercial TypeScript, Angular, Node/Express, MariaDB/TypeORM, AWS Lambda/SNS, monitoring, external integrations and automated Docker/ECS delivery. BlueLionHeart involved sensor ingestion and automated alerts. I am a software engineer who builds infrastructure, not simply a pipeline administrator.",
+                "[Contec BI code](https://github.com/The-Running-Dev/Contec-BusinessIntelligence/blob/ef77d9575d8167f02f424a5e635d95acfc3e7e90/Contec.Data/Repositories/BIReportsRepository.cs) · [Schema-driven code generator](https://github.com/The-Running-Dev/Tools-CodeGenerator/tree/608de9b1fc7679b4801f11a8ad885fb02ef8745e) · [Revionics industry context](https://cdn2.hubspot.net/hubfs/160569/Library/market_guide_for_unified_pricing.pdf#page=14)",
+                "[FY2023 Vista disclosure](https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm) · [MXToolbox](https://mxtoolbox.com/aboutus.aspx) · [NetAssure case study](https://subzerodev.com/consulting/case-studies/netassure/) · [Commercial API source](https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/web-client/server)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-platform",
+          "title": "Making good engineering the easier default",
+          "blocks": [
+            {
+              "id": "mid-platform-text",
+              "kind": "text",
+              "paragraphs": [
+                "The modern SubZeroDev ecosystem turns repeated needs into reusable infrastructure: declarative GitHub governance, shared CI workflows, Windows and Linux execution, independent acceptance, and permission-scoped Git operations. In one reported week, 16 repositories adopted common GitHub Actions infrastructure. Another report records six consumers joining the runner pool. These are my own portfolio consumers, rather than separate business customers.",
+                "Beyond delivery, my current Platform implements bounded outbox dispatch, transactional inbox deduplication, capped retries and poison handling, with shared OpenTelemetry, structured redacted logs and separate liveness/readiness. [Event implementation](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs) · [Observability](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md)",
+                "[Repository governance](https://github.com/The-Running-Dev/SubZeroDev.GitHub) · [ActionTemplates](https://github.com/The-Running-Dev/GitHub-ActionTemplates) · [Runners](https://github.com/The-Running-Dev/SubZeroDev.Runners) · [GitService](https://github.com/The-Running-Dev/SubZeroDev.GitService)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-measure",
+          "title": "The engineering judgment matters",
+          "blocks": [
+            {
+              "id": "mid-measure-text",
+              "kind": "text",
+              "paragraphs": [
+                "A repeatable GameEngine benchmark exposed approximately 110.8 MiB of reference-adapter writes over a 1,024-action session. The result pointed to repeated persistence work rather than simply slow rules execution. A separate MemoryKit evaluation passed all 58 retrieval cases yet missed its latency gate, so I held off on replacing the working path. Neither is a production SaaS SLO; both illustrate how I measure, investigate and avoid overclaiming results.",
+                "In [Adventures](https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/docs/offline-play.md), a lost synchronization response can be retried with the identical request without recording duplicate progress. In the [GitHub GraphQL adapter](https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/server/src/discussions/github.ts), suitable reads can retry but non-idempotent discussion creation cannot. That is relevant to Ashby's resilience requirement independently of the specific product domain.",
+                "[Session benchmark](https://github.com/The-Running-Dev/SubZeroDev.GameEngine/blob/75689f5d6694ceac61870ac6d63f358f078c08d8/src/engine/benchmarks/results/README.md) · [Retrieval qualification](https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-ai",
+          "title": "AI, without surrendering accountability",
+          "blocks": [
+            {
+              "id": "mid-ai-text",
+              "kind": "text",
+              "paragraphs": [
+                "Ashby's engineering philosophy around AI is particularly appealing. I use coding agents with written designs and testable contracts, scoped execution, independent review and exact-revision checks. I also measure the workflow: when 219 of 324 primary agent sessions in a reported week were housekeeping, I moved repeatable work to scripts. I want to increase engineering leverage, not add automation for its own sake.",
+                "[AgentKit](https://github.com/The-Running-Dev/SubZeroDev.AgentKit) · [August telemetry](https://blog.subzerodev.com/state-of-dev-2026-08-24/)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-next",
+          "title": "What I would bring — and what I would learn",
+          "blocks": [
+            {
+              "id": "mid-next-text",
+              "kind": "text",
+              "paragraphs": [
+                "My strongest alignment is reusable delivery infrastructure, technical ownership, commercial application architecture at scale, data-intensive software, events, security boundaries and measured engineering decisions. The natural next conversation is how that experience applies to your particular recruiting DSL-to-SQL compiler, production SLOs and gradual rollout mechanisms.",
+                "I would like to explore those problems with the engineers who already know your systems, understand what makes their work difficult, and help develop the next useful platform capability."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
