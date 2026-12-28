@@ -1,0 +1,1389 @@
+{
+  "schemaVersion": 1,
+  "id": "wizeline-staff-dotnet",
+  "slug": "wizeline",
+  "title": "Why We Should Work Together",
+  "description": "A role-specific proposal for Wizeline’s Staff / Tech Lead .NET Software Engineer: commercial payments, Azure, reliable distributed messaging, observability and hands-on architecture.",
+  "reviewedOn": "2026-12-28",
+  "role": {
+    "company": "Wizeline",
+    "title": "Staff / Tech Lead .NET Software Engineer",
+    "postingUrl": "https://es.linkedin.com/jobs/view/staff-tech-lead-net-software-engineer-full-remote-at-wizeline-4490925377",
+    "retrievedOn": "2026-12-28"
+  },
+  "links": [
+    {
+      "label": "Job Listing",
+      "href": "https://es.linkedin.com/jobs/view/staff-tech-lead-net-software-engineer-full-remote-at-wizeline-4490925377"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    },
+    {
+      "label": "Contact",
+      "href": "https://subzerodev.com/contact/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-cv",
+      "title": "Professional CV and Employment Record",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/cvData.json",
+      "access": "public",
+      "summary": "Commercial technical leadership and hands-on engineering across nine roles, including VistaPrint, Derivco, Inventive, MXToolbox and Symphony Video.",
+      "observedOn": "2026-12-28",
+      "limitation": "My professional account; former employers’ private code and internal metrics are not included."
+    },
+    {
+      "id": "ev-portfolio",
+      "title": "Commercial and Independent Project Catalogue",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/projects.json",
+      "access": "public",
+      "summary": "Curated record of historical commercial systems and independent projects, including cloud delivery, event processing, .NET and observability.",
+      "observedOn": "2026-12-28",
+      "limitation": "A catalogue entry is not a production SLA or customer-traffic measurement."
+    },
+    {
+      "id": "ev-job",
+      "title": "Wizeline Staff / Tech Lead .NET Vacancy",
+      "href": "https://es.linkedin.com/jobs/view/staff-tech-lead-net-software-engineer-full-remote-at-wizeline-4490925377",
+      "access": "public",
+      "summary": "Staff-level .NET architecture, real-time design discussions, reliable distributed messaging and a banking client context.",
+      "observedOn": "2026-12-28",
+      "limitation": "Public employer-attributed listing on LinkedIn; not an internal architecture specification."
+    },
+    {
+      "id": "ev-derivco",
+      "title": "Derivco Shared Delivery Case Study",
+      "href": "https://subzerodev.com/consulting/case-studies/derivco/",
+      "access": "public",
+      "summary": "Division adoption of version-controlled shared Azure DevOps pipelines.",
+      "observedOn": "2026-12-28",
+      "limitation": "Approximately 430 projects, eight teams and 60 engineers are division scope, not my direct reports or service traffic."
+    },
+    {
+      "id": "ev-templates",
+      "title": "Reusable Azure DevOps Templates",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates",
+      "access": "public",
+      "summary": "Public generalized pipeline examples for builds, tests, Docker, Azure deployment and IaC.",
+      "observedOn": "2026-12-28",
+      "limitation": "Generalized examples, not former-employer deployment records."
+    },
+    {
+      "id": "ev-aks",
+      "title": "Azure Kubernetes and KEDA Pipeline Task",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates/blob/main/Common/aks.yml",
+      "access": "public",
+      "summary": "Azure CLI task authenticates to an AKS cluster and applies KEDA manifests.",
+      "observedOn": "2026-12-28",
+      "limitation": "Source-level AKS automation example, not a claim of operating a banking AKS estate."
+    },
+    {
+      "id": "ev-storage",
+      "title": "Azure Storage Account SAS Helper",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates/blob/main/Common/Scripts/Functions/New-StorageAccountSAS.ps1",
+      "access": "public",
+      "summary": "A PowerShell helper in the Azure pipeline examples for storage account SAS handling.",
+      "observedOn": "2026-12-28",
+      "limitation": "Shows tooling familiarity, not ownership of a production Azure storage migration."
+    },
+    {
+      "id": "ev-net",
+      "title": "NetAssure Commercial Product Case Study",
+      "href": "https://subzerodev.com/consulting/case-studies/netassure/",
+      "access": "public",
+      "summary": "Independently architected and implemented a commercial network-assurance system with an independently packaged notification component.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical commercial work; no current operating volume or customer SLO is asserted."
+    },
+    {
+      "id": "ev-sns",
+      "title": "NetAssure AWS SNS Notification Adapter",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/blob/master/NotificationService/services/aws-sns.service.ts",
+      "access": "public",
+      "summary": "Notification service publishes a message to SNS and propagates success/failure of the publish call.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical implementation; not evidence of exactly-once SNS delivery."
+    },
+    {
+      "id": "ev-insights",
+      "title": "NetAssure Application Insights Logging",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/blob/master/NotificationService/services/log.service.ts",
+      "access": "public",
+      "summary": "The notification service initializes Application Insights and configures request, dependency, performance and exception collection, event logging and disk retry caching.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical source evidence, not proof of a current Azure monitoring operation."
+    },
+    {
+      "id": "ev-outbox",
+      "title": "Platform .NET Outbox Dispatcher",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs",
+      "access": "public",
+      "summary": "Claims due messages, records inbox state inside the handler transaction, handles bounded retries and reports lost claims.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent implementation; transactional database effects do not guarantee exactly-once external side effects."
+    },
+    {
+      "id": "ev-dispatch-tests",
+      "title": "Platform Dispatch Failure-Path Tests",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/tests/SubZeroDev.Platform.Tests/OutboxDispatchTests.cs",
+      "access": "public",
+      "summary": "Regression cases cover retry backoff, permanent failure, poisoned messages, shutdown, migration holds, tenant inbox and failed handler rollback.",
+      "observedOn": "2026-12-28",
+      "limitation": "Tests inspected in source; not a new test-run receipt or bank-system certification."
+    },
+    {
+      "id": "ev-obs",
+      "title": "Platform Observability Contract and Implementation",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/docs/docs/observability.md",
+      "access": "public",
+      "summary": "Shared OpenTelemetry traces, metrics and structured redacted logs, optional OTLP export and nonblocking logging.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent platform; instrumentation does not by itself establish service SLOs."
+    },
+    {
+      "id": "ev-contract",
+      "title": "Versioned Cross-Process Service Contracts",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.ServiceContract",
+      "access": "public",
+      "summary": "Generated schemas and conformance gates keep .NET and Node service boundaries aligned with their source models.",
+      "observedOn": "2026-12-28",
+      "limitation": "Current independent work; not banking message schemas."
+    },
+    {
+      "id": "ev-engine",
+      "title": "Deterministic Versioned State and Replay",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GameEngine",
+      "access": "public",
+      "summary": "Reusable deterministic state, migrations, save/restore, replay and testing in TypeScript.",
+      "observedOn": "2026-12-28",
+      "limitation": "Transferable state-machine engineering; not a financial ledger."
+    },
+    {
+      "id": "ev-agent",
+      "title": "AgentKit Contract-Driven Development",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit",
+      "access": "public",
+      "summary": "Architecture and acceptance criteria, bounded agent implementation, independent review and exact-head checks.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent workflow, not adoption at Wizeline."
+    },
+    {
+      "id": "ev-atlas",
+      "title": "Project Atlas V2 Architecture",
+      "href": "https://blog.subzerodev.com/emergent-architecture-and-the-master-plan-i-never-wrote-v2/",
+      "access": "public",
+      "summary": "Published diagrams of service, contract, hosting and consumer relationships across the independent portfolio.",
+      "observedOn": "2026-12-28",
+      "limitation": "Illustrates my own architecture; some components are still in development."
+    },
+    {
+      "id": "ev-incident",
+      "title": "Stateful Incident Triage and Recovery",
+      "href": "https://blog.subzerodev.com/an-outage-is-not-an-invitation-to-create-more-noise/",
+      "access": "public",
+      "summary": "Published account of normalizing alerts and infrastructure issues into a durable incident ledger with recovery and repeat-alert suppression.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent operations example; no claim that AI diagnoses incidents with certainty or automatically remediates them."
+    },
+    {
+      "id": "ev-ensemble",
+      "title": "Ensemble Video Commercial Product Case Study",
+      "href": "https://subzerodev.com/consulting/case-studies/ensemble-video/",
+      "access": "public",
+      "summary": "Commercial distributed video product, direct client requirements, engineering leadership and automated installation.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical case study and candidate account; not a currently operated service."
+    },
+    {
+      "id": "ev-patent",
+      "title": "Granted Distributed Video Management Patent",
+      "href": "https://patents.google.com/patent/US9262545B2/en",
+      "access": "public",
+      "summary": "Named co-inventor on a patent granted in 2016 for distributed video content management and sharing.",
+      "observedOn": "2026-12-28",
+      "limitation": "Co-invention, not sole authorship or a claim about today’s payment systems."
+    },
+    {
+      "id": "ev-vista",
+      "title": "Cimpress FY2023 Annual Report",
+      "href": "https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm",
+      "access": "public",
+      "summary": "Company-reported context for VistaPrint as a commercial e-commerce business.",
+      "observedOn": "2026-12-28",
+      "limitation": "Company-wide scale is not my team’s transaction count or throughput."
+    },
+    {
+      "id": "ev-mx",
+      "title": "MXToolbox Commercial Diagnostics",
+      "href": "https://mxtoolbox.com/aboutus.aspx",
+      "access": "public",
+      "summary": "Public context for a customer-facing network and email diagnostics service.",
+      "observedOn": "2026-12-28",
+      "limitation": "Commercial context; my responsibilities are in the CV."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-years",
+      "statement": "Over 20 years of hands-on software engineering, architecture and technical leadership, including long-standing C# and .NET delivery.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv"
+      ],
+      "caveat": "Career duration, not years on the latest .NET version."
+    },
+    {
+      "id": "cl-payments",
+      "statement": "At VistaPrint in Barcelona, I worked hands-on on the commercial payments team as Technical Lead, engineering card payments and new payment methods end to end across React, .NET services, AWS microservices and SQL-based persistence.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-vista"
+      ],
+      "caveat": "Direct commercial e-commerce card-payment experience; former employer implementation details are private."
+    },
+    {
+      "id": "cl-azure",
+      "statement": "At Derivco Sports I combined trading-division technical leadership and .NET work with Azure Service Bus, Functions, App Service, ARM, SQL, and reusable Azure DevOps pipelines.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-templates"
+      ],
+      "caveat": "Private employer service topology and message rates are not disclosed."
+    },
+    {
+      "id": "cl-division",
+      "statement": "The shared delivery initiative helped standardize approximately 430 projects across eight teams and roughly 60 engineers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco"
+      ],
+      "caveat": "Division adoption scope; not the number of people reporting to me."
+    },
+    {
+      "id": "cl-net",
+      "statement": "I independently architected and implemented NetAssure, a commercial network-assurance product, with Angular, Node/TypeScript, MariaDB, Zabbix, Salesforce and a separate AWS Lambda/SNS notification service.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-net",
+        "ev-sns"
+      ],
+      "caveat": "Commercial work from 2017–2018; the public historical code is supporting evidence."
+    },
+    {
+      "id": "cl-insights",
+      "statement": "NetAssure’s historical notification service directly integrates Microsoft Application Insights for telemetry and retry caching.",
+      "kind": "documented",
+      "evidence": [
+        "ev-insights",
+        "ev-net"
+      ],
+      "caveat": "Demonstrates actual product integration, not current live dashboard operation."
+    },
+    {
+      "id": "cl-dispatch",
+      "statement": "My .NET Platform implements a durable outbox dispatcher with transactional inbox recording, duplicate suppression, claim handling, capped retry backoff and permanent-failure handling.",
+      "kind": "documented",
+      "evidence": [
+        "ev-outbox",
+        "ev-dispatch-tests"
+      ],
+      "caveat": "Independent code; exactly-once database effects under its contract are distinct from externally delivered messages or money movement."
+    },
+    {
+      "id": "cl-tests",
+      "statement": "Platform has explicit regression cases for handler rollback, retry, stale or lost claims, shutdown and tracing, while service-contract generation checks schema drift.",
+      "kind": "documented",
+      "evidence": [
+        "ev-dispatch-tests",
+        "ev-contract"
+      ],
+      "caveat": "These are inspected test cases, not a claim I ran them for this application."
+    },
+    {
+      "id": "cl-cloud",
+      "statement": "I have delivered applications with Azure and AWS, including ARM, Docker, ECS, Lambda, SNS, and automated delivery; my current work also uses declarative OpenTofu and reusable CI.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-portfolio",
+        "ev-templates",
+        "ev-net"
+      ],
+      "caveat": "Cloud breadth; no assumption of managing the target employer’s environment."
+    },
+    {
+      "id": "cl-aks",
+      "statement": "At Derivco I worked hands-on with Azure Kubernetes Service (AKS), including running checks in AKS, and my reusable Azure pipeline code contains an AKS/KEDA configuration task.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-aks"
+      ],
+      "caveat": "Commercial hands-on experience corroborated by public AKS automation code; internal cluster details are private."
+    },
+    {
+      "id": "cl-storage",
+      "statement": "My Azure pipeline repository includes a storage-account SAS helper; I also have substantial SQL-based persistence and AWS S3 experience.",
+      "kind": "documented",
+      "evidence": [
+        "ev-storage",
+        "ev-cv"
+      ],
+      "caveat": "Azure storage tooling, not proof of every Azure storage product or recent production usage."
+    },
+    {
+      "id": "cl-telemetry",
+      "statement": "The shared .NET Platform has OpenTelemetry traces and metrics, structured redacted logs and optional OTLP export; I also built a stateful incident-triage workflow to suppress repeated outage notices.",
+      "kind": "documented",
+      "evidence": [
+        "ev-obs",
+        "ev-incident"
+      ],
+      "caveat": "Independent implementation and published account; not commercial observability SLOs."
+    },
+    {
+      "id": "cl-contracts",
+      "statement": "I model service interfaces with versioned schemas, independent component boundaries and explicit failure semantics. The service-contract and engine work provides concrete examples.",
+      "kind": "documented",
+      "evidence": [
+        "ev-contract",
+        "ev-engine",
+        "ev-atlas"
+      ],
+      "caveat": "Independent examples; deterministic replay is not proof of a bank ledger."
+    },
+    {
+      "id": "cl-commercial",
+      "statement": "At MXToolbox I led R&D and maintained the commercial diagnostics flagship; at Revionics I contributed to mission-critical pricing and data systems; at Contec I set reference architectures for internal .NET systems.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-portfolio",
+        "ev-mx"
+      ],
+      "caveat": "Specific commercial duties, not attributed customer counts or a fabricated throughput benchmark."
+    },
+    {
+      "id": "cl-leadership",
+      "statement": "At Symphony Video I directed engineering of a distributed commercial product, working directly with customers on requirements; I subsequently coached teams at Derivco and VistaPrint.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble",
+        "ev-patent"
+      ],
+      "caveat": "The co-inventorship is separately documented; current team and client arrangements are unknown."
+    },
+    {
+      "id": "cl-blue",
+      "statement": "At BlueLionHeart I led architecture for real-time sensor ingestion, AWS-based processing, predictive monitoring and automated infrastructure alerts.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv"
+      ],
+      "caveat": "Startup engineering experience; no unverified throughput or prediction accuracy is asserted."
+    },
+    {
+      "id": "cl-ai",
+      "statement": "I use AI coding agents daily in a contract-driven process spanning design, bounded implementation, independent review and test evidence. AgentKit makes the process inspectable.",
+      "kind": "documented",
+      "evidence": [
+        "ev-agent",
+        "ev-atlas"
+      ],
+      "caveat": "AI-assisted development with ownership of decisions and verification; no claim of experience with Wizeline’s particular toolchain."
+    },
+    {
+      "id": "cl-english",
+      "statement": "I have worked for years in English-speaking engineering organizations and held senior technical and client-facing roles in the United States and Spain.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble"
+      ],
+      "caveat": "Professional fluency; no formal language test or certificate asserted."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "m-years",
+      "value": "20+ Years",
+      "label": "Software Engineering",
+      "scope": "Commercial and independent career experience.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-division",
+      "value": "~430",
+      "label": "Projects",
+      "scope": "Approximate division scope of the Derivco delivery framework.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-teams",
+      "value": "8 Teams",
+      "label": "Delivery Adoption",
+      "scope": "Approximate 60 engineers across eight Derivco teams; not direct reports.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r-async",
+      "group": "Distributed Systems and Events",
+      "text": "Choose synchronous or asynchronous communication, coupling, fault isolation and scaling based on workload trade-offs."
+    },
+    {
+      "id": "r-consistency",
+      "group": "Distributed Systems and Events",
+      "text": "Handle dual writes, transactional consistency and message processing guarantees across boundaries."
+    },
+    {
+      "id": "r-resilience",
+      "group": "Distributed Systems and Events",
+      "text": "Design recovery for partial failures, partitions and cascading outages beyond basic retries."
+    },
+    {
+      "id": "r-design",
+      "group": "System Design and Communication",
+      "text": "Lead architecture from ambiguous business requirements for complex banking scenarios."
+    },
+    {
+      "id": "r-communication",
+      "group": "System Design and Communication",
+      "text": "Communicate architectural reasoning visually and verbally during technical refinements."
+    },
+    {
+      "id": "r-dotnet",
+      "group": "Software Delivery and Engineering Standards",
+      "text": "Write, maintain and test production-grade high-throughput and secure .NET/C# backends."
+    },
+    {
+      "id": "r-cloud",
+      "group": "Software Delivery and Engineering Standards",
+      "text": "Work with distributed cloud infrastructure, containers, delivery pipelines and observability."
+    },
+    {
+      "id": "r-testing",
+      "group": "Software Delivery and Engineering Standards",
+      "text": "Build meaningful tests for asynchronous and distributed integration boundaries."
+    },
+    {
+      "id": "r-seniority",
+      "group": "Required Experience",
+      "text": "Senior production enterprise backend experience in modern .NET/C#."
+    },
+    {
+      "id": "r-distributed-cloud",
+      "group": "Required Experience",
+      "text": "Cloud application development with containerization, networking, infrastructure provisioning and CI/CD."
+    },
+    {
+      "id": "r-messaging",
+      "group": "Required Experience",
+      "text": "Practical distributed messaging, event streams and operational challenges."
+    },
+    {
+      "id": "r-english",
+      "group": "Required Experience",
+      "text": "Fluent English (C1), spontaneous technical discussion and ambiguity resolution."
+    },
+    {
+      "id": "r-ai",
+      "group": "Preferred Experience",
+      "text": "Use AI-assisted development effectively in the daily engineering workflow."
+    },
+    {
+      "id": "r-cards",
+      "group": "Preferred Experience",
+      "text": "Payment cards experience as an advantage."
+    },
+    {
+      "id": "r-kubernetes",
+      "group": "Preferred Experience",
+      "text": "Kubernetes, especially Azure Kubernetes Service."
+    },
+    {
+      "id": "r-storage",
+      "group": "Preferred Experience",
+      "text": "Azure storage technologies."
+    },
+    {
+      "id": "r-monitoring",
+      "group": "Preferred Experience",
+      "text": "Monitoring and alerting, ideally Azure Application Insights."
+    },
+    {
+      "id": "r-why",
+      "group": "Engineering Judgment",
+      "text": "Explain why a design choice is right for this workload, not just how a tool works."
+    },
+    {
+      "id": "r-first-principles",
+      "group": "Engineering Judgment",
+      "text": "Reason from network boundaries, transactional state and idempotency."
+    },
+    {
+      "id": "r-failure-first",
+      "group": "Engineering Judgment",
+      "text": "Anticipate network drops, service outages and duplicate events; implement safeguards."
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "r-async",
+      "status": "direct",
+      "summary": "Commercial AWS notification separation and Azure messaging, plus explicit current service boundaries.",
+      "claims": [
+        "cl-net",
+        "cl-azure",
+        "cl-contracts"
+      ],
+      "boundary": "Exact banking traffic and business invariants are not known."
+    },
+    {
+      "requirement": "r-consistency",
+      "status": "direct",
+      "summary": "Implemented .NET outbox/inbox transaction handling and duplicate suppression with source-visible tests.",
+      "claims": [
+        "cl-dispatch",
+        "cl-tests"
+      ],
+      "boundary": "Database transaction semantics are not exactly-once behavior at external payment providers."
+    },
+    {
+      "requirement": "r-resilience",
+      "status": "direct",
+      "summary": "Capped backoff, poisoned states, migration holds, lost claims, drain behavior and incident suppression are concrete current examples.",
+      "claims": [
+        "cl-dispatch",
+        "cl-tests",
+        "cl-telemetry"
+      ],
+      "boundary": "Target production failure drills and SLAs remain to be learned."
+    },
+    {
+      "requirement": "r-design",
+      "status": "transferable",
+      "summary": "Commercial payment engineering, client-led architecture, trading systems and independent architecture were delivered hands-on.",
+      "claims": [
+        "cl-payments",
+        "cl-leadership",
+        "cl-azure",
+        "cl-contracts"
+      ],
+      "boundary": "Banking core, issuing and ledger ownership are not established."
+    },
+    {
+      "requirement": "r-communication",
+      "status": "direct",
+      "summary": "Client requirements, technical escalation, design documentation and public Project Atlas diagrams.",
+      "claims": [
+        "cl-leadership",
+        "cl-payments",
+        "cl-contracts",
+        "cl-english"
+      ],
+      "boundary": "Happy to discuss decisions live, not to substitute prose for practical understanding."
+    },
+    {
+      "requirement": "r-dotnet",
+      "status": "direct",
+      "summary": "Commercial .NET in payments, trading, diagnostics and line-of-business systems; current .NET platform.",
+      "claims": [
+        "cl-years",
+        "cl-payments",
+        "cl-commercial",
+        "cl-azure",
+        "cl-dispatch"
+      ],
+      "boundary": "Production commercial work is established; no unverified throughput figures claimed."
+    },
+    {
+      "requirement": "r-cloud",
+      "status": "direct",
+      "summary": "Azure/AWS, container/serverless deployments, IaC and shared CI; actual App Insights and OpenTelemetry examples.",
+      "claims": [
+        "cl-cloud",
+        "cl-division",
+        "cl-insights",
+        "cl-telemetry"
+      ],
+      "boundary": "Specific client infrastructure and authorization boundaries require onboarding."
+    },
+    {
+      "requirement": "r-testing",
+      "status": "direct",
+      "summary": "Derivco TDD and testing templates; current dispatcher failure-path and schema-drift tests.",
+      "claims": [
+        "cl-azure",
+        "cl-tests",
+        "cl-dispatch"
+      ],
+      "boundary": "Evidence includes test source, not a fresh execution of every historical suite."
+    },
+    {
+      "requirement": "r-seniority",
+      "status": "direct",
+      "summary": "20+ years of engineering; commercial .NET and current .NET platform work.",
+      "claims": [
+        "cl-years",
+        "cl-payments",
+        "cl-azure",
+        "cl-commercial"
+      ],
+      "boundary": "No claim that all career years were on the current .NET runtime."
+    },
+    {
+      "requirement": "r-distributed-cloud",
+      "status": "direct",
+      "summary": "AWS/ECS, Azure ARM and delivery templates, Docker and OpenTofu deployment infrastructure.",
+      "claims": [
+        "cl-cloud",
+        "cl-division",
+        "cl-net"
+      ],
+      "boundary": "Includes commercial hands-on AKS work and public Azure automation."
+    },
+    {
+      "requirement": "r-messaging",
+      "status": "direct",
+      "summary": "Azure Service Bus, AWS SNS and internal outbox/inbox dispatch.",
+      "claims": [
+        "cl-azure",
+        "cl-net",
+        "cl-dispatch"
+      ],
+      "boundary": "Specific Kafka/event-stream platform experience is not asserted."
+    },
+    {
+      "requirement": "r-english",
+      "status": "direct",
+      "summary": "Long professional history in the US and English-speaking technical leadership.",
+      "claims": [
+        "cl-english",
+        "cl-leadership"
+      ],
+      "boundary": "Professional fluency, not a claimed formal certificate."
+    },
+    {
+      "requirement": "r-ai",
+      "status": "direct",
+      "summary": "AgentKit and daily Claude Code/Codex workflow with explicit architecture, review and acceptance gates.",
+      "claims": [
+        "cl-ai"
+      ],
+      "boundary": "Not claiming the client uses the same process."
+    },
+    {
+      "requirement": "r-cards",
+      "status": "direct",
+      "summary": "Hands-on commercial card-payment engineering at VistaPrint across the frontend, .NET backend and AWS microservices.",
+      "claims": [
+        "cl-payments"
+      ],
+      "boundary": "Commercial e-commerce payment integration; the client’s specific banking and provider architecture would be learned in context."
+    },
+    {
+      "requirement": "r-kubernetes",
+      "status": "direct",
+      "summary": "Hands-on Azure Kubernetes Service work at Derivco, including running checks in AKS; reusable AKS/KEDA pipeline automation.",
+      "claims": [
+        "cl-azure",
+        "cl-cloud",
+        "cl-aks"
+      ],
+      "boundary": "Former employer cluster and workload details are private."
+    },
+    {
+      "requirement": "r-storage",
+      "status": "partial",
+      "summary": "Storage account SAS helper, Azure infrastructure and SQL databases; AWS S3.",
+      "claims": [
+        "cl-storage",
+        "cl-cloud"
+      ],
+      "boundary": "Exact Azure Storage services and production usage to clarify."
+    },
+    {
+      "requirement": "r-monitoring",
+      "status": "direct",
+      "summary": "NetAssure actually implements Application Insights and notifications; current Platform adds OpenTelemetry and alerting/incident state.",
+      "claims": [
+        "cl-insights",
+        "cl-telemetry",
+        "cl-blue"
+      ],
+      "boundary": "No current commercial monitoring SLO asserted."
+    },
+    {
+      "requirement": "r-why",
+      "status": "direct",
+      "summary": "NetAssure’s separated notification workload, explicit service contracts and durable dispatch illustrate the decisions.",
+      "claims": [
+        "cl-net",
+        "cl-contracts",
+        "cl-dispatch"
+      ],
+      "boundary": "Example banking choices below are proposed, conditional on actual constraints."
+    },
+    {
+      "requirement": "r-first-principles",
+      "status": "direct",
+      "summary": "Transactional handler/inbox and retry semantics, versioned state and service boundaries.",
+      "claims": [
+        "cl-dispatch",
+        "cl-tests",
+        "cl-contracts"
+      ],
+      "boundary": "No claim of exactly-once delivery across arbitrary networks."
+    },
+    {
+      "requirement": "r-failure-first",
+      "status": "direct",
+      "summary": "Code-visible claim recovery and duplicate suppression, failure-path regression tests and durable incident handling.",
+      "claims": [
+        "cl-dispatch",
+        "cl-tests",
+        "cl-telemetry"
+      ],
+      "boundary": "Proposed banking tests must be tied to the actual payment flow."
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-overlap",
+      "title": "The Engineering Problem We Have in Common",
+      "blocks": [
+        {
+          "id": "full-overlap-intro",
+          "kind": "text",
+          "paragraphs": [
+            "You need a Staff/Tech Lead engineer who can take ambiguous banking requirements, reason about distributed systems, and still implement production-quality C# rather than stop at the architecture diagram. I have spent much of my career doing precisely that kind of work: building and evolving commercial software, leading technical decisions, and staying close to the code.",
+            "At VistaPrint I worked on commercial card payments end to end; at Derivco I combined technical leadership in trading systems with Azure and shared delivery engineering. NetAssure gave me direct experience architecting independently deployable integrations and notification services. The same architectural principles appear in the .NET systems I build today. I would like to bring that combination to your client’s banking work."
+          ]
+        },
+        {
+          "id": "full-overlap-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "m-years",
+            "m-division",
+            "m-teams"
+          ]
+        },
+        {
+          "id": "full-overlap-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-years",
+            "cl-payments",
+            "cl-azure",
+            "cl-leadership"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-payments",
+      "title": "Commercial Payments at VistaPrint",
+      "blocks": [
+        {
+          "id": "full-payment-history",
+          "kind": "text",
+          "paragraphs": [
+            "As Technical Lead in Barcelona, I led and coached an agile team responsible for critical payment systems. I worked hands-on across the frontend and backend, architecting and implementing card-payment methods and processes spanning a React frontend, .NET Web API, AWS microservices and SQL Server/MySQL; I was also the escalation point for architectural decisions, integration and delivery standards.",
+            "That is a customer-facing e-commerce environment in which a failed or ambiguous payment affects a real transaction. I do not need to be taught why payment states, security and operational clarity matter. I would bring that hands-on payment experience while learning your banking client’s specific money-movement, provider and reconciliation boundaries."
+          ]
+        },
+        {
+          "id": "full-payments-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-payments"
+          ]
+        },
+        {
+          "id": "full-payments-judgment",
+          "kind": "text",
+          "paragraphs": [
+            "When a customer initiates a payment, the question is what state can be reported truthfully at that moment. A synchronous acceptance response and an eventual settlement outcome are different things. If a network response is lost, “try again” is not a safe business operation unless the uniqueness and outcome contract is explicit. That is the kind of architecture conversation I want to have with the team."
+          ],
+          "heading": "A Payment-System Design Question"
+        }
+      ]
+    },
+    {
+      "id": "full-dispatch",
+      "title": "Reliable Messaging and Transaction Boundaries",
+      "blocks": [
+        {
+          "id": "full-dispatch-intro",
+          "kind": "text",
+          "paragraphs": [
+            "Reliable distributed work starts from what can be committed atomically, not from what a broker marketing page promises. My current [Platform outbox dispatcher](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs) is a concrete .NET example. It claims a due message, records the inbox entry before invoking each consumer handler in a database transaction, and uses that record to suppress a duplicate if successful handling is replayed. A failed transactional handler does not leave a committed inbox entry that would wrongly suppress its retry.",
+            "The dispatch policy includes capped backoff and explicit permanent-failure handling. Lost claims can lead to redelivery, so the inbox is part of correctness, not a promise that delivery never repeats. I separate a transactional local state change from a side effect outside that database. An external card provider must have its own idempotency/reconciliation contract; no choice of queue magically makes the network transactional."
+          ]
+        },
+        {
+          "id": "full-dispatch-diagram",
+          "kind": "diagram",
+          "caption": "Platform Dispatch and Transactional Inbox — Simplified Implemented Model",
+          "source": "flowchart TD\nA[\"Due outbox message\"] --> B[\"Claim message\"]\nB --> C{\"Inbox already recorded?\"}\nC -->|Yes| G[\"Skip duplicate effect\"]\nC -->|No| D[\"Record inbox and run handler\"]\nD --> E{\"Database transaction commits?\"}\nE -->|Yes| H\nE -->|No| F[\"Rollback and retry policy\"]\nF --> A\nG --> H[\"Finalize claimed state\"]"
+        },
+        {
+          "id": "full-dispatch-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-dispatch",
+            "cl-tests"
+          ]
+        },
+        {
+          "id": "full-failure-table",
+          "kind": "table",
+          "caption": "Failure Scenarios and Existing Engineering Evidence",
+          "columns": [
+            "Scenario",
+            "Design Response",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "Handler fails after inbox insert",
+              "Rollback prevents the inbox falsely suppressing the next attempt.",
+              "[Dispatch failure-path tests](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/tests/SubZeroDev.Platform.Tests/OutboxDispatchTests.cs)"
+            ],
+            [
+              "Transient failure",
+              "Backoff with a ceiling and bounded attempts.",
+              "[Dispatcher implementation](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs)"
+            ],
+            [
+              "Permanent failure",
+              "Poison explicitly; do not retry an unrecoverable fault forever.",
+              "[Dispatch failure-path tests](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/tests/SubZeroDev.Platform.Tests/OutboxDispatchTests.cs)"
+            ],
+            [
+              "Worker loses claim",
+              "Report lost claim; subsequent duplicate processing must be safe.",
+              "[Dispatcher implementation](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs)"
+            ],
+            [
+              "Provider accepted payment, response lost",
+              "Proposed: preserve request identity, query authoritative status and reconcile uncertain outcomes.",
+              "Design discussion, not a deployed banking claim."
+            ]
+          ]
+        },
+        {
+          "id": "full-tests-quality",
+          "kind": "text",
+          "paragraphs": [
+            "The test suite encodes concrete failure behavior, rather than only testing the happy path. This includes failed-handler rollback and retry, transient versus permanent problems, migration holds and graceful shutdown. These are source-inspected regression cases in an independently developed platform, not a claimed new bank-system test run."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-netassure",
+      "title": "Commercial Distributed Architecture Before AI",
+      "blocks": [
+        {
+          "id": "full-netassure-intro",
+          "kind": "text",
+          "paragraphs": [
+            "At Inventive Group I independently architected and implemented [NetAssure](https://subzerodev.com/consulting/case-studies/netassure/), a commercial network-assurance product with device monitoring, reporting, alerts and support cases. The Angular client and a TypeScript/Node REST API used MariaDB and integrated Zabbix and Salesforce; a separately packaged AWS Lambda/SNS notification service let alerting run independently from the user-facing API.",
+            "That separation was not abstraction for abstraction’s sake. The user-facing path and asynchronous notification path have different timing and failure characteristics. The public historical [SNS adapter](https://github.com/The-Running-Dev/Demo-NetAssure/blob/master/NotificationService/services/aws-sns.service.ts) actually publishes messages and handles the broker response. It is not a claim of exactly-once SNS delivery."
+          ]
+        },
+        {
+          "id": "full-net-diagram",
+          "kind": "diagram",
+          "caption": "NetAssure Components and Integration Boundaries — Historical Architecture",
+          "source": "flowchart TD\nUI[\"Angular client\"] --> API[\"Node REST API\"]\nAPI --> DB[\"MariaDB\"]\nAPI --> Z[\"Zabbix\"]\nAPI --> SF[\"Salesforce\"]\nNS[\"Lambda notification service\"] --> SNS[\"SNS\"]\nNS --> AI[\"Application Insights\"]"
+        },
+        {
+          "id": "full-net-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-net",
+            "cl-insights"
+          ]
+        },
+        {
+          "id": "full-net-other",
+          "kind": "text",
+          "paragraphs": [
+            "The separate [Application Insights logging adapter](https://github.com/The-Running-Dev/Demo-NetAssure/blob/master/NotificationService/services/log.service.ts) initializes Microsoft’s telemetry package, collects request, dependency, exception and performance signals, and enables retry caching. I have used this technology in actual commercial code, as well as integrating newer observability tooling now."
+          ],
+          "heading": "Application Insights Is Not Just a CV Keyword"
+        }
+      ]
+    },
+    {
+      "id": "full-azure",
+      "title": "Azure, Delivery, and Enterprise Engineering",
+      "blocks": [
+        {
+          "id": "full-azure-history",
+          "kind": "text",
+          "paragraphs": [
+            "At Derivco Sports I led within the Trading Division while contributing to technical delivery across .NET, Azure Service Bus, Azure Functions, App Service, ARM, SQL, and PowerShell/Bash. I initiated and championed the move away from GUI-configured CI/CD toward version-controlled Azure DevOps YAML, then co-developed and dogfooded reusable templates with other contributors.",
+            "The [shared delivery initiative](https://subzerodev.com/consulting/case-studies/derivco/) helped standardize delivery across approximately 430 projects in eight teams, roughly 60 engineers. Those numbers represent adoption scope; they do not represent my direct reports. The objective was to make build, test, deployment, infrastructure and operational practices repeatable while leaving teams free to own their own software."
+          ]
+        },
+        {
+          "id": "full-azure-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "m-division",
+            "m-teams"
+          ]
+        },
+        {
+          "id": "full-azure-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-azure",
+            "cl-division",
+            "cl-cloud",
+            "cl-aks",
+            "cl-storage"
+          ]
+        },
+        {
+          "id": "full-cloud-scope",
+          "kind": "text",
+          "paragraphs": [
+            "My [public Azure templates](https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates) include a concrete [AKS/KEDA automation task](https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates/blob/main/Common/aks.yml) and [storage-account SAS helper](https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates/blob/main/Common/Scripts/Functions/New-StorageAccountSAS.ps1). I used AKS hands-on at Derivco, including running checks in AKS, and have broader containerized cloud and deployment experience including AWS ECS. The public task illustrates my AKS automation; the storage helper illustrates a separate storage capability."
+          ]
+        },
+        {
+          "id": "full-cloud-table",
+          "kind": "table",
+          "caption": "Cloud and Delivery Experience",
+          "columns": [
+            "Capability",
+            "Commercial or Independent Evidence"
+          ],
+          "rows": [
+            [
+              "Azure",
+              ".NET systems, Service Bus, Functions, App Service, ARM, Azure DevOps at Derivco"
+            ],
+            [
+              "AWS",
+              "Commercial payments, EC2/RDS/S3, Lambda/SNS/ECS and containerized NetAssure"
+            ],
+            [
+              "Container and IaC",
+              "Docker/ECS; current OpenTofu and reproducible self-hosted application deployment"
+            ],
+            [
+              "Delivery Gates",
+              "Version-controlled delivery, TDD, reusable pipelines and independent acceptance"
+            ],
+            [
+              "AKS and Storage",
+              "Hands-on AKS at Derivco; public AKS/KEDA task and storage SAS helper"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-observability",
+      "title": "Observability, Recovery, and Security",
+      "blocks": [
+        {
+          "id": "full-obs-text",
+          "kind": "text",
+          "paragraphs": [
+            "An operator needs to answer what failed, where the operation stopped, and whether it is safe to retry. The [Platform observability documentation](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/docs/docs/observability.md) describes shared OpenTelemetry logs, traces and metrics, optional OTLP export, redacted structured logs and a bounded nonblocking logging buffer. These choices keep the telemetry path from becoming an additional source of application failure.",
+            "I also built a [stateful incident-triage workflow](https://blog.subzerodev.com/an-outage-is-not-an-invitation-to-create-more-noise/) around Uptime Kuma and infrastructure issues. Durable incident identity and recovery state reduce repeated alerts and distinguish observed failure from generated explanations. Notification delivery and ledger recording are separate side effects; the workflow deliberately makes that distinction visible. AI can summarize evidence, but an explanation is not authorization to remediate."
+          ]
+        },
+        {
+          "id": "full-obs-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-telemetry",
+            "cl-insights",
+            "cl-blue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-architecture",
+      "title": "Architecture That Teams Can Understand",
+      "blocks": [
+        {
+          "id": "full-arch-text",
+          "kind": "text",
+          "paragraphs": [
+            "I have been responsible for architecture and technical communication throughout my career: interpreting customer requirements as Director of Software Engineering at Symphony Video, setting reference architectures at Contec, steering product R&D at MXToolbox, and leading payment and trading engineers in Barcelona.",
+            "My current [Project Atlas V2](https://blog.subzerodev.com/emergent-architecture-and-the-master-plan-i-never-wrote-v2/) maps actual relationships among service contracts, product consumers and infrastructure. [ServiceContract](https://github.com/The-Running-Dev/SubZeroDev.ServiceContract) keeps cross-process schemas generated from their source of truth; [GameEngine](https://github.com/The-Running-Dev/SubZeroDev.GameEngine) implements versioned state and deterministic replay. The transferable engineering lesson is making state and compatibility explicit so teams can independently change components. Neither is represented as a bank ledger."
+          ]
+        },
+        {
+          "id": "full-arch-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-contracts",
+            "cl-leadership",
+            "cl-english",
+            "cl-commercial"
+          ]
+        },
+        {
+          "id": "full-career-table",
+          "kind": "table",
+          "caption": "Additional Commercial Experience",
+          "columns": [
+            "Role",
+            "Relevant Contribution"
+          ],
+          "rows": [
+            [
+              "BlueLionHeart — Co-Founder & Lead Engineer",
+              "Real-time AWS sensor ingestion, predictive monitoring, processing and proactive alerts."
+            ],
+            [
+              "Inventive — Principal Engineer",
+              "NetAssure integrations, notification isolation, deployment; MVP opened new business."
+            ],
+            [
+              "Contec — Senior Architect",
+              "AWS-hosted internal .NET applications, design standards, BI and database delivery."
+            ],
+            [
+              "MXToolbox — Technical Architect",
+              "Customer-facing flagship network diagnostics: product R&D, specifications, implementation and testing."
+            ],
+            [
+              "Revionics — Software Architect",
+              "Mission-critical retail pricing and markdown software, SQL Server and VoltDB prototypes."
+            ],
+            [
+              "Symphony Video — Director of Software Engineering",
+              "Distributed commercial video product, customer requirements and install/upgrade automation; [patent co-inventorship](https://patents.google.com/patent/US9262545B2/en)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-ai",
+      "title": "AI-Assisted Engineering With Explicit Accountability",
+      "blocks": [
+        {
+          "id": "full-ai-text",
+          "kind": "text",
+          "paragraphs": [
+            "I use AI tools throughout the development process, but I do not delegate architectural intent or the definition of correctness. [AgentKit](https://github.com/The-Running-Dev/SubZeroDev.AgentKit) is the reusable workflow I built around a written brief, architecture, contractual invariants, bounded implementation slices, independent review, test evidence and exact-revision CI checks.",
+            "For banking software, that discipline is particularly relevant. I would use agents to explore options, implement bounded changes and add failure-path tests while keeping transactional semantics, security, acceptance criteria and production approval explicit. The technology can improve delivery, but it does not make an invalid financial operation valid."
+          ]
+        },
+        {
+          "id": "full-ai-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-proposal",
+      "title": "How I Would Approach Your Banking Client",
+      "blocks": [
+        {
+          "id": "full-proposal-intro",
+          "kind": "text",
+          "paragraphs": [
+            "I would begin with a real business journey and its invariants, not with a decision to introduce a broker or another microservice. The actual banking architecture, card-provider contracts, risk model and operational objectives need to come from your team. The following is how I would reason through a representative payment command, not a description of your existing platform."
+          ]
+        },
+        {
+          "id": "full-proposal-diagram",
+          "kind": "diagram",
+          "caption": "Proposed Payment Command Boundary — Illustrative, Not a Banking Implementation",
+          "source": "flowchart TD\nA[\"Client submits stable request ID\"] --> B[\"Validate and authorize\"]\nB --> C[\"Commit payment intent and outbox\"]\nC --> D[\"Return accepted state\"]\nC --> E[\"Dispatch durable work\"]\nE --> F[\"Call provider with stable key\"]\nF --> G{\"Outcome known?\"}\nG -->|Yes| H[\"Record confirmed state\"]\nG -->|No| I[\"Query status or reconcile\"]\nI --> H"
+        },
+        {
+          "id": "full-proposal-invariants",
+          "kind": "list",
+          "items": [
+            "**Choose Communication by Semantics:** use synchronous calls for work requiring a timely answer and async for independent, long-running or fan-out processing.",
+            "**State and Idempotency:** use stable operation identifiers, explicit state transitions, local transactions and duplicate-safe consumers; distinguish accepted from confirmed.",
+            "**Uncertain Outcomes:** do not assume timeout means failure. Consult authoritative provider state and reconcile; impose bounded retries, time budgets and controlled recovery.",
+            "**Operational Isolation:** limit queues and concurrency, monitor lag, latency and business outcomes; distinguish a failing dependency from the health of the whole system.",
+            "**Verification:** test duplicates, crashes before and after commit, lost responses, delayed and reordered events, retry exhaustion, concurrency, unauthorized access and safe recovery."
+          ]
+        },
+        {
+          "id": "full-proposal-close",
+          "kind": "text",
+          "paragraphs": [
+            "I would work with the team to turn this reasoning into an appropriate design and thin, tested implementation that meets the client’s actual needs. The goal is not to introduce every pattern I know. It is to be able to explain why each boundary exists, demonstrate that the system recovers correctly, and keep it maintainable."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-mapping",
+      "title": "Requirements and Supporting Evidence",
+      "blocks": [
+        {
+          "id": "full-map-intro",
+          "kind": "text",
+          "paragraphs": [
+            "This is the mapping from the advertised role to my work, including where I would need to understand the client’s context in more detail. Direct evidence, transferable evidence and partial evidence describe the documented match, not a score."
+          ]
+        },
+        {
+          "id": "full-map-distributed",
+          "kind": "requirements",
+          "requirements": [
+            "r-async",
+            "r-consistency",
+            "r-resilience"
+          ]
+        },
+        {
+          "id": "full-map-design",
+          "kind": "requirements",
+          "requirements": [
+            "r-design",
+            "r-communication"
+          ]
+        },
+        {
+          "id": "full-map-software",
+          "kind": "requirements",
+          "requirements": [
+            "r-dotnet",
+            "r-cloud",
+            "r-testing"
+          ]
+        },
+        {
+          "id": "full-map-required",
+          "kind": "requirements",
+          "requirements": [
+            "r-seniority",
+            "r-distributed-cloud",
+            "r-messaging",
+            "r-english"
+          ]
+        },
+        {
+          "id": "full-map-preferred",
+          "kind": "requirements",
+          "requirements": [
+            "r-ai",
+            "r-cards",
+            "r-kubernetes",
+            "r-storage",
+            "r-monitoring"
+          ]
+        },
+        {
+          "id": "full-map-judgment",
+          "kind": "requirements",
+          "requirements": [
+            "r-why",
+            "r-first-principles",
+            "r-failure-first"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-close",
+      "title": "Why I Want to Work With You",
+      "blocks": [
+        {
+          "id": "full-close-text",
+          "kind": "text",
+          "paragraphs": [
+            "What interests me about the role is the combination of hands-on .NET, architectural reasoning and the real consequences of getting distributed payment systems wrong. I have experience in commercial payment software, cloud delivery, messaging, customer-led architecture and technical leadership, and I continue to build these foundations today. I would welcome a collaborative technical discussion around an actual problem, with architecture choices, implementation and recovery considered together."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "ov-overlap",
+          "title": "The Overlap",
+          "blocks": [
+            {
+              "id": "ov-intro",
+              "kind": "text",
+              "paragraphs": [
+                "You need a hands-on .NET technical lead who can reason about distributed payment systems and design for failure. That is where my commercial experience and current engineering work intersect."
+              ]
+            },
+            {
+              "id": "ov-proof",
+              "kind": "list",
+              "items": [
+                "**Commercial Payments:** VistaPrint payments technical lead, hands-on card-payment engineering across React, .NET and AWS.",
+                "**Azure and Messaging:** Derivco Trading Division, hands-on Azure Kubernetes Service, Service Bus and shared delivery across approximately 430 projects and eight teams.",
+                "**Consistency and Recovery:** my current .NET Platform implements durable outbox/inbox dispatch, duplicate suppression and failure-path tests.",
+                "**Observability and Engineering Judgment:** commercial NetAssure with AWS SNS and Application Insights; current OpenTelemetry and AI-assisted engineering."
+              ]
+            },
+            {
+              "id": "ov-close",
+              "kind": "text",
+              "paragraphs": [
+                "I would like to bring that combination to your banking client: practical architecture, tested C# and clear technical decisions."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "4–5 minutes",
+      "sections": [
+        {
+          "id": "mid-overlap",
+          "title": "The Role We Have in Common",
+          "blocks": [
+            {
+              "id": "mid-opening",
+              "kind": "text",
+              "paragraphs": [
+                "Wizeline is looking for a hands-on Staff/Tech Lead who can design distributed banking systems, explain the trade-offs clearly, and deliver production-quality .NET. My most relevant work spans commercial payments at VistaPrint, trading and Azure delivery at Derivco, commercial distributed integrations at Inventive, and current .NET platform engineering."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-commercial",
+          "title": "Payments, Messaging, and Commercial Systems",
+          "blocks": [
+            {
+              "id": "mid-commercial-text",
+              "kind": "text",
+              "paragraphs": [
+                "At VistaPrint in Barcelona I led an agile team developing critical card-payment methods and processes across React, .NET Web API, AWS microservices and SQL. I acted as architectural escalation point and coordinated integration and delivery. This is direct customer-facing commercial card-payment engineering across the frontend and backend.",
+                "At Derivco Sports I worked in the Trading Division with .NET, Azure Service Bus, Functions, App Service and ARM. At Inventive I independently architected commercial [NetAssure](https://subzerodev.com/consulting/case-studies/netassure/), a network-assurance application with a client, API, database and separate AWS Lambda/SNS notification service. Its [Application Insights adapter](https://github.com/The-Running-Dev/Demo-NetAssure/blob/master/NotificationService/services/log.service.ts) directly collects request, performance, dependency and exception telemetry."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-consistency",
+          "title": "Designing for Consistency and Failure",
+          "blocks": [
+            {
+              "id": "mid-consistency-text",
+              "kind": "text",
+              "paragraphs": [
+                "The most directly relevant modern code in my portfolio is the [Platform .NET outbox dispatcher](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs). It claims durable work, records consumer inbox state inside the database transaction, and suppresses duplicate handling; failed transactions roll back the inbox so a retry can run. Backoff is bounded and permanent failures have an explicit path. This is a practical example of why an outbox and inbox are useful, and why they do not guarantee exactly-once external message delivery."
+              ]
+            },
+            {
+              "id": "mid-dispatch-diagram",
+              "kind": "diagram",
+              "caption": "Implemented Dispatcher — Transaction and Retry Boundary",
+              "source": "flowchart TD\nA[\"Claim durable message\"] --> B{\"Inbox record exists?\"}\nB -->|Yes| E[\"Skip duplicate effect\"]\nB -->|No| C[\"Inbox and handler transaction\"]\nC -->|Commit| F\nC -->|Rollback| D[\"Bounded retry or poison\"]\nE --> F[\"Finalize claimed state\"]"
+            },
+            {
+              "id": "mid-failure-text",
+              "kind": "text",
+              "paragraphs": [
+                "The [regression cases](https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/tests/SubZeroDev.Platform.Tests/OutboxDispatchTests.cs) cover rollback, backoff, poison handling, shutdown, migration holds and lost claims. For a payment provider, I would extend these principles to stable request identities and explicit unknown-outcome reconciliation rather than pretending that a timeout necessarily means the provider did nothing."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-azure",
+          "title": "Cloud Delivery Across Teams",
+          "blocks": [
+            {
+              "id": "mid-division-metrics",
+              "kind": "metrics",
+              "metrics": [
+                "m-division",
+                "m-teams"
+              ]
+            },
+            {
+              "id": "mid-azure-text",
+              "kind": "text",
+              "paragraphs": [
+                "I initiated the [Derivco shared delivery initiative](https://subzerodev.com/consulting/case-studies/derivco/), helping move the division from GUI-configured CI/CD to reusable version-controlled Azure DevOps pipelines across approximately 430 projects, eight teams and 60 engineers. At Inventive I delivered Docker/ECS and serverless systems on AWS; my current infrastructure is managed declaratively with OpenTofu, containers and reusable workflows.",
+                "At Derivco I also worked hands-on with AKS, including running checks in AKS. The public Azure pipeline examples include an AKS/KEDA task and storage-account SAS helper. I also have direct experience integrating Application Insights and current OpenTelemetry instrumentation."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-judgment",
+          "title": "Engineering Judgment, Communication, and AI",
+          "blocks": [
+            {
+              "id": "mid-judgment-text",
+              "kind": "text",
+              "paragraphs": [
+                "My commercial roles involved direct customer requirements, design specifications, team coaching and technical escalation. I spent years working in English-speaking organizations in the United States and Spain. [Project Atlas V2](https://blog.subzerodev.com/emergent-architecture-and-the-master-plan-i-never-wrote-v2/) shows how I communicate and document real system relationships; [ServiceContract](https://github.com/The-Running-Dev/SubZeroDev.ServiceContract) provides code-backed proof of explicit cross-process boundaries.",
+                "AI-assisted development is my everyday workflow. [AgentKit](https://github.com/The-Running-Dev/SubZeroDev.AgentKit) supports written architecture and invariants, bounded implementation, independent review and test evidence. I would apply that discipline to the client’s actual financial and operational constraints rather than use AI to generate unreviewed payment behavior."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-close",
+          "title": "What I Would Do With You",
+          "blocks": [
+            {
+              "id": "mid-close-text",
+              "kind": "text",
+              "paragraphs": [
+                "I would start with the actual banking workflow: its source of truth, transaction boundaries, service dependencies and failure modes. Then I would choose synchronous versus asynchronous communication by semantics, define a precise contract for duplicate requests and uncertain outcomes, and prove the recovery behavior with integration tests and operational signals. I would be happy to discuss a realistic system design together and then implement the software."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
