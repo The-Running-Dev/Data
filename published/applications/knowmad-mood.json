@@ -1,0 +1,1517 @@
+{
+  "schemaVersion": 1,
+  "id": "knowmad-mood-technical-leader-enterprise-architect",
+  "slug": "knowmad-mood",
+  "title": "Why We Should Work Together",
+  "description": "Enterprise architecture, commercial modernization, technical leadership and practical generative AI — mapped to knowmad mood’s Technical Leader / Enterprise Architect role.",
+  "reviewedOn": "2026-12-28",
+  "role": {
+    "company": "knowmad mood",
+    "title": "Technical Leader / Enterprise Architect",
+    "postingUrl": "https://knowmadmood.teamtailor.com/jobs/8911212-technical-leader-enterprise-architect-100-remoto",
+    "retrievedOn": "2026-12-28"
+  },
+  "links": [
+    {
+      "label": "Job Listing",
+      "href": "https://knowmadmood.teamtailor.com/jobs/8911212-technical-leader-enterprise-architect-100-remoto"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    },
+    {
+      "label": "Contact",
+      "href": "https://subzerodev.com/contact/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-cv",
+      "title": "Professional CV and Employment Record",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/cvData.json",
+      "access": "public",
+      "summary": "Commercial technical leadership and hands-on engineering across nine roles, including VistaPrint, Derivco, Inventive, MXToolbox and Symphony Video.",
+      "observedOn": "2026-12-28",
+      "limitation": "My professional account; former employers’ private code and internal metrics are not included."
+    },
+    {
+      "id": "ev-portfolio",
+      "title": "Commercial and Independent Project Catalogue",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/projects.json",
+      "access": "public",
+      "summary": "Curated record of historical commercial systems and independent projects, including cloud delivery, event processing, .NET and observability.",
+      "observedOn": "2026-12-28",
+      "limitation": "A catalogue entry is not a production SLA or customer-traffic measurement."
+    },
+    {
+      "id": "ev-derivco",
+      "title": "Derivco Shared Delivery Case Study",
+      "href": "https://subzerodev.com/consulting/case-studies/derivco/",
+      "access": "public",
+      "summary": "Division adoption of version-controlled shared Azure DevOps pipelines.",
+      "observedOn": "2026-12-28",
+      "limitation": "Approximately 430 projects, eight teams and 60 engineers are division scope, not my direct reports or service traffic."
+    },
+    {
+      "id": "ev-templates",
+      "title": "Reusable Azure DevOps Templates",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates",
+      "access": "public",
+      "summary": "Public generalized pipeline examples for builds, tests, Docker, Azure deployment and IaC.",
+      "observedOn": "2026-12-28",
+      "limitation": "Generalized examples, not former-employer deployment records."
+    },
+    {
+      "id": "ev-aks",
+      "title": "Azure Kubernetes and KEDA Pipeline Task",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates/blob/main/Common/aks.yml",
+      "access": "public",
+      "summary": "Azure CLI task authenticates to an AKS cluster and applies KEDA manifests.",
+      "observedOn": "2026-12-28",
+      "limitation": "Source-level AKS automation example, not a claim of operating a banking AKS estate."
+    },
+    {
+      "id": "ev-net",
+      "title": "NetAssure Commercial Product Case Study",
+      "href": "https://subzerodev.com/consulting/case-studies/netassure/",
+      "access": "public",
+      "summary": "Independently architected and implemented a commercial network-assurance system with an independently packaged notification component.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical commercial work; no current operating volume or customer SLO is asserted."
+    },
+    {
+      "id": "ev-sns",
+      "title": "NetAssure AWS SNS Notification Adapter",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/blob/master/NotificationService/services/aws-sns.service.ts",
+      "access": "public",
+      "summary": "Notification service publishes a message to SNS and propagates success/failure of the publish call.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical implementation; not evidence of exactly-once SNS delivery."
+    },
+    {
+      "id": "ev-insights",
+      "title": "NetAssure Application Insights Logging",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/blob/master/NotificationService/services/log.service.ts",
+      "access": "public",
+      "summary": "The notification service initializes Application Insights and configures request, dependency, performance and exception collection, event logging and disk retry caching.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical source evidence, not proof of a current Azure monitoring operation."
+    },
+    {
+      "id": "ev-outbox",
+      "title": "Platform .NET Outbox Dispatcher",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs",
+      "access": "public",
+      "summary": "Claims due messages, records inbox state inside the handler transaction, handles bounded retries and reports lost claims.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent implementation; transactional database effects do not guarantee exactly-once external side effects."
+    },
+    {
+      "id": "ev-dispatch-tests",
+      "title": "Platform Dispatch Failure-Path Tests",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/tests/SubZeroDev.Platform.Tests/OutboxDispatchTests.cs",
+      "access": "public",
+      "summary": "Regression cases cover retry backoff, permanent failure, poisoned messages, shutdown, migration holds, tenant inbox and failed handler rollback.",
+      "observedOn": "2026-12-28",
+      "limitation": "Tests inspected in source; not a new test-run receipt or bank-system certification."
+    },
+    {
+      "id": "ev-obs",
+      "title": "Platform Observability Contract and Implementation",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/main/docs/docs/observability.md",
+      "access": "public",
+      "summary": "Shared OpenTelemetry traces, metrics and structured redacted logs, optional OTLP export and nonblocking logging.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent platform; instrumentation does not by itself establish service SLOs."
+    },
+    {
+      "id": "ev-contract",
+      "title": "Versioned Cross-Process Service Contracts",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.ServiceContract",
+      "access": "public",
+      "summary": "Generated schemas and conformance gates keep .NET and Node service boundaries aligned with their source models.",
+      "observedOn": "2026-12-28",
+      "limitation": "Current independent work; not banking message schemas."
+    },
+    {
+      "id": "ev-agent",
+      "title": "AgentKit Contract-Driven Development",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit",
+      "access": "public",
+      "summary": "Architecture and acceptance criteria, bounded agent implementation, independent review and exact-head checks.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent workflow, not adoption at Wizeline."
+    },
+    {
+      "id": "ev-atlas",
+      "title": "Project Atlas V2 Architecture",
+      "href": "https://blog.subzerodev.com/emergent-architecture-and-the-master-plan-i-never-wrote-v2/",
+      "access": "public",
+      "summary": "Published diagrams of service, contract, hosting and consumer relationships across the independent portfolio.",
+      "observedOn": "2026-12-28",
+      "limitation": "Illustrates my own architecture; some components are still in development."
+    },
+    {
+      "id": "ev-ensemble",
+      "title": "Ensemble Video Commercial Product Case Study",
+      "href": "https://subzerodev.com/consulting/case-studies/ensemble-video/",
+      "access": "public",
+      "summary": "Commercial distributed video product, direct client requirements, engineering leadership and automated installation.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical case study and candidate account; not a currently operated service."
+    },
+    {
+      "id": "ev-patent",
+      "title": "Granted Distributed Video Management Patent",
+      "href": "https://patents.google.com/patent/US9262545B2/en",
+      "access": "public",
+      "summary": "Named co-inventor on a patent granted in 2016 for distributed video content management and sharing.",
+      "observedOn": "2026-12-28",
+      "limitation": "Co-invention, not sole authorship or a claim about today’s payment systems."
+    },
+    {
+      "id": "ev-vista",
+      "title": "Cimpress FY2023 Annual Report",
+      "href": "https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm",
+      "access": "public",
+      "summary": "Company-reported context for VistaPrint as a commercial e-commerce business.",
+      "observedOn": "2026-12-28",
+      "limitation": "Company-wide scale is not my team’s transaction count or throughput."
+    },
+    {
+      "id": "ev-mx",
+      "title": "MXToolbox Commercial Diagnostics",
+      "href": "https://mxtoolbox.com/aboutus.aspx",
+      "access": "public",
+      "summary": "Public context for a customer-facing network and email diagnostics service.",
+      "observedOn": "2026-12-28",
+      "limitation": "Commercial context; my responsibilities are in the CV."
+    },
+    {
+      "id": "ev-job",
+      "title": "knowmad mood Technical Leader / Enterprise Architect Vacancy",
+      "href": "https://knowmadmood.teamtailor.com/jobs/8911212-technical-leader-enterprise-architect-100-remoto",
+      "access": "public",
+      "summary": "Employer’s Valencia listing for a fully remote enterprise architecture and technical leadership role in the Generative AI Hub.",
+      "observedOn": "2026-12-28",
+      "limitation": "Requirements describe the vacancy, not the architecture of any specific client."
+    },
+    {
+      "id": "ev-plugin",
+      "title": "Language-Neutral Plugin Contracts",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.PluginContract",
+      "access": "public",
+      "summary": "Normative JSON schemas, manifest/result boundaries, conformance suites and independent version pins for plugins.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent work; not an external certification."
+    },
+    {
+      "id": "ev-git",
+      "title": "Scoped and Audited Git API and MCP",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitService",
+      "access": "public",
+      "summary": "HTTP API, MCP and operator console using named capabilities, repository and writable-path grants, and audited calls.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent implementation; does not assert a deployment at knowmad mood."
+    },
+    {
+      "id": "ev-memory",
+      "title": "Durable AI Context and Provenance",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit",
+      "access": "public",
+      "summary": "Versioned, inspectable AI memory; namespace selection, accepted observations, corrections, lexical retrieval and CLI/MCP/HTTP surfaces.",
+      "observedOn": "2026-12-28",
+      "limitation": "Semantic expansion is experimental; no claim that retrieval-quality gates have passed."
+    },
+    {
+      "id": "ev-tokens",
+      "title": "AgentKit Workflow Measurement",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/README.md",
+      "access": "public",
+      "summary": "Session measurement, offline baseline/candidate comparison, exact-head CI and bounded review workflows documented in the toolkit.",
+      "observedOn": "2026-12-28",
+      "limitation": "No invented cost-saving percentage or benchmark."
+    },
+    {
+      "id": "ev-contec",
+      "title": "Contec Business Intelligence Integration",
+      "href": "https://github.com/The-Running-Dev/Contec-BusinessIntelligence",
+      "access": "public",
+      "summary": "Historical project reference for evaluation and integration of reporting tooling.",
+      "observedOn": "2026-12-28",
+      "limitation": "Commercial CV records the broader architecture and evaluation work."
+    },
+    {
+      "id": "ev-rabbit",
+      "title": "Derivco Starter RabbitMQ Adapter",
+      "href": "https://github.com/The-Running-Dev/Starter.Stage3/blob/master/Starter.MessageBus.RabbitMQ/RabbitMessageBus.cs",
+      "access": "public",
+      "summary": "Historical C# adapter using RabbitMQ.Client: connection, queue declaration, JSON publishing, consumption and connection/channel shutdown.",
+      "observedOn": "2026-12-28",
+      "limitation": "Derivco probation starter application; source proves hands-on RabbitMQ implementation, not production throughput or delivery guarantees."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-years",
+      "statement": "Over 20 years in software engineering, including technical and engineering leadership roles going back to 2007 and commercial architecture roles since 2013.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv"
+      ],
+      "caveat": "Career history, not uninterrupted years with one enterprise or one technology."
+    },
+    {
+      "id": "cl-derivco",
+      "statement": "In Derivco Sports’ Trading Division, I initiated and championed an engineering-wide shift from GUI-configured CI/CD to reusable version-controlled Azure DevOps YAML, with shared infrastructure, build, test and deployment patterns.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-templates"
+      ],
+      "caveat": "Division adoption: approximately 430 projects, eight teams, 60 engineers; not direct reports or service throughput."
+    },
+    {
+      "id": "cl-payments",
+      "statement": "As VistaPrint Technical Lead in Barcelona, I led an agile team maintaining and evolving critical commercial card-payment systems, working hands-on across React, C#/.NET Web API, AWS microservices and SQL Server/MySQL.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-vista"
+      ],
+      "caveat": "Direct commercial front- and backend payments work; proprietary internal architecture and traffic figures are not disclosed."
+    },
+    {
+      "id": "cl-net",
+      "statement": "At Inventive Group I independently architected and implemented NetAssure, a commercial network-assurance product with Angular, Node/TypeScript, MariaDB, Zabbix, Salesforce and independently packaged AWS Lambda/SNS notification services. Its MVP attracted customers and opened a new business line.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-net",
+        "ev-sns",
+        "ev-insights"
+      ],
+      "caveat": "Historical implementation and commercial outcome, not claimed revenue or formal presales quota."
+    },
+    {
+      "id": "cl-contec",
+      "statement": "At Contec I set reference architectures and engineering standards for internal line-of-business systems on AWS, introduced Git and CI/CD, mentored engineers and evaluated BI tooling before implementing a Power BI integration.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-contec"
+      ],
+      "caveat": "Technology evaluation and implementation, not a claim of ownership of every enterprise architecture decision."
+    },
+    {
+      "id": "cl-customer",
+      "statement": "As Director of Software Engineering at Symphony Video I worked directly with customers on requirements, commercial product architecture, engineering delivery and deployment automation. At Inventive I helped grow the NetAssure team to five and helped bring in new business.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble",
+        "ev-net"
+      ],
+      "caveat": "Client-facing solution development; not evidence of owning formal RFPs, tender submissions or sales targets."
+    },
+    {
+      "id": "cl-saas",
+      "statement": "I led R&D, specifications, design, development and testing for MXToolbox’s commercial customer-facing product; at Revionics I engineered mission-critical retail pricing and markdown software and database/infrastructure layers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-mx"
+      ],
+      "caveat": "Commercial systems; no private customer or availability metrics claimed."
+    },
+    {
+      "id": "cl-iot",
+      "statement": "I co-founded and led BlueLionHeart’s real-time AWS IoT monitoring, Web API and sensor analytics work for predictive overflow alerts.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-portfolio"
+      ],
+      "caveat": "Applied real-time processing and predictive analytics, not a claim of a particular reactive framework."
+    },
+    {
+      "id": "cl-aks",
+      "statement": "At Derivco I worked hands-on in Azure Kubernetes Service running checks. My generalized pipeline templates include authenticating to AKS and applying KEDA manifests; I also have commercial Docker/ECS and independent container deployment experience.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-aks",
+        "ev-templates",
+        "ev-net"
+      ],
+      "caveat": "Direct Kubernetes experience; no specific production OpenShift estate claimed."
+    },
+    {
+      "id": "cl-cloud",
+      "statement": "Commercial Azure at Derivco (ARM, Service Bus, Functions, App Service and Cosmos DB) and AWS at VistaPrint, Contec and Inventive (microservices, EC2/RDS/S3, Lambda and ECS). Current independent delivery uses containers, infrastructure as code and reusable CI/CD.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-net",
+        "ev-derivco",
+        "ev-portfolio"
+      ],
+      "caveat": "Azure and AWS are direct matches; GCP is not required as an additional platform."
+    },
+    {
+      "id": "cl-contracts",
+      "statement": "My current architecture separates independently versioned service and plugin contracts from .NET and Node consumers, with generated schemas and conformance checks at the boundaries.",
+      "kind": "documented",
+      "evidence": [
+        "ev-contract",
+        "ev-plugin",
+        "ev-atlas"
+      ],
+      "caveat": "Independent architecture and code evidence; not presented as an enterprise software deployment for an outside client."
+    },
+    {
+      "id": "cl-integration",
+      "statement": "Commercial REST, Zabbix/Salesforce, Azure Service Bus and SNS integrations combine with current audited HTTP/MCP tools and durable .NET inbox/outbox, retry and deduplication semantics.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-net",
+        "ev-sns",
+        "ev-git",
+        "ev-outbox",
+        "ev-dispatch-tests"
+      ],
+      "caveat": "Direct API and messaging design evidence; named gateway experience remains unconfirmed. See the separate RabbitMQ source evidence."
+    },
+    {
+      "id": "cl-rabbit",
+      "statement": "At Derivco I worked with RabbitMQ, including a C# publish/consume adapter in the Starter.Stage3 onboarding project, which uses RabbitMQ.Client to declare a queue, publish serialized messages and receive them. I also used Azure Service Bus in commercial trading-division work.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-rabbit",
+        "ev-cv",
+        "ev-derivco"
+      ],
+      "caveat": "The public adapter is direct implementation evidence from onboarding, not proof of running a particular production RabbitMQ cluster or Kafka."
+    },
+    {
+      "id": "cl-telemetry",
+      "statement": "NetAssure’s notification source integrates Microsoft Application Insights. My .NET Platform defines shared OpenTelemetry traces, metrics and structured redacted logs, optional OTLP and controlled retry/backoff.",
+      "kind": "documented",
+      "evidence": [
+        "ev-insights",
+        "ev-obs",
+        "ev-outbox"
+      ],
+      "caveat": "Demonstrates instrumentation and failure handling, not a production client SLO or compliance certification."
+    },
+    {
+      "id": "cl-data",
+      "statement": "Designed and implemented relational data systems with SQL Server, MySQL/MariaDB and independent SQLite/PostgreSQL work, including VoltDB prototypes at Revionics. My commercial NoSQL experience includes Azure Cosmos DB at Derivco, Amazon DynamoDB at MXToolbox, MongoDB at Revionics and Redis caching at Symphony Video. MemoryKit provides a storage abstraction with durable identifiers, lifecycle and provenance.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-net",
+        "ev-memory"
+      ],
+      "caveat": "Direct SQL and NoSQL experience, employer attributions confirmed by me; Redis specifically used for caching. Former employer internal implementations, volumes and topology are not disclosed."
+    },
+    {
+      "id": "cl-ai-workflow",
+      "statement": "I use generative AI in daily engineering, including OpenAI Codex and Claude Code, with architecture and contracts first, bounded implementation, independent red-team review, synthetic regression cases and exact-head acceptance checks.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-agent",
+        "ev-tokens",
+        "ev-portfolio"
+      ],
+      "caveat": "AI-assisted work is not represented as code written exclusively by hand or enterprise model training."
+    },
+    {
+      "id": "cl-ai-context",
+      "statement": "MemoryKit offers scoped retrieval, reviewable observations and durable provenance; GitService exposes narrowly granted audited tools rather than a shell. AgentKit records session measurement and pinned offline comparison.",
+      "kind": "documented",
+      "evidence": [
+        "ev-memory",
+        "ev-git",
+        "ev-tokens"
+      ],
+      "caveat": "Direct AI engineering and governance; no unsupported token savings, model-quality results or production client adoption."
+    },
+    {
+      "id": "cl-leadership",
+      "statement": "My commercial lead roles involved coaching, planning, technical escalation, code reviews, TDD and reference architectures. I continue to build architecture, implementation and verification deliverables together.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-ensemble",
+        "ev-agent"
+      ],
+      "caveat": "Leadership through delivery and enablement; no claim that all division engineers reported to me."
+    },
+    {
+      "id": "cl-frontend",
+      "statement": "I have direct commercial React at VistaPrint and Angular across Inventive, Contec, MXToolbox and Revionics, alongside backend and data ownership.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-net",
+        "ev-portfolio"
+      ],
+      "caveat": "Framework experience is commercial, not solely portfolio work."
+    },
+    {
+      "id": "cl-innovation",
+      "statement": "My engineering record spans practical technology evaluation, new product development, architecture modernization and a granted distributed-video patent as a named co-inventor.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-patent",
+        "ev-contec",
+        "ev-net",
+        "ev-atlas"
+      ],
+      "caveat": "Patent is co-invention; not a claim to have invented all of the technology."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "m-career",
+      "value": "20+",
+      "label": "Years in Software Engineering",
+      "scope": "Professional and independent engineering; leadership roles since 2007.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-projects",
+      "value": "~430",
+      "label": "Projects in Delivery Standardization",
+      "scope": "Derivco trading-division adoption, not individual ownership.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-teams",
+      "value": "8",
+      "label": "Teams in Division Scope",
+      "scope": "Cross-team platform adoption; not direct reports.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-people",
+      "value": "~60",
+      "label": "Engineers in Division Scope",
+      "scope": "Shared templates and standards reached approximately 60 engineers.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-team",
+      "value": "5",
+      "label": "NetAssure Team Size",
+      "scope": "Commercial product team grew to five developers.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-net",
+        "ev-cv"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r-experience",
+      "group": "Technical Leadership and Strategy",
+      "text": "10+ years of development and architecture in complex enterprise environments"
+    },
+    {
+      "id": "r-lead",
+      "group": "Technical Leadership and Strategy",
+      "text": "Lead high-value technical projects and services"
+    },
+    {
+      "id": "r-design",
+      "group": "Technical Leadership and Strategy",
+      "text": "Design complex solutions; participate in estimation, risk analysis and implementation"
+    },
+    {
+      "id": "r-roadmap",
+      "group": "Technical Leadership and Strategy",
+      "text": "Define modern architectures and technology transformation roadmaps"
+    },
+    {
+      "id": "r-innovation",
+      "group": "Technical Leadership and Strategy",
+      "text": "Lead innovation initiatives and evaluate technologies"
+    },
+    {
+      "id": "r-presales",
+      "group": "Technical Leadership and Strategy",
+      "text": "Technical presales, presentations and defense of client proposals"
+    },
+    {
+      "id": "r-coach",
+      "group": "Technical Leadership and Strategy",
+      "text": "Develop technical talent, mentor, disseminate standards and practices"
+    },
+    {
+      "id": "r-position",
+      "group": "Technical Leadership and Strategy",
+      "text": "Contribute to technology positioning through training, communication and thought leadership"
+    },
+    {
+      "id": "r-governance",
+      "group": "Architecture and Integration",
+      "text": "Enterprise architecture, architecture governance and best practices"
+    },
+    {
+      "id": "r-services",
+      "group": "Architecture and Integration",
+      "text": "Microservices and reactive architectures"
+    },
+    {
+      "id": "r-api",
+      "group": "Architecture and Integration",
+      "text": "API design, integration and governance"
+    },
+    {
+      "id": "r-gateway",
+      "group": "Architecture and Integration",
+      "text": "API gateways including Apigee or Kong"
+    },
+    {
+      "id": "r-messaging",
+      "group": "Architecture and Integration",
+      "text": "Messaging systems such as Kafka or RabbitMQ"
+    },
+    {
+      "id": "r-sql",
+      "group": "Architecture and Integration",
+      "text": "SQL and NoSQL databases"
+    },
+    {
+      "id": "r-container",
+      "group": "Cloud and Engineering Delivery",
+      "text": "Kubernetes, OpenShift and containerization"
+    },
+    {
+      "id": "r-devsecops",
+      "group": "Cloud and Engineering Delivery",
+      "text": "DevSecOps, observability and cloud architecture"
+    },
+    {
+      "id": "r-ci",
+      "group": "Cloud and Engineering Delivery",
+      "text": "Automation, CI/CD and version control"
+    },
+    {
+      "id": "r-cloud",
+      "group": "Cloud and Engineering Delivery",
+      "text": "Cloud platforms such as AWS, Azure or Google Cloud"
+    },
+    {
+      "id": "r-ui",
+      "group": "Cloud and Engineering Delivery",
+      "text": "Modern frontend development (React/Angular)"
+    },
+    {
+      "id": "r-ai",
+      "group": "Generative AI",
+      "text": "AI applied to software development"
+    },
+    {
+      "id": "r-llm",
+      "group": "Generative AI",
+      "text": "LLMs, prompt optimization, token management and generative AI solutions"
+    },
+    {
+      "id": "r-influence",
+      "group": "Professional Capabilities",
+      "text": "Leadership, influence, communication and collaboration across technical/business teams"
+    },
+    {
+      "id": "r-analysis",
+      "group": "Professional Capabilities",
+      "text": "Analytical thinking, prioritization, innovation and continuous improvement"
+    },
+    {
+      "id": "r-english",
+      "group": "Professional Capabilities",
+      "text": "High level of English"
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "r-experience",
+      "status": "direct",
+      "summary": "20+ years of engineering; commercial architecture since 2013 and director-level responsibility since 2007.",
+      "claims": [
+        "cl-years",
+        "cl-customer",
+        "cl-saas"
+      ],
+      "boundary": "Career dates and roles are documented; no invented continuous tenure."
+    },
+    {
+      "requirement": "r-lead",
+      "status": "direct",
+      "summary": "Commercial technical leadership at VistaPrint and Derivco; director at Symphony; principal at Inventive.",
+      "claims": [
+        "cl-payments",
+        "cl-derivco",
+        "cl-customer",
+        "cl-net"
+      ],
+      "boundary": "Commercial delivery and independent architecture are separately identified."
+    },
+    {
+      "requirement": "r-design",
+      "status": "direct",
+      "summary": "Architecture and delivery ownership, planning, technical escalation and risk-aware engineering contracts.",
+      "claims": [
+        "cl-payments",
+        "cl-net",
+        "cl-customer",
+        "cl-leadership",
+        "cl-ai-workflow"
+      ],
+      "boundary": "No formal estimating methodology or bid size invented."
+    },
+    {
+      "requirement": "r-roadmap",
+      "status": "direct",
+      "summary": "Derivco division modernization, Contec standards, current independently versioned architecture and staged design-to-delivery practice.",
+      "claims": [
+        "cl-derivco",
+        "cl-contec",
+        "cl-contracts",
+        "cl-ai-workflow"
+      ],
+      "boundary": "The mapped modernization examples are real; a proposed client roadmap is not a past engagement."
+    },
+    {
+      "requirement": "r-innovation",
+      "status": "direct",
+      "summary": "Contec BI evaluation, new product R&D at MXToolbox, NetAssure product creation and independent agent tooling.",
+      "claims": [
+        "cl-contec",
+        "cl-innovation",
+        "cl-saas"
+      ],
+      "boundary": "No asserted ownership of knowmad mood’s innovation programs."
+    },
+    {
+      "requirement": "r-presales",
+      "status": "transferable",
+      "summary": "Direct customer requirements, solution design, MVP demos and business enablement; technical case studies and architecture explanations.",
+      "claims": [
+        "cl-customer",
+        "cl-net",
+        "cl-innovation"
+      ],
+      "boundary": "Formal bid/RFP ownership and commercial presales targets are not established in the record."
+    },
+    {
+      "requirement": "r-coach",
+      "status": "direct",
+      "summary": "Commercial coaching, reference architectures, team leadership and shared delivery across multiple teams.",
+      "claims": [
+        "cl-leadership",
+        "cl-derivco",
+        "cl-contec",
+        "cl-customer"
+      ],
+      "boundary": "Division reach is not a management headcount."
+    },
+    {
+      "requirement": "r-position",
+      "status": "direct",
+      "summary": "Cross-team standards, coaching, documented architecture, reusable public engineering guidance and case studies.",
+      "claims": [
+        "cl-leadership",
+        "cl-contracts",
+        "cl-innovation"
+      ],
+      "boundary": "Independent technical publishing is not a claim of holding a corporate evangelist title."
+    },
+    {
+      "requirement": "r-governance",
+      "status": "direct",
+      "summary": "Contec reference architectures; Derivco common standards; contracts, version pins and automated conformance in current ecosystem.",
+      "claims": [
+        "cl-contec",
+        "cl-derivco",
+        "cl-contracts"
+      ],
+      "boundary": "No claim of a named architecture certification or formal framework not in CV."
+    },
+    {
+      "requirement": "r-services",
+      "status": "direct",
+      "summary": "Commercial AWS payments and cloud microservices, event-driven NetAssure and IoT processing; durable messaging in current Platform.",
+      "claims": [
+        "cl-payments",
+        "cl-net",
+        "cl-iot",
+        "cl-integration"
+      ],
+      "boundary": "Reactive/event-driven designs are direct; no named reactive framework asserted."
+    },
+    {
+      "requirement": "r-api",
+      "status": "direct",
+      "summary": "REST and enterprise integrations, versioned schemas, scoped tool/API capabilities and audit.",
+      "claims": [
+        "cl-net",
+        "cl-integration",
+        "cl-contracts",
+        "cl-ai-context"
+      ],
+      "boundary": "No claim of outsourced API governance or external certification."
+    },
+    {
+      "requirement": "r-gateway",
+      "status": "transferable",
+      "summary": "Contract-first interfaces, authentication boundaries, service authorization, HTTP and MCP capability policy.",
+      "claims": [
+        "cl-integration",
+        "cl-contracts",
+        "cl-ai-context"
+      ],
+      "boundary": "Apigee/Kong product-specific hands-on experience is not documented."
+    },
+    {
+      "requirement": "r-messaging",
+      "status": "direct",
+      "summary": "Hands-on RabbitMQ at Derivco, including public Starter.Stage3 publish/consume adapter, plus commercial Azure Service Bus, AWS SNS and independent durable delivery.",
+      "claims": [
+        "cl-rabbit",
+        "cl-cloud",
+        "cl-integration",
+        "cl-net"
+      ],
+      "boundary": "RabbitMQ satisfies the named messaging example; Kafka and production rabbit cluster operating scale are not asserted."
+    },
+    {
+      "requirement": "r-sql",
+      "status": "direct",
+      "summary": "Commercial SQL Server and MySQL/MariaDB plus Cosmos DB at Derivco, DynamoDB at MXToolbox, MongoDB at Revionics and Redis caching at Symphony Video.",
+      "claims": [
+        "cl-data",
+        "cl-saas"
+      ],
+      "boundary": "Direct SQL and NoSQL experience; no private data volume or vendor certification claimed."
+    },
+    {
+      "requirement": "r-container",
+      "status": "direct",
+      "summary": "Hands-on AKS checks, public AKS/KEDA automation, commercial Docker/ECS and independent container delivery.",
+      "claims": [
+        "cl-aks",
+        "cl-cloud"
+      ],
+      "boundary": "Kubernetes is a complete match; OpenShift-specific operation is not evidenced."
+    },
+    {
+      "requirement": "r-devsecops",
+      "status": "direct",
+      "summary": "Scoped identity/access, audited tooling, test and release gates, Application Insights, OpenTelemetry and commercial cloud delivery.",
+      "claims": [
+        "cl-ai-context",
+        "cl-telemetry",
+        "cl-cloud",
+        "cl-derivco"
+      ],
+      "boundary": "Concrete security and observability practices; no compliance certification claimed."
+    },
+    {
+      "requirement": "r-ci",
+      "status": "direct",
+      "summary": "Division-wide YAML migration plus AWS delivery, Git, TeamCity, Octopus and independent gated pipelines.",
+      "claims": [
+        "cl-derivco",
+        "cl-net",
+        "cl-contec",
+        "cl-ai-workflow"
+      ],
+      "boundary": "Commercial and independent implementations; no unsupported savings percentage."
+    },
+    {
+      "requirement": "r-cloud",
+      "status": "direct",
+      "summary": "Hands-on commercial AWS and Azure across multiple products and teams.",
+      "claims": [
+        "cl-cloud",
+        "cl-payments",
+        "cl-net"
+      ],
+      "boundary": "AWS and Azure satisfy the stated alternatives; no GCP experience invented."
+    },
+    {
+      "requirement": "r-ui",
+      "status": "direct",
+      "summary": "VistaPrint React and numerous commercial Angular products.",
+      "claims": [
+        "cl-frontend",
+        "cl-payments",
+        "cl-net"
+      ],
+      "boundary": "Hands-on commercial full-stack experience."
+    },
+    {
+      "requirement": "r-ai",
+      "status": "direct",
+      "summary": "Daily AI-assisted design and implementation with Codex/Claude, explicit contracts, checks and review.",
+      "claims": [
+        "cl-ai-workflow",
+        "cl-ai-context"
+      ],
+      "boundary": "Current hands-on engineering, not asserted client deployment or LLM training."
+    },
+    {
+      "requirement": "r-llm",
+      "status": "direct",
+      "summary": "Structured briefs, curated context, constrained agent operations, measured sessions, scope-aware retrieval and offline evaluation.",
+      "claims": [
+        "cl-ai-workflow",
+        "cl-ai-context"
+      ],
+      "boundary": "Provider workflows and measurement are concrete; no cost reduction number, Azure OpenAI client deployment or experimental retrieval success claimed."
+    },
+    {
+      "requirement": "r-influence",
+      "status": "direct",
+      "summary": "Commercial client-facing product delivery and cross-team engineering standards; product and architecture decisions communicated through explicit designs.",
+      "claims": [
+        "cl-customer",
+        "cl-net",
+        "cl-leadership",
+        "cl-derivco"
+      ],
+      "boundary": "Client communication is evidenced; proposal-ownership specificity remains separate."
+    },
+    {
+      "requirement": "r-analysis",
+      "status": "direct",
+      "summary": "Staged modernization, evaluation of competing technology, bounded implementation and verification before expansion.",
+      "claims": [
+        "cl-contec",
+        "cl-derivco",
+        "cl-ai-workflow",
+        "cl-innovation"
+      ],
+      "boundary": "Examples demonstrate approach, not a claim about client-specific outcomes."
+    },
+    {
+      "requirement": "r-english",
+      "status": "direct",
+      "summary": "About two decades of professional work in the United States and international engineering teams; English technical documentation and client collaboration.",
+      "claims": [
+        "cl-years",
+        "cl-customer",
+        "cl-contracts"
+      ],
+      "boundary": "English professional communication; no unverified Spanish proficiency claim."
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-overlap",
+      "title": "The Engineering Problem We Have in Common",
+      "blocks": [
+        {
+          "id": "f-intro",
+          "kind": "text",
+          "paragraphs": [
+            "You are looking for someone who can define an enterprise architecture, defend the technical choices, lead delivery and keep engineering close to business needs, while making generative AI genuinely useful. That is the intersection of my commercial work and the architecture I build today.",
+            "I would like to work together on modernization projects where architecture is an executable agreement between teams rather than a diagram produced before implementation. My background includes commercial payments, customer-facing SaaS, distributed video, network assurance, trading-division delivery and current multi-product architecture."
+          ]
+        },
+        {
+          "id": "f-scope",
+          "kind": "metrics",
+          "metrics": [
+            "m-career",
+            "m-projects",
+            "m-teams",
+            "m-people",
+            "m-team"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-commercial",
+      "title": "Commercial Enterprise Architecture and Delivery",
+      "blocks": [
+        {
+          "id": "f-der",
+          "kind": "text",
+          "paragraphs": [
+            "At Derivco Sports in Barcelona, I worked in the Trading Division as Team Lead and Technical Lead, writing software and changing how teams delivered it. I championed moving the division from manually configured Azure DevOps pipelines to reusable version-controlled YAML. Shared build, test, infrastructure and deployment patterns helped standardize approximately 430 projects across eight teams and around 60 engineers. This was governance made usable, not a separate architecture committee. My hands-on work also included Azure Cosmos DB and RabbitMQ; the public Starter.Stage3 implementation shows the latter through a C# publish/consume adapter."
+          ]
+        },
+        {
+          "id": "f-der-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-derivco",
+            "cl-leadership",
+            "cl-aks",
+            "cl-cloud",
+            "cl-rabbit"
+          ]
+        },
+        {
+          "id": "f-vista",
+          "kind": "text",
+          "paragraphs": [
+            "VistaPrint provides a different kind of direct enterprise evidence: commercial card-payment systems, frontend and backend, React, .NET Web API, AWS microservices and relational data. As technical lead I owned architectural decisions, coached developers, participated in planning and implemented new payment methods. The constraints were real customer-impacting systems, not a portfolio exercise."
+          ]
+        },
+        {
+          "id": "f-vista-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-payments",
+            "cl-frontend"
+          ]
+        },
+        {
+          "id": "f-net",
+          "kind": "text",
+          "paragraphs": [
+            "I independently architected and built NetAssure at Inventive Group. Angular and Node/TypeScript, SQL storage, Salesforce and Zabbix integrated with separately packaged AWS Lambda/SNS notifications and Application Insights. The MVP attracted customers and opened a new line of business. The team grew to five. That is the connection between architectural work and an actual commercial outcome."
+          ]
+        },
+        {
+          "id": "f-net-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-net",
+            "cl-telemetry"
+          ]
+        },
+        {
+          "id": "f-career",
+          "kind": "table",
+          "caption": "Other Commercial Experiences",
+          "columns": [
+            "Role",
+            "Engineering Contribution",
+            "Relevance"
+          ],
+          "rows": [
+            [
+              "Contec — Senior Architect",
+              "Reference architecture, AWS line-of-business applications, Git/CI and BI evaluation",
+              "Enterprise standards and technology selection"
+            ],
+            [
+              "MXToolbox — Technical Architect",
+              "Customer-facing diagnostics R&D, specifications, implementation, testing, automated delivery and DynamoDB",
+              "Commercial product architecture and operations"
+            ],
+            [
+              "Revionics — Software Architect",
+              "Mission-critical retail pricing, SQL, MongoDB and data/infrastructure layers",
+              "Complex business systems and data design"
+            ],
+            [
+              "Symphony Video — Director of Engineering",
+              "Direct customer requirements, distributed video product, Redis caching and installation/upgrades",
+              "Client collaboration, leadership and delivery"
+            ],
+            [
+              "BlueLionHeart — Co-Founder / Lead",
+              "Real-time AWS IoT monitoring and alerts",
+              "Event-driven cloud architecture"
+            ]
+          ]
+        },
+        {
+          "id": "f-other-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-contec",
+            "cl-saas",
+            "cl-customer",
+            "cl-iot",
+            "cl-innovation",
+            "cl-data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-governance",
+      "title": "Architecture Governance That Developers Can Use",
+      "blocks": [
+        {
+          "id": "f-govern",
+          "kind": "text",
+          "paragraphs": [
+            "The same approach now underpins my independent ecosystem. Platform owns common .NET concerns; contracts live independently of implementation runtimes; services and plugins have declared boundaries and versioned schemas. Applications consume capabilities rather than inherit one opinionated framework. The contracts have conformance checks and version pins, and the delivery process validates actual artifacts."
+          ]
+        },
+        {
+          "id": "f-gov-map",
+          "kind": "diagram",
+          "caption": "Representative Independent Architecture Boundaries",
+          "source": "flowchart TD\nA[\"Independent Contracts\"] --> B[\".NET Services\"]\nA --> C[\"Node Services\"]\nA --> D[\"Plugins\"]\nB --> E[\"CI and Conformance\"]\nC --> E\nD --> E\nE --> F[\"Versioned Releases\"]"
+        },
+        {
+          "id": "f-contract-evidence",
+          "kind": "claims",
+          "claims": [
+            "cl-contracts",
+            "cl-integration",
+            "cl-telemetry"
+          ]
+        },
+        {
+          "id": "f-policy",
+          "kind": "text",
+          "paragraphs": [
+            "My preference is to identify where there is genuine coupling, define the controlling interface, assign ownership, agree compatibility and failure semantics, and then automate enforcement. The point is not to force every product onto a common stack; it is to make autonomy safe. Public code and Project Atlas show that design in an actual portfolio."
+          ]
+        },
+        {
+          "id": "f-guardrails",
+          "kind": "list",
+          "items": [
+            "**Contracts:** schema versions, compatibility and conformance at process boundaries.",
+            "**Integration:** versioned APIs, explicit permissions, durable messaging and observable failure states.",
+            "**Delivery:** versioned definitions, repeatable acceptance, review and release checks.",
+            "**Security:** scoped capabilities, narrow write permissions and audit trails."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-ai",
+      "title": "Generative AI as an Engineering Capability",
+      "blocks": [
+        {
+          "id": "f-genai",
+          "kind": "text",
+          "paragraphs": [
+            "I use OpenAI Codex and Claude Code as everyday development tools. I define the problem and architecture, establish invariants and acceptance criteria, then let agents implement bounded work. Independent review challenges the design and implementation. Tests and exact-head checks establish evidence before a change is accepted. The architecture and decision responsibility remain mine."
+          ]
+        },
+        {
+          "id": "f-ai-map",
+          "kind": "diagram",
+          "caption": "Current Design-to-Acceptance Workflow",
+          "source": "flowchart TD\nA[\"Problem and Constraints\"] --> B[\"Design and Contract\"]\nB --> C[\"Bounded AI Implementation\"]\nC --> D[\"Independent Review\"]\nD --> E[\"Tests and Exact-Head Gates\"]\nE --> F[\"Accepted Release\"]\nD --> B"
+        },
+        {
+          "id": "f-ai-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-ai-workflow",
+            "cl-ai-context"
+          ]
+        },
+        {
+          "id": "f-context",
+          "kind": "text",
+          "paragraphs": [
+            "Prompt optimization is more than wording. Keep the requested work narrow, load only relevant project context, distinguish accepted facts from draft observations, compress noisy tool output, reuse durable design artifacts and measure session expenditure. AgentKit includes session measurement and offline baseline comparisons; MemoryKit has provenance, scoped namespaces and reviewable observations. Retrieval quality is not assumed: its experimental semantic expansion is not presented as a verified success."
+          ]
+        },
+        {
+          "id": "f-tool",
+          "kind": "text",
+          "paragraphs": [
+            "GitService exposes narrowly named capabilities through HTTP/MCP, with deployment and repository ceilings, permitted write paths and audited calls. This is the type of control I would bring to client-facing generative AI: define what a model may access or change, keep a human approval boundary for consequential operations, and measure outcomes instead of assuming model reliability. No percentage saving or enterprise AI rollout is asserted."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-modernization",
+      "title": "A Practical Transformation Approach",
+      "blocks": [
+        {
+          "id": "f-proposal",
+          "kind": "text",
+          "paragraphs": [
+            "If we worked together on a client transformation, I would begin with the existing system, business constraints, operational risks and delivery bottlenecks. The first artifact would be a decision-ready architecture and migration plan, not a recommendation to replace everything."
+          ]
+        },
+        {
+          "id": "f-roadmap",
+          "kind": "table",
+          "caption": "Proposed Client Engagement Approach",
+          "columns": [
+            "Phase",
+            "Output",
+            "Acceptance"
+          ],
+          "rows": [
+            [
+              "Discovery",
+              "System and dependency map; business priorities; constraints; risks",
+              "Shared understanding with client and engineering"
+            ],
+            [
+              "Design",
+              "Target boundaries; integration and data contracts; options; migration slices",
+              "Decisions, assumptions, estimates and trade-offs reviewable"
+            ],
+            [
+              "Pilot",
+              "One valuable vertical slice; operations, security, telemetry and AI evaluation as relevant",
+              "Functional and failure-path acceptance; evidence of value"
+            ],
+            [
+              "Enablement",
+              "Reusable patterns, tests, pipeline templates, documentation and coaching",
+              "Teams can deliver without ongoing architect bottleneck"
+            ],
+            [
+              "Evolution",
+              "Measured adoption, feedback and prioritized next slices",
+              "Decisions reflect actual operational and business evidence"
+            ]
+          ]
+        },
+        {
+          "id": "f-bid",
+          "kind": "text",
+          "paragraphs": [
+            "In technical presales I would use this structure to make options, estimated scope, dependencies and unknowns explicit. My direct record is customer requirements, architecture and commercial product delivery, including an MVP that opened a business line. I would not claim formal tender ownership where the record does not establish it. The proposed engagement path is an approach I would bring, not a claim about work already delivered for your clients."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-req-strategy",
+      "title": "Technical Leadership and Strategy — Requirement Map",
+      "blocks": [
+        {
+          "id": "f-r-strategy",
+          "kind": "requirements",
+          "requirements": [
+            "r-experience",
+            "r-lead",
+            "r-design",
+            "r-roadmap",
+            "r-innovation",
+            "r-presales",
+            "r-coach",
+            "r-position"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-req-architecture",
+      "title": "Architecture and Integration — Requirement Map",
+      "blocks": [
+        {
+          "id": "f-r-arch",
+          "kind": "requirements",
+          "requirements": [
+            "r-governance",
+            "r-services",
+            "r-api",
+            "r-gateway",
+            "r-messaging",
+            "r-sql"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-req-cloud",
+      "title": "Cloud and Engineering Delivery — Requirement Map",
+      "blocks": [
+        {
+          "id": "f-r-cloud",
+          "kind": "requirements",
+          "requirements": [
+            "r-container",
+            "r-devsecops",
+            "r-ci",
+            "r-cloud",
+            "r-ui"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-req-ai",
+      "title": "Generative AI and Professional Capabilities — Requirement Map",
+      "blocks": [
+        {
+          "id": "f-r-ai",
+          "kind": "requirements",
+          "requirements": [
+            "r-ai",
+            "r-llm",
+            "r-influence",
+            "r-analysis",
+            "r-english"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-alignment",
+      "title": "What We Should Discuss Together",
+      "blocks": [
+        {
+          "id": "f-open",
+          "kind": "text",
+          "paragraphs": [
+            "The underlying enterprise architecture, API design, message-driven systems, Azure/AWS, Kubernetes, security/observability, CI/CD, frontend and hands-on AI engineering are direct matches. Apigee or Kong remains a product-specific boundary; formal presales ownership is not established. Kubernetes itself is direct: I ran checks in AKS and have published AKS/KEDA automation, without claiming OpenShift-specific operation. Messaging is direct, including RabbitMQ, commercial Azure Service Bus and AWS SNS. SQL and NoSQL are also direct, including Cosmos DB, DynamoDB, MongoDB and Redis caching in the commercial roles described above."
+          ]
+        },
+        {
+          "id": "f-discuss",
+          "kind": "list",
+          "items": [
+            "Which client and transformation is the initial priority, and where does the technical leader have decision authority?",
+            "How are architecture decisions, estimation, technical presales and hands-on implementation split?",
+            "Which gateway, messaging and data platforms are mandatory on the first assignment?",
+            "What are the actual AI safety, evaluation, context and cost requirements?"
+          ]
+        },
+        {
+          "id": "f-close",
+          "kind": "text",
+          "paragraphs": [
+            "I am interested in the combination of strategy and execution: help clients select sound technical directions, turn them into governed contracts and delivery patterns, and build enough of the implementation to ensure those decisions actually work."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "ov-overlap",
+          "title": "The Overlap",
+          "blocks": [
+            {
+              "id": "ov-intro",
+              "kind": "text",
+              "paragraphs": [
+                "You need a technical leader who can define enterprise architecture, guide transformation and apply generative AI while staying close to delivery. That is where my commercial experience and current engineering intersect."
+              ]
+            },
+            {
+              "id": "ov-proof",
+              "kind": "list",
+              "items": [
+                "**Enterprise Modernization:** Derivco’s shared delivery standardization reached approximately 430 projects and eight teams.",
+                "**Commercial Architecture:** VistaPrint payments, Inventive’s NetAssure and Contec reference architectures.",
+                "**Architecture Governance:** versioned service contracts, reusable CI/CD, Kubernetes, RabbitMQ, SQL and NoSQL.",
+                "**Generative AI:** daily Codex and Claude engineering with scoped context, bounded implementation, independent review and acceptance gates."
+              ]
+            },
+            {
+              "id": "ov-close",
+              "kind": "text",
+              "paragraphs": [
+                "I would like to bring that combination to your clients: decisions that become working, maintainable systems."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "4–5 minutes",
+      "sections": [
+        {
+          "id": "mid-signal",
+          "title": "Architecture, Delivery and Commercial Outcomes",
+          "blocks": [
+            {
+              "id": "e-main",
+              "kind": "text",
+              "paragraphs": [
+                "You are hiring a technical leader who can move between enterprise architecture, business needs, delivery and innovation. I have held architecture and leadership roles in commercial software since 2007, with over 20 years of hands-on engineering. What makes this role particularly interesting is the combination of defining direction and remaining close to implementation."
+              ]
+            },
+            {
+              "id": "e-metrics",
+              "kind": "metrics",
+              "metrics": [
+                "m-career",
+                "m-projects",
+                "m-teams",
+                "m-people"
+              ]
+            },
+            {
+              "id": "e-der",
+              "kind": "text",
+              "paragraphs": [
+                "At Derivco Sports in Barcelona, I championed the migration from GUI-configured Azure DevOps pipelines to shared, version-controlled YAML and reusable build, test, infrastructure and deployment patterns. Around 430 projects, eight teams and 60 engineers were in the division’s adoption scope. This is practical cross-team architecture governance, not a management headcount."
+              ]
+            },
+            {
+              "id": "e-der-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-derivco"
+              ]
+            },
+            {
+              "id": "e-pay",
+              "kind": "text",
+              "paragraphs": [
+                "At VistaPrint I led an agile team delivering critical commercial card payments, hands-on through React, .NET Web API, AWS microservices and SQL persistence. At Inventive I independently delivered NetAssure, integrating Zabbix, Salesforce, Angular/Node and a separate AWS Lambda/SNS notification service. Its MVP attracted customers and opened a new business line. That commercial experience matters when a proposal must become a system people can actually use."
+              ]
+            },
+            {
+              "id": "e-pay-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-payments",
+                "cl-net"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-governance",
+          "title": "Enterprise Architecture and Integration",
+          "blocks": [
+            {
+              "id": "e-govern",
+              "kind": "text",
+              "paragraphs": [
+                "Contec is another relevant commercial example: reference architectures, AWS-hosted line-of-business applications, engineering standards, Git/CI modernization, mentoring and evaluating BI tooling before implementing a Power BI integration. At MXToolbox I led R&D on customer-facing diagnostics and used DynamoDB; Revionics involved complex retail pricing and MongoDB; Symphony Video combined direct client requirements, distributed product leadership and Redis caching."
+              ]
+            },
+            {
+              "id": "e-current",
+              "kind": "text",
+              "paragraphs": [
+                "My current independent ecosystem makes the same concepts explicit: versioned service and plugin contracts, generated schemas, conformance, permission boundaries and independent .NET/Node implementations. Architecture choices are written down, but the important part is that they are enforceable in code and delivery. Platform includes durable outbox/inbox and retry behavior; GitService exposes audited, capability-scoped HTTP/MCP tools; shared OpenTelemetry instrumentation provides traces, logs and metrics."
+              ]
+            },
+            {
+              "id": "e-gov-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-contec",
+                "cl-contracts",
+                "cl-integration",
+                "cl-telemetry",
+                "cl-rabbit",
+                "cl-data"
+              ]
+            },
+            {
+              "id": "e-cloud",
+              "kind": "text",
+              "paragraphs": [
+                "I have direct commercial Azure and AWS experience, including RabbitMQ and Azure Service Bus at Derivco, AWS SNS and hands-on AKS checks with a public KEDA automation example. Docker/ECS, CI/CD, React, Angular and SQL/NoSQL are direct matches; my database work includes Cosmos DB, DynamoDB, MongoDB and Redis caching. The public Derivco Starter.Stage3 adapter demonstrates RabbitMQ publishing and consumption. Apigee or Kong and OpenShift-specific operation remain unconfirmed; I do not claim Kafka experience or production broker operating scale."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-ai",
+          "title": "Generative AI With Governance",
+          "blocks": [
+            {
+              "id": "e-ai",
+              "kind": "text",
+              "paragraphs": [
+                "I use Codex and Claude Code daily. My approach starts with a problem brief, architecture, constraints, executable acceptance and bounded implementation. Review challenges design and code; tests and exact-head checks establish what actually passed. I take responsibility for the architecture and the implementation decisions rather than treating agent output as automatically correct."
+              ]
+            },
+            {
+              "id": "e-ai-map",
+              "kind": "diagram",
+              "caption": "Design, Review and Acceptance",
+              "source": "flowchart TD\nA[\"Design and Contract\"] --> B[\"Bounded Agent Work\"]\nB --> C[\"Independent Review\"]\nC --> D[\"Tests and CI\"]\nD --> E[\"Accepted Release\"]"
+            },
+            {
+              "id": "e-context",
+              "kind": "text",
+              "paragraphs": [
+                "Context and token management are engineering problems: scope tasks, select relevant context, constrain tool capabilities, avoid noisy outputs and measure sessions. MemoryKit preserves durable, inspectable observations and provenance with namespace selection; AgentKit includes session measurement and offline comparisons. GitService is a concrete example of constrained agent tool access. These tools demonstrate practical AI engineering without inventing success percentages, claiming model training, or treating experimental retrieval quality as established."
+              ]
+            },
+            {
+              "id": "e-ai-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-ai-workflow",
+                "cl-ai-context"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-business",
+          "title": "Client Collaboration and Technical Leadership",
+          "blocks": [
+            {
+              "id": "e-client",
+              "kind": "text",
+              "paragraphs": [
+                "I worked directly with customers on Symphony Video’s commercial product and at Inventive helped build a product that opened a new business line. My commercial lead roles include estimation through planning, architecture decisions, mentoring, code review and risk management throughout implementation. Those are relevant to technical presales and defending a design in front of clients. I do not claim formal tender/RFP ownership or sales quotas."
+              ]
+            },
+            {
+              "id": "e-proposal",
+              "kind": "text",
+              "paragraphs": [
+                "For a modernization engagement, I would make the first decisions around business goals, existing dependencies and operational constraints. Then I would identify a useful vertical slice, make interfaces and failure modes explicit, demonstrate value with reviewable acceptance and leave teams with reusable delivery standards. The objective is a client outcome that can survive beyond a presentation or pilot."
+              ]
+            },
+            {
+              "id": "e-client-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-customer",
+                "cl-leadership",
+                "cl-innovation"
+              ]
+            },
+            {
+              "id": "e-close",
+              "kind": "text",
+              "paragraphs": [
+                "I see knowmad mood’s role as exactly the place where commercial product engineering, enterprise governance and applied AI should meet. I would welcome a conversation about the initial client, the architecture decisions, and the balance between presales and execution."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
