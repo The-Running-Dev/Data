@@ -147,9 +147,10 @@
         "Coached developers on best practices and helped implement TDD and Agile/SCRUM",
         "Initiated and championed the division's move from GUI-configured CI/CD to version-controlled Azure DevOps YAML pipelines, working with contributors on a reusable delivery framework",
         "Co-developed and dogfooded reusable templates for application, infrastructure, testing and operations workloads, including internal integration and performance applications",
-        "Helped standardize delivery across approximately 430 projects in the division and eight teams (~60 engineers)"
+        "Helped standardize delivery across approximately 430 projects in the division and eight teams (~60 engineers)",
+        "Worked with RabbitMQ, including a publish/consume adapter in the Derivco starter applications, and Azure Cosmos DB"
       ],
-      "tech": ".NET Core, ASP.NET (WebAPI/Razor Pages/MVC), Azure (ARM, Functions, ServiceBus, App Service), YAML, PowerShell, Bash, C#, JavaScript, Microservices, SQL Server, Dapper"
+      "tech": ".NET Core, ASP.NET (WebAPI/Razor Pages/MVC), Azure (ARM, Functions, Service Bus, App Service, Cosmos DB), RabbitMQ, YAML, PowerShell, Bash, C#, JavaScript, Microservices, SQL Server, Dapper"
     },
     {
       "company": "Inventive Group",
@@ -199,9 +200,10 @@
       "achievements": [
         "Oversaw design, development, and testing of the company’s flagship product",
         "Mentored and supported the development team",
-        "Implemented source control and continuous deployment with Git/GitHub, Jenkins, TeamCity, Octopus Deploy, and PowerShell"
+        "Implemented source control and continuous deployment with Git/GitHub, Jenkins, TeamCity, Octopus Deploy, and PowerShell",
+        "Used Amazon DynamoDB in commercial work"
       ],
-      "tech": ".NET, Angular, ASP.NET WebAPI/MVC, AWS, SQL Server, Jenkins, TeamCity, Octopus Deploy, PowerShell, JavaScript, Dapper"
+      "tech": ".NET, Angular, ASP.NET WebAPI/MVC, AWS, Amazon DynamoDB, SQL Server, Jenkins, TeamCity, Octopus Deploy, PowerShell, JavaScript, Dapper"
     },
     {
       "company": "Revionics, Inc.",
@@ -212,9 +214,10 @@
       "website": "",
       "summary": "Architect and contributor in a SCRUM team; helped build mission-critical applications and a Markdown product while maintaining database and infrastructure layers.",
       "achievements": [
-        "Prototyped new business applications on top of Microsoft SQL Server and VoltDB"
+        "Prototyped new business applications on top of Microsoft SQL Server and VoltDB",
+        "Worked with MongoDB alongside database and infrastructure responsibilities"
       ],
-      "tech": ".NET, Angular, ADO.NET, ASP.NET WebAPI/MVC, SQL Server, VoltDB, JavaScript, NUnit/Moq"
+      "tech": ".NET, Angular, ADO.NET, ASP.NET WebAPI/MVC, SQL Server, VoltDB, MongoDB, JavaScript, NUnit/Moq"
     },
     {
       "company": "Symphony Video, Inc.",
@@ -227,9 +230,10 @@
       "achievements": [
         "Architected and managed software development projects and the development team",
         "Reduced support and installation time by creating installation and upgrade packages",
-        "Implemented CI/CD infrastructure using Git/GitHub and TeamCity to improve quality and delivery"
+        "Implemented CI/CD infrastructure using Git/GitHub and TeamCity to improve quality and delivery",
+        "Used Redis for caching"
       ],
-      "tech": ".NET, ASP.NET WebAPI/MVC, SQL Server, Dapper, JavaScript, jQuery, SOAP, WCF, NUnit, TeamCity"
+      "tech": ".NET, ASP.NET WebAPI/MVC, SQL Server, Redis, Dapper, JavaScript, jQuery, SOAP, WCF, NUnit, TeamCity"
     }
   ],
   "educationTitle": "🎓 Education & Professional Development",
