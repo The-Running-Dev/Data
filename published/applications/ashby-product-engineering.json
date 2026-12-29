@@ -1,0 +1,1797 @@
+{
+  "schemaVersion": 1,
+  "id": "ashby-staff-product-engineering-eu",
+  "slug": "ashby-product-engineering",
+  "title": "Why We Should Work Together",
+  "description": "A role-specific product engineering proposal: commercial end-to-end ownership, useful abstractions, technical judgment and real user outcomes.",
+  "reviewedOn": "2026-12-29",
+  "role": {
+    "company": "Ashby",
+    "title": "Staff Software Engineer, Product Engineering – EU",
+    "retrievedOn": "2026-12-29",
+    "postingUrl": "https://jobs.ashbyhq.com/Ashby/c3c7125d-7883-4dff-a2bf-f5a55de4a364"
+  },
+  "links": [
+    {
+      "label": "Job Listing",
+      "href": "https://jobs.ashbyhq.com/Ashby/c3c7125d-7883-4dff-a2bf-f5a55de4a364"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    },
+    {
+      "label": "Contact",
+      "href": "https://subzerodev.com/contact/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-job",
+      "title": "Ashby Staff Product Engineering – EU",
+      "access": "public",
+      "href": "https://jobs.ashbyhq.com/Ashby/c3c7125d-7883-4dff-a2bf-f5a55de4a364",
+      "summary": "Active official listing: high-ownership Staff ICs design and ship product features, invest in reusable building blocks, balance quality and urgency and work with customers and colleagues.",
+      "observedOn": "2026-12-29",
+      "limitation": "Employer description, not a claim about a specific undisclosed team."
+    },
+    {
+      "id": "ev-cv",
+      "title": "Published Professional CV",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/cvData.json",
+      "summary": "Professional history: staff-level delivery ownership at Derivco, VistaPrint, Inventive, Contec, MXToolbox, Revionics and Symphony Video; AWS/Azure, SQL and application development.",
+      "observedOn": "2026-12-27",
+      "limitation": "Candidate-authored career history; employment scope and documented technical responsibilities, not direct-report counts or individual performance outcomes."
+    },
+    {
+      "id": "ev-catalogue",
+      "title": "Published Portfolio Catalogue",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/projects.json",
+      "summary": "Commercial and independent projects, including Contec BI, production Repairs and Manual Tests, Code Generator, AliaSQL and the distributed video patent.",
+      "observedOn": "2026-12-27",
+      "limitation": "Candidate-authored catalogue; historical source and employer-specific context are linked separately."
+    },
+    {
+      "id": "ev-netassure",
+      "title": "NetAssure Commercial Architecture",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/netassure/",
+      "summary": "Network assurance: monitoring, device data, support cases, notifications, an Angular/TypeScript client, Node/Express API with MariaDB and AWS services.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical commercial work; retained code is not a currently operated service."
+    },
+    {
+      "id": "ev-netassure-code",
+      "title": "NetAssure API Source",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/bf6b4b0104776eaee2d8883bfc113fbfd22e4edf/web-client/server",
+      "summary": "Historical TypeScript/Express API, TypeORM with relational storage, API documentation, test and build scripts.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical source; not a new test execution or production qualification."
+    },
+    {
+      "id": "ev-netassure-notification",
+      "title": "NetAssure AWS Notification Service",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/bf6b4b0104776eaee2d8883bfc113fbfd22e4edf/NotificationService",
+      "summary": "Separately packaged AWS Lambda/SNS notification service.",
+      "observedOn": "2026-12-27",
+      "limitation": "Source evidence of notification integration, not current scale or complete event-driven architecture."
+    },
+    {
+      "id": "ev-netassure-client",
+      "title": "NetAssure Angular Client",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/bf6b4b0104776eaee2d8883bfc113fbfd22e4edf/web-client/src",
+      "summary": "Historical commercial Angular/TypeScript application for network/device monitoring, support and reporting.",
+      "observedOn": "2026-12-29",
+      "limitation": "Historical source, not a current deployment."
+    },
+    {
+      "id": "ev-vista-scale",
+      "title": "Cimpress FY2023 Annual Report — Vista Commercial Scale",
+      "access": "public",
+      "href": "https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm",
+      "summary": "During the candidate’s VistaPrint tenure, the FY2023 annual report disclosed that the Vista business served more than 11 million small businesses annually. VistaPrint-branded e-commerce websites were a core part of that segment.",
+      "observedOn": "2026-12-27",
+      "limitation": "Contemporaneous company-segment disclosure, not the throughput of the particular payments services or an attribution of all customer volumes to the candidate."
+    },
+    {
+      "id": "ev-mxtoolbox-scale",
+      "title": "MXToolbox — Commercial Diagnostics and Monitoring Scale",
+      "access": "public",
+      "href": "https://mxtoolbox.com/aboutus.aspx",
+      "summary": "MxToolbox describes serving millions of technology professionals; its current site reports more than 55 million lookups monthly. The candidate reports working on the commercial flagship product during its earlier high-volume operation (2014–2016).",
+      "observedOn": "2026-12-27",
+      "limitation": "Current lookups are present-day company context, not a measured traffic figure from 2014–2016. The candidate’s role is documented in the published CV."
+    },
+    {
+      "id": "ev-contec-bi",
+      "title": "Contec – Commercial BI Repository",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Contec-BusinessIntelligence/blob/ef77d9575d8167f02f424a5e635d95acfc3e7e90/Contec.Data/Repositories/BIReportsRepository.cs",
+      "summary": "Historical source includes BI report and site associations, parameterized SQL/Dapper operations and report metadata; portfolio records a six-month BI tool evaluation and PowerBI interface.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical reporting and data integration source; not a claim of responsibility for all enterprise information systems."
+    },
+    {
+      "id": "ev-contec-repairs",
+      "title": "Contec – Production Equipment Applications",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Contec-Repairs/tree/3002637598802121032738ee93e531d8f36ce408",
+      "summary": "Archived Angular repairs application; candidate portfolio also records Manual Tests as a production equipment-testing application.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical commercial application, not a newly run test."
+    },
+    {
+      "id": "ev-code-generator",
+      "title": "Database-Schema-Driven Code Generator",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Tools-CodeGenerator/tree/608de9b1fc7679b4801f11a8ad885fb02ef8745e",
+      "summary": "Razor templates produce model, interface and repository classes from MySQL metadata. Includes generator and formatter tests. The portfolio associates its purpose with standardizing a Dapper repository pattern within a team.",
+      "observedOn": "2026-12-27",
+      "limitation": "Code generation from schema and templates, not a query optimizer or a DSL-to-SQL compiler."
+    },
+    {
+      "id": "ev-revionics",
+      "title": "Revionics – 2014 Retail Pricing Context",
+      "access": "public",
+      "href": "https://cdn2.hubspot.net/hubfs/160569/Library/market_guide_for_unified_pricing.pdf#page=14",
+      "summary": "Gartner’s November 2014 market guide describes Revionics’ retail price, promotion and markdown optimization: store/SKU models and more than 100 reported multichannel implementations, with SaaS and cloud delivery.",
+      "observedOn": "2026-12-27",
+      "limitation": "Employer context, not a personal throughput figure or claim of developing its pricing algorithms."
+    },
+    {
+      "id": "ev-ensemble",
+      "title": "Ensemble Video — Product and Deployment History",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/ensemble-video/",
+      "summary": "Commercial software engineering leadership and automated installation and upgrades; reported reduction from about six hours to about 30 minutes.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical candidate-reported durations, not an independently repeated benchmark or Ashby deployment equivalent."
+    },
+    {
+      "id": "ev-patent",
+      "title": "US9262545B2 – Distributed Video Content Management and Sharing",
+      "access": "public",
+      "href": "https://patents.google.com/patent/US9262545B2/en",
+      "summary": "Named co-inventor on the patent granted in 2016, arising from earlier video content management work.",
+      "observedOn": "2026-12-27",
+      "limitation": "Co-invention, not sole authorship or measured production load."
+    },
+    {
+      "id": "ev-derivco",
+      "title": "Derivco — Delivery Platform Adoption",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/derivco/",
+      "summary": "Commercial case study: version-controlled delivery framework developed with contributors and adopted across a division.",
+      "observedOn": "2026-12-27",
+      "limitation": "Approximately 430 projects, eight teams and 60 engineers are retained historical records/recollection; no measured delivery-time uplift or SaaS traffic claim."
+    },
+    {
+      "id": "ev-azure-templates",
+      "title": "Reusable Azure DevOps Templates",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates",
+      "access": "public",
+      "summary": "Public generalized templates for application, infrastructure, tests and deployment, drawing from commercial delivery experience.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical/generalized public source, not a copy of private trading systems."
+    },
+    {
+      "id": "ev-aliasql",
+      "title": "AliaSQL Database Deployment Contribution",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Database-AliaSQL/tree/b2a1fbb6c9b040600855200a1e85f80d220a6375",
+      "summary": "Public database deployment/versioning tool; portfolio records an open-source contribution.",
+      "observedOn": "2026-12-27",
+      "limitation": "No claim of project authorship or responsibility for all features."
+    },
+    {
+      "id": "ev-engine",
+      "title": "Reusable Rules and Deterministic Engine",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GameEngine/tree/49aa0aac5f5bd72bb9c70443269acd4c20d5738b",
+      "summary": "Strict TypeScript engine separates reusable rules, state evolution, save migration and replay from the games that consume it. Current source includes new planning projections for a simulation client.",
+      "observedOn": "2026-12-29",
+      "limitation": "Independent product-engine development, not customer production traffic or a claim that every consumer is released."
+    },
+    {
+      "id": "ev-adventures",
+      "title": "Adventures Browser Player",
+      "access": "public",
+      "href": "https://adventures.subzerodev.com/",
+      "summary": "Deployed browser application consuming the separate deterministic engine and published campaign content.",
+      "observedOn": "2026-12-29",
+      "limitation": "Independent deployed product; no active-user count or commercial revenue claim."
+    },
+    {
+      "id": "ev-adventures-offline",
+      "title": "Adventures — Offline Synchronization and Acceptance",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/docs/offline-play.md",
+      "summary": "Idempotency keys bound to exact request, atomic receipts, locks and replay; test scenarios exercise recovery from a lost server response.",
+      "observedOn": "2026-12-27",
+      "limitation": "Implementation and documented tests inspected. The candidate reports actual acceptance in the earlier application record; no new run performed."
+    },
+    {
+      "id": "ev-adventures-e2e",
+      "title": "Adventures — Real-Browser Offline Acceptance Harness",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/scripts/test-offline.mjs",
+      "summary": "Checks browser offline play through restart, pinned runtime identity through update, lost-response retry, single receipt and expected authoritative state.",
+      "observedOn": "2026-12-27",
+      "limitation": "Harness source inspected; not a new executed regression run."
+    },
+    {
+      "id": "ev-adventures-retries",
+      "title": "Adventures — External GitHub GraphQL Transport",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/server/src/discussions/github.ts",
+      "summary": "Bounded transport retries for retryable reads; createDiscussion is never retried because GraphQL offers no idempotency key and a lost response could duplicate the post.",
+      "observedOn": "2026-12-27",
+      "limitation": "Actual source inspected; no new execution or general circuit-breaker claim."
+    },
+    {
+      "id": "ev-projectair",
+      "title": "Project Air Playable Browser Game",
+      "access": "public",
+      "href": "https://projectair.subzerodev.com/",
+      "summary": "Playable independent browser prototype with dunk contests and three-point competition.",
+      "observedOn": "2026-12-29",
+      "limitation": "Current deployed game and latest development revision are distinct."
+    },
+    {
+      "id": "ev-air-case",
+      "title": "Project Air – Product Design and Gameplay Timing",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/i-built-a-dunk-contest-then-built-a-tool-to-choreograph-dunks/",
+      "summary": "December 26 case study: built a versioned visual dunk recipe editor, simulation and step-by-step gameplay cues. Found that a mechanically valid routine could be unplayable due to late guidance; corrected cue scheduling and reported scripted attempts.",
+      "observedOn": "2026-12-29",
+      "limitation": "Candidate-authored report with restricted implementation; scripted tests are not human playtests and physical-device acceptance remained open at the reported revision."
+    },
+    {
+      "id": "ev-application-origin",
+      "title": "A Real Problem Became a Reusable Application System",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/i-just-wanted-to-apply-for-a-job/",
+      "summary": "December 24 account: reusable evidence mapping, one detailed candidate source, shorter derived reading modes and human review.",
+      "observedOn": "2026-12-29",
+      "limitation": "Original motivation and proposed Studio scope; not evidence that every workflow was shipped."
+    },
+    {
+      "id": "ev-application-build",
+      "title": "Application Platform – Validated Three-Mode Renderer",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.com/blob/54ded7a83038691a64315d4dec3831e3d1a50900/docs/application-private-review.md",
+      "summary": "Current shared page renderer validates structured documents, generates distinct reading depths and tests exact content, links, diagrams, hydration and private review/release separation.",
+      "observedOn": "2026-12-29",
+      "limitation": "Independent product used by its author; no adoption or hiring-success claim."
+    },
+    {
+      "id": "ev-application-run",
+      "title": "Observed Local Job Workflow and Draft Verification",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/i-automated-the-part-of-job-hunting-i-hate/",
+      "summary": "December 26 report: a local workflow evaluated 80 unseen postings and surfaced 10; selected draft preserves source CV facts and rejects a deliberately altered number.",
+      "observedOn": "2026-12-29",
+      "limitation": "Reported local run; not a hiring success or accuracy metric, and not automatic submission."
+    },
+    {
+      "id": "ev-platform",
+      "title": "Reusable Application Hosting and Identity",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform",
+      "summary": "Shared hosting, authorization, tenancy, storage, notifications, events and observability conventions.",
+      "observedOn": "2026-12-27",
+      "limitation": "Public work in progress with packages released privately; no blanket production multi-tenant certification."
+    },
+    {
+      "id": "ev-contract",
+      "title": "Versioned Cross-Process Service Contracts",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.ServiceContract",
+      "access": "public",
+      "summary": "Language-neutral contracts shared by independent implementations; generated interfaces and validation enforce boundaries.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent architecture; not a proposal to replace Ashby’s existing abstractions."
+    },
+    {
+      "id": "ev-agentkit",
+      "title": "AgentKit Delivery Workflow",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit",
+      "summary": "Written briefs, architecture, behavioral contracts, scoped work, independent review, test evidence and exact-head merge checks.",
+      "observedOn": "2026-12-27",
+      "limitation": "Source demonstrates tooling and contracts; adoption across own project estate is distinct from company-wide adoption."
+    },
+    {
+      "id": "ev-ashby-ai",
+      "title": "Ashby's Published AI Engineering Approach",
+      "access": "public",
+      "href": "https://www.ashbyhq.com/blog/engineering/ai-ashby-engineering-and-the-future",
+      "summary": "Ashby describes engineer accountability, shared abstractions, written collaboration, reusable AI skills and review tooling.",
+      "observedOn": "2026-12-27",
+      "limitation": "Employer context, not evidence of candidate experience."
+    },
+    {
+      "id": "ev-leadership",
+      "title": "My Job Is to Remove Obstacles, Not Become One",
+      "href": "https://blog.subzerodev.com/my-job-is-to-remove-obstacles-not-become-one/",
+      "access": "public",
+      "summary": "Published December 26, 2026: my approach to management, giving engineers goals and context, autonomy, availability when judgment or escalation is needed, and removing blockers.",
+      "observedOn": "2026-12-28",
+      "limitation": "Personal account of leadership philosophy and experience; not a third-party performance review."
+    },
+    {
+      "id": "ev-ashby-communication",
+      "title": "Ashby – Thoughtful Communication",
+      "access": "public",
+      "href": "https://www.ashbyhq.com/blog/company/thoughtful-communication",
+      "summary": "Employer description of deliberate communication, written decisions and protected focus time.",
+      "observedOn": "2026-12-29",
+      "limitation": "Employer context, not evidence of candidate employment."
+    },
+    {
+      "id": "ev-atlas",
+      "title": "Project Atlas V2 – Reusable Product Boundaries",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/emergent-architecture-and-the-master-plan-i-never-wrote-v2/",
+      "summary": "Published December 23 architecture overview describes independently evolving products, shared contracts, delivery systems and reuse across the portfolio.",
+      "observedOn": "2026-12-29",
+      "limitation": "Candidate-authored architecture inventory; projects have distinct maturity levels."
+    },
+    {
+      "id": "ev-portfolio",
+      "title": "Portfolio – Commercial Work and Product Catalogue",
+      "access": "public",
+      "href": "https://portfolio.subzerodev.com/",
+      "summary": "Full professional CV and project inventory; 91 catalogue entries in the current master snapshot.",
+      "observedOn": "2026-12-29",
+      "limitation": "Catalogue entries are heterogeneous and not 91 commercial products or shipped applications."
+    },
+    {
+      "id": "ev-windowmanager",
+      "title": "WindowManager — Product Research and Original Shell Design",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.WindowManager",
+      "summary": "Original extensible Windows 11 desktop environment inspired by existing configurable shells. The portfolio documents plugin architecture, themes, layouts and controlled Explorer replacement; earlier product design compared LiteStep, Enlightenment, AfterStep and RafterStep.",
+      "observedOn": "2026-12-29",
+      "limitation": "Candidate-reported research and design context; implementation is under development, and real-shell acceptance is not complete."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-netassure",
+      "statement": "At Inventive (2017–2018), I independently architected and implemented NetAssure, a commercial network-assurance product. I brought together device monitoring, support cases, notifications and reporting with an Angular/TypeScript client, Node/Express API, MariaDB/TypeORM, Zabbix, Salesforce and AWS Lambda/SNS. I handled deployment with Docker/ECS, TeamCity and Octopus Deploy. The MVP attracted customers, opened a new business line and the project team grew to five developers.",
+      "summary": "I independently built NetAssure's commercial product end to end; its MVP attracted customers and opened a new business line.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure",
+        "ev-netassure-client",
+        "ev-netassure-code",
+        "ev-netassure-notification"
+      ],
+      "caveat": "The business outcomes are recorded in my career history; archived code is not a current operational service."
+    },
+    {
+      "id": "cl-vista",
+      "statement": "At VistaPrint I architected and implemented new payment methods across the React frontend and .NET backend of a commercial ecommerce product. I owned technical decisions and coordinated frontend/backend integrations, reviews and delivery while working on a team supporting critical payment systems.",
+      "summary": "I built frontend and backend payment methods for VistaPrint's real ecommerce customers.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-vista-scale"
+      ],
+      "caveat": "Company-scale customer context is not throughput attributed to my payment services."
+    },
+    {
+      "id": "cl-contec",
+      "statement": "At Contec I evaluated BI tools over six months, built a PowerBI reporting interface into the company's collected data and delivered two Angular line-of-business applications for equipment testing and repairs. I also established reusable deployment and architecture patterns across teams.",
+      "summary": "I translated internal operator needs into production Angular and business-intelligence applications.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-contec-bi",
+        "ev-contec-repairs"
+      ],
+      "caveat": "Internal users and historical source, not externally measured SaaS adoption."
+    },
+    {
+      "id": "cl-mxtoolbox",
+      "statement": "At MXToolbox I led R&D, specifications, design, development and testing of the commercial diagnostics flagship while maintaining MXToolbox.com. I implemented continuous delivery and used DynamoDB as part of the production work.",
+      "summary": "I worked on the commercial MXToolbox flagship, from specifications through delivery and maintenance.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-mxtoolbox-scale"
+      ],
+      "caveat": "Present-day company usage is not a historic personal traffic figure."
+    },
+    {
+      "id": "cl-video",
+      "statement": "At Symphony Video I worked directly with customers on requirements and implementation for the distributed Ensemble Video product, directed engineering and built installation and upgrade automation. I used Redis for caching and am a named co-inventor on the distributed video content management patent.",
+      "summary": "I worked directly with commercial customers and simplified delivery of a distributed video product.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble",
+        "ev-patent"
+      ],
+      "caveat": "Historical installation timing is candidate-reported; patent co-invention is not sole authorship."
+    },
+    {
+      "id": "cl-data",
+      "statement": "At Revionics I contributed to mission-critical retail pricing and markdown software with .NET and SQL Server, prototyped business applications using VoltDB and worked with MongoDB. At Contec and Inventive I also built real application data integrations and reporting surfaces.",
+      "summary": "I have product data, SQL, query and reporting experience across retail, BI and network assurance.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-revionics",
+        "ev-contec-bi",
+        "ev-netassure-code"
+      ],
+      "caveat": "I do not claim authorship of Revionics' optimization engine or Ashby's declarative query compiler."
+    },
+    {
+      "id": "cl-bluelion",
+      "statement": "I co-founded BlueLionHeart and owned the technical direction for a real-time sewer-level monitoring and overflow prediction product: sensor ingestion, AWS processing, analytics and automated alerts.",
+      "summary": "I co-founded and built real-world monitoring and alerting capabilities.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv"
+      ],
+      "caveat": "No quantified deployment footprint or measured reduction in overflows asserted."
+    },
+    {
+      "id": "cl-derivco",
+      "statement": "At Derivco I initiated and championed the Trading Division's move to version-controlled Azure DevOps YAML pipelines, working alongside contributors on reusable application, infrastructure, testing and operations templates. Adoption extended across approximately 430 projects, eight teams and 60 engineers.",
+      "summary": "I initiated reusable delivery building blocks at commercial scale: approximately 430 projects, eight teams and 60 engineers.",
+      "kind": "recollection",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-azure-templates"
+      ],
+      "caveat": "Historical division adoption scope, not my direct reports or a measured speedup."
+    },
+    {
+      "id": "cl-generator",
+      "statement": "After introducing Dapper to a team, I recognized the repeated work in writing repositories and built a Razor-template generator using database metadata to produce models, interfaces and data-access implementations. The historical repository contains formatter and generator tests.",
+      "summary": "I turned repeated data-access work into a reusable, schema-driven generator.",
+      "kind": "documented",
+      "evidence": [
+        "ev-catalogue",
+        "ev-code-generator",
+        "ev-aliasql"
+      ],
+      "caveat": "Schema-driven generation is related abstraction experience, not a SQL query planner."
+    },
+    {
+      "id": "cl-game",
+      "statement": "I designed a reusable deterministic TypeScript engine for rules, decisions, state, migrations and replay and applied it in a separate deployed browser player, Adventures. The separation allows the engine and campaigns to evolve independently of the player.",
+      "summary": "Reusable TypeScript rules, versioned state and replay drive an actual browser product.",
+      "kind": "documented",
+      "evidence": [
+        "ev-engine",
+        "ev-adventures",
+        "ev-atlas"
+      ],
+      "caveat": "Independent products; no commercial customer or usage claims."
+    },
+    {
+      "id": "cl-air",
+      "statement": "Project Air illustrates why the user outcome matters more than a technically correct implementation. A visual recipe authoring tool produced a mechanically valid dunk, but live instructions arrived too late for a human to execute it. I defined an earlier cue and more forgiving timing, with a redesign organized around run/jump, moves and finish. The published case reports fixed-delay scripted attempts before and after the correction.",
+      "summary": "I turned a mechanically correct but difficult-to-use interaction into a more usable product workflow.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-projectair",
+        "ev-air-case"
+      ],
+      "caveat": "Independent product; the reported revision is not automatically the live build. Scripted inputs are not human tests; physical-device acceptance remained open."
+    },
+    {
+      "id": "cl-app",
+      "statement": "I took a real repeated task—mapping job requirements to my experience—and combined existing data, evidence and workflows into this reusable application presentation system. A single validated document feeds three distinct reading depths; the controlled release process verifies exact content, links, responsive layout and hydration instead of trusting an AI-generated page.",
+      "summary": "This application itself is a product: one evidence source, three useful views and a verified delivery path.",
+      "kind": "documented",
+      "evidence": [
+        "ev-application-origin",
+        "ev-application-build",
+        "ev-application-run"
+      ],
+      "caveat": "Built for my own use; not an external customer product. The broader workflow and Studio plans are not all shipped."
+    },
+    {
+      "id": "cl-reliability",
+      "statement": "My independent application work carries product behavior beyond a happy-path prototype: Adventures' offline synchronization binds retries to exact intent, preserves receipts and replays expected state. Its browser harness addresses lost responses, restarts and runtime pinning. I also worked on a GitHub GraphQL integration that avoids retrying a create action when a lost result could create a duplicate.",
+      "summary": "I treat recovery, retry safety and user-visible outcomes as part of a feature, not an afterthought.",
+      "kind": "documented",
+      "evidence": [
+        "ev-adventures-offline",
+        "ev-adventures-e2e",
+        "ev-adventures-retries"
+      ],
+      "caveat": "Source and documented tests, not a new executed regression run or a GraphQL server ownership claim."
+    },
+    {
+      "id": "cl-platform",
+      "statement": "I build reusable hosting, service contracts, data publication and presentation boundaries across independent software products. The Platform framework centralizes shared concerns; versioned contracts make dependencies explicit. I do not make a product conform to a framework just because it exists.",
+      "summary": "I invest in reusable product building blocks but keep product needs and dependency direction explicit.",
+      "kind": "documented",
+      "evidence": [
+        "ev-platform",
+        "ev-contract",
+        "ev-atlas",
+        "ev-application-build"
+      ],
+      "caveat": "Platform is work in progress; no claim that Ashby needs my framework or that every feature uses it."
+    },
+    {
+      "id": "cl-ai",
+      "statement": "My current development uses Codex, Claude Code, written problem briefs and design/behavior contracts, scoped implementation, independent review, tests and exact-head acceptance. I use AI-assisted implementation extensively and take responsibility for design, tradeoffs, quality and what ships.",
+      "summary": "I use AI as engineering leverage, with written decisions, review and evidence rather than delegated judgment.",
+      "kind": "documented",
+      "evidence": [
+        "ev-agentkit",
+        "ev-application-run",
+        "ev-air-case",
+        "ev-ashby-ai"
+      ],
+      "caveat": "Independent operating method, not manual authorship of every line or proof of a quantified productivity gain."
+    },
+    {
+      "id": "cl-collab",
+      "statement": "Across Symphony Video, VistaPrint, Derivco and independent consultancy, I have worked with customers and colleagues to clarify outcomes, surface obstacles and coordinate decisions. My approach is to ask what the person is trying to accomplish before evaluating their proposed solution; I value direct feedback, low ego, and giving others useful context without becoming an approval bottleneck.",
+      "summary": "I work from the business problem, communicate decisions and collaborate without ego or unnecessary sign-off.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-leadership",
+        "ev-derivco"
+      ],
+      "caveat": "Candidate-reported approach and role history; no claim of Ashby-specific process or performance review."
+    },
+    {
+      "id": "cl-stack",
+      "statement": "My documented stack includes TypeScript/JavaScript, React, Angular, Node/Express, PostgreSQL, Redis caching (Symphony Video), C#/.NET, SQL Server, MariaDB, APIs and AWS/Azure delivery. The Adventures GitHub GraphQL transport demonstrates client integration and retry decisions.",
+      "summary": "Direct experience across Ashby's core stack, with GraphQL as integration experience rather than server ownership.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure-code",
+        "ev-adventures-retries",
+        "ev-portfolio"
+      ],
+      "caveat": "I have not claimed ownership of Ashby's GraphQL server or its query engine."
+    },
+    {
+      "id": "cl-learn",
+      "statement": "I have repeatedly moved across frameworks, languages and product domains: .NET, Angular, Node/TypeScript, React, relational and nonrelational data, cloud delivery and deterministic systems. I build small prototypes and practical feedback loops to test assumptions, and document open evidence gaps rather than treating passing tests as finished user acceptance.",
+      "summary": "I learn new stacks and domains through prototypes, source, tests and real feedback.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-air-case",
+        "ev-engine",
+        "ev-agentkit"
+      ],
+      "caveat": "Experiences vary by project; not all are sustained production roles."
+    },
+    {
+      "id": "cl-research",
+      "statement": "I research existing products and prototype the useful ideas before committing to a solution. At Contec I spent about six months evaluating business-intelligence tools and prototyped reporting with Power BI. For WindowManager, I investigated configurable desktop shells including LiteStep, Enlightenment and AfterStep, then designed an original plugin-hosted Windows environment with configurable panels, themes and recovery. I also compared existing basketball product mechanics and iterated on my own Project Air design. This is how I approach product discovery: evaluate what exists, make the workflow tangible, and build the version that solves the actual problem.",
+      "summary": "I evaluate existing products and prototype original solutions: commercial BI evaluation at Contec, configurable desktop-shell research, and original browser-product design.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-contec-bi",
+        "ev-windowmanager",
+        "ev-air-case",
+        "ev-catalogue"
+      ],
+      "caveat": "The confirmed experience covers comparison, research and prototypes; I do not attribute an undocumented formal wireframing process or claim that WindowManager is production-ready."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "met-experience",
+      "value": "20+",
+      "label": "Years of Engineering Experience",
+      "scope": "Career history spanning commercial and independent software engineering.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-team",
+      "value": "5",
+      "label": "NetAssure Project Developers",
+      "scope": "Project team grew to five after the commercial MVP; not headcount managed as exclusive authority. Historical career record reviewed December 2026.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure"
+      ]
+    },
+    {
+      "id": "met-contec",
+      "value": "6 months",
+      "label": "BI Evaluation",
+      "scope": "Duration of Contec business-intelligence tool evaluation, as recorded in the portfolio. Historical career record reviewed December 2026.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-cv",
+        "ev-contec-bi"
+      ]
+    },
+    {
+      "id": "met-video",
+      "value": "6 h → 30 min",
+      "label": "Ensemble Video Installation",
+      "scope": "Approximate historical candidate-reported installation duration before and after packaging/automation. Historical career record reviewed December 2026.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-ensemble"
+      ]
+    },
+    {
+      "id": "met-derivco-projects",
+      "value": "~430",
+      "label": "Derivco Division Projects",
+      "scope": "Historical adoption scope of shared delivery patterns, with eight teams and approximately sixty engineers. Historical career record reviewed December 2026.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-derivco-teams",
+      "value": "8",
+      "label": "Derivco Teams",
+      "scope": "Division adoption; not direct reports. Historical career record reviewed December 2026.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-derivco"
+      ]
+    },
+    {
+      "id": "met-air-before",
+      "value": "0 of 11",
+      "label": "Original Cue at 0.1 s Delay",
+      "scope": "Reported fixed-delay scripted dunk attempts with old guidance.",
+      "asOf": "2026-12-26",
+      "evidence": [
+        "ev-air-case"
+      ]
+    },
+    {
+      "id": "met-air-after",
+      "value": "9 of 15",
+      "label": "Suggested Timing at 0.1 s Delay",
+      "scope": "Reported fixed-delay scripted attempts with more timing room; different sample sizes, not a controlled human study.",
+      "asOf": "2026-12-26",
+      "evidence": [
+        "ev-air-case"
+      ]
+    },
+    {
+      "id": "met-app-modes",
+      "value": "3",
+      "label": "Application Reading Modes",
+      "scope": "Overview, Evidence and Full Dossier are distinct views of one validated document.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-application-build"
+      ]
+    },
+    {
+      "id": "met-catalogue",
+      "value": "91",
+      "label": "Catalogue Entries",
+      "scope": "Current published master project catalogue; heterogeneous entries, not a count of commercial or deployed products.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-portfolio",
+        "ev-catalogue"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r-ic",
+      "group": "Hands-On Product Ownership",
+      "text": "Senior IC who spends most of their time building and owns meaningful product areas."
+    },
+    {
+      "id": "r-stack",
+      "group": "Hands-On Product Ownership",
+      "text": "Tackle any part of the stack, including frontend, backend, data and infrastructure."
+    },
+    {
+      "id": "r-spec",
+      "group": "Hands-On Product Ownership",
+      "text": "Own research, product specifications, design and implementation from an ambiguous problem brief."
+    },
+    {
+      "id": "r-competitors",
+      "group": "Hands-On Product Ownership",
+      "text": "Research competing products and make wireframes when the feature requires them."
+    },
+    {
+      "id": "r-ambiguity",
+      "group": "Hands-On Product Ownership",
+      "text": "Solve ambiguous product and engineering problems, not merely CRUD implementation."
+    },
+    {
+      "id": "r-customers",
+      "group": "Customer Outcomes",
+      "text": "Investigate customer issues and own the user outcome, including less glamorous work."
+    },
+    {
+      "id": "r-usability",
+      "group": "Customer Outcomes",
+      "text": "Make product and design decisions based on useful workflows and actual user needs."
+    },
+    {
+      "id": "r-quality",
+      "group": "Customer Outcomes",
+      "text": "Balance urgency, quality, robustness and practical release readiness."
+    },
+    {
+      "id": "r-abstraction",
+      "group": "Building Blocks and Leverage",
+      "text": "Create reusable abstractions that solve a class of problems; advocate for the investment."
+    },
+    {
+      "id": "r-analytics",
+      "group": "Building Blocks and Leverage",
+      "text": "Work on flexible query, analytics, policy and workflow building blocks that can multiply feature delivery."
+    },
+    {
+      "id": "r-infra",
+      "group": "Building Blocks and Leverage",
+      "text": "Invest in developer tooling and delivery infrastructure without losing sight of the product."
+    },
+    {
+      "id": "r-ai",
+      "group": "Building Blocks and Leverage",
+      "text": "Use AI tooling to automate mundane work while keeping engineering judgment and quality."
+    },
+    {
+      "id": "r-autonomy",
+      "group": "Collaboration and Judgment",
+      "text": "Drive projects independently with minimal mandated process; keep stakeholders informed."
+    },
+    {
+      "id": "r-communication",
+      "group": "Collaboration and Judgment",
+      "text": "Collaborate with stakeholders and engineers, write proposals, make tradeoffs and communicate deliberately."
+    },
+    {
+      "id": "r-feedback",
+      "group": "Collaboration and Judgment",
+      "text": "Be ambitious, learn continuously, invite feedback and remain humble and kind."
+    },
+    {
+      "id": "r-balance",
+      "group": "Collaboration and Judgment",
+      "text": "Step back from implementation to understand the bigger problem and avoid process or architecture as ends in themselves."
+    },
+    {
+      "id": "r-tenured",
+      "group": "Collaboration and Judgment",
+      "text": "Work in a highly tenured organization where staff engineers build and formal junior mentorship is limited."
+    },
+    {
+      "id": "r-technologies",
+      "group": "Technical Foundation",
+      "text": "Strong typed-language fundamentals, TypeScript, React, Node.js, relational data, GraphQL and Redis; learn unfamiliar parts quickly."
+    },
+    {
+      "id": "r-inclusive",
+      "group": "Collaboration and Judgment",
+      "text": "Contribute to humble, diverse collaboration and a sustainable pace."
+    },
+    {
+      "id": "r-senior",
+      "group": "Technical Foundation",
+      "text": "At least four years as a full-time engineer; Staff/Senior Staff caliber responsibility."
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "r-ic",
+      "status": "direct",
+      "summary": "I have independently built commercial products, implemented payment features and built product tools; architecture is a means of delivery.",
+      "claims": [
+        "cl-netassure",
+        "cl-vista",
+        "cl-app"
+      ]
+    },
+    {
+      "requirement": "r-stack",
+      "status": "direct",
+      "summary": "NetAssure is full-stack and cloud delivery; VistaPrint and Contec add customer and operator-facing implementations.",
+      "claims": [
+        "cl-netassure",
+        "cl-vista",
+        "cl-contec",
+        "cl-stack"
+      ]
+    },
+    {
+      "requirement": "r-spec",
+      "status": "direct",
+      "summary": "Commercial specs, customer requirements, product design, implementation and iterative product prototyping are documented.",
+      "claims": [
+        "cl-netassure",
+        "cl-video",
+        "cl-mxtoolbox",
+        "cl-air"
+      ],
+      "boundary": "Formal competitive research and wireframe practice are discussed separately."
+    },
+    {
+      "requirement": "r-competitors",
+      "status": "direct",
+      "summary": "Direct experience researching competing and comparable products, evaluating tools, producing visual prototypes and iterating on original product designs.",
+      "claims": [
+        "cl-research",
+        "cl-contec",
+        "cl-air"
+      ],
+      "boundary": "Prototype-led design is confirmed; no specific wireframing tool or unsupported formal artifact is claimed."
+    },
+    {
+      "requirement": "r-ambiguity",
+      "status": "direct",
+      "summary": "NetAssure, commercial BI and product simulation design required synthesizing business needs and technical constraints.",
+      "claims": [
+        "cl-netassure",
+        "cl-contec",
+        "cl-air",
+        "cl-bluelion"
+      ]
+    },
+    {
+      "requirement": "r-customers",
+      "status": "direct",
+      "summary": "Customer requirements, production payment and diagnostics development, maintenance, installation support and recovery behaviors are part of my documented roles.",
+      "claims": [
+        "cl-video",
+        "cl-vista",
+        "cl-mxtoolbox",
+        "cl-reliability"
+      ]
+    },
+    {
+      "requirement": "r-usability",
+      "status": "direct",
+      "summary": "Commercial equipment and reporting interfaces, network assurance, and a documented playability correction show product thinking rather than implementation alone.",
+      "claims": [
+        "cl-netassure",
+        "cl-contec",
+        "cl-air"
+      ]
+    },
+    {
+      "requirement": "r-quality",
+      "status": "direct",
+      "summary": "Commercial MVP delivery, installation automation, recovery tests and honest acceptance gates show this balance.",
+      "claims": [
+        "cl-netassure",
+        "cl-video",
+        "cl-reliability",
+        "cl-air",
+        "cl-ai"
+      ]
+    },
+    {
+      "requirement": "r-abstraction",
+      "status": "direct",
+      "summary": "The Dapper generator, Derivco templates, deterministic engine and application document/renderer exemplify reuse driven by repeated needs.",
+      "claims": [
+        "cl-generator",
+        "cl-derivco",
+        "cl-game",
+        "cl-app"
+      ]
+    },
+    {
+      "requirement": "r-analytics",
+      "status": "direct",
+      "summary": "Commercial reporting and pricing experience plus a database-schema generator, reusable rules and shared application contracts provide concrete evidence.",
+      "claims": [
+        "cl-data",
+        "cl-generator",
+        "cl-game",
+        "cl-platform"
+      ],
+      "boundary": "No claim to have built Ashby's declarative filter-to-SQL compiler, scheduling optimizer or offer signing product."
+    },
+    {
+      "requirement": "r-infra",
+      "status": "direct",
+      "summary": "Derivco division adoption and reusable product deployment/verification systems are real examples.",
+      "claims": [
+        "cl-derivco",
+        "cl-netassure",
+        "cl-app",
+        "cl-platform"
+      ]
+    },
+    {
+      "requirement": "r-ai",
+      "status": "direct",
+      "summary": "Current use of AI-assisted implementation, explicit design decisions and verified acceptance matches the principle Ashby describes.",
+      "claims": [
+        "cl-ai",
+        "cl-app"
+      ]
+    },
+    {
+      "requirement": "r-autonomy",
+      "status": "direct",
+      "summary": "Independently led NetAssure product delivery; initiated division-wide change with contributors rather than waiting for instruction.",
+      "claims": [
+        "cl-netassure",
+        "cl-derivco",
+        "cl-collab"
+      ]
+    },
+    {
+      "requirement": "r-communication",
+      "status": "direct",
+      "summary": "Customer requirements, frontend/backend coordination, shared standards, written design and coaching show communication and partnership.",
+      "claims": [
+        "cl-video",
+        "cl-vista",
+        "cl-collab",
+        "cl-ai"
+      ]
+    },
+    {
+      "requirement": "r-feedback",
+      "status": "direct",
+      "summary": "Repeated domain transitions, iterative acceptance and explicit review practices; candidate-stated low-ego approach.",
+      "claims": [
+        "cl-learn",
+        "cl-collab",
+        "cl-ai"
+      ]
+    },
+    {
+      "requirement": "r-balance",
+      "status": "direct",
+      "summary": "The product problem originates the architecture: NetAssure, Project Air and the application system all exemplify this pattern.",
+      "claims": [
+        "cl-netassure",
+        "cl-air",
+        "cl-app",
+        "cl-collab"
+      ]
+    },
+    {
+      "requirement": "r-tenured",
+      "status": "direct",
+      "summary": "My own role has combined direct IC delivery and leadership; I am applying for hands-on product ownership, not a mentoring-only position.",
+      "claims": [
+        "cl-netassure",
+        "cl-vista",
+        "cl-collab"
+      ]
+    },
+    {
+      "requirement": "r-technologies",
+      "status": "direct",
+      "summary": "TypeScript, React, Node/Express, SQL/PostgreSQL and Redis are documented; GraphQL integration is demonstrated.",
+      "claims": [
+        "cl-stack",
+        "cl-learn"
+      ],
+      "boundary": "GraphQL client integration is not GraphQL server ownership. The listing explicitly does not require existing stack experience."
+    },
+    {
+      "requirement": "r-inclusive",
+      "status": "direct",
+      "summary": "My low-ego approach to collaboration, constructive feedback, context sharing and sustainable engineering is directly aligned with the stated working principles.",
+      "claims": [
+        "cl-collab",
+        "cl-ai"
+      ],
+      "boundary": "This is an alignment with individual team practices, not a claim of formal diversity-program ownership or a measured company-wide work-hours outcome."
+    },
+    {
+      "requirement": "r-senior",
+      "status": "direct",
+      "summary": "20+ years of commercial and independent software engineering including direct Staff-level scope and ownership.",
+      "claims": [
+        "cl-netassure",
+        "cl-derivco",
+        "cl-video",
+        "cl-vista"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-introduction",
+      "title": "Product Ownership, Not Just Architecture",
+      "blocks": [
+        {
+          "id": "full-why",
+          "kind": "text",
+          "paragraphs": [
+            "What caught my attention is not the title Staff Engineer. It's that your engineers are expected to own the problem, not merely implement somebody else's proposed solution. That is how I have worked at my best: understand what the customer or business is trying to accomplish, make the important decisions, build the feature, and follow it into use.",
+            "I am applying for the product engineering role as a hands-on IC, not as someone who wants to sit above a team doing architecture reviews. I want to be responsible for a meaningful product area, do the technical work, and improve the building blocks only where they help solve real problems."
+          ]
+        },
+        {
+          "id": "full-history",
+          "kind": "claims",
+          "heading": "Relevant Commercial and Independent Experience",
+          "claims": [
+            "cl-netassure",
+            "cl-vista",
+            "cl-video",
+            "cl-air",
+            "cl-app"
+          ]
+        },
+        {
+          "id": "full-experience-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "met-experience",
+            "met-catalogue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-netassure",
+      "title": "NetAssure: Commercial Product Ownership",
+      "blocks": [
+        {
+          "id": "full-netassure-context",
+          "kind": "text",
+          "heading": "The Problem and the Outcome",
+          "paragraphs": [
+            "At Inventive, network assurance meant making monitoring, reporting, device information, support cases and notifications usable as one commercial application. The engineering work was not confined to a frontend or backend ticket. I independently architected and implemented the product, selected the technical approach and delivered the MVP. My documented career history records new customers, a new business line and a project team that grew to five developers."
+          ]
+        },
+        {
+          "id": "full-netassure-architecture",
+          "kind": "diagram",
+          "heading": "From Customer Workflow to Shippable Software",
+          "caption": "Historical NetAssure architecture: application interfaces, relational state, external systems and separately packaged notifications. High-level diagram, not a complete network map.",
+          "source": "flowchart TD\n  U[Customer and support workflows] --> W[Angular and TypeScript client]\n  W --> A[Node and Express API]\n  A --> R[MariaDB and TypeORM]\n  A --> Z[Zabbix monitoring]\n  A --> S[Salesforce support cases]\n  A --> N[AWS Lambda notification service]\n  N --> SNS[SNS alerts]"
+        },
+        {
+          "id": "full-netassure-claim",
+          "kind": "claims",
+          "heading": "What I Actually Built",
+          "claims": [
+            "cl-netassure"
+          ]
+        },
+        {
+          "id": "full-netassure-metrics",
+          "kind": "metrics",
+          "heading": "Commercial Context",
+          "metrics": [
+            "met-team"
+          ]
+        },
+        {
+          "id": "full-netassure-lesson",
+          "kind": "text",
+          "heading": "Why This Matters at Ashby",
+          "paragraphs": [
+            "Your examples of scheduling, flexible filters and completing offer workflows are different domains, but they share the same engineering challenge: put the actual customer activity first, then connect interfaces, data, integrations and failure modes into a coherent outcome. That is the part of product engineering I enjoy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-customer-case",
+      "title": "Commercial Products Across the Stack",
+      "blocks": [
+        {
+          "id": "full-commercial-cases",
+          "kind": "claims",
+          "heading": "Customer-Facing Systems",
+          "claims": [
+            "cl-vista",
+            "cl-mxtoolbox",
+            "cl-video"
+          ]
+        },
+        {
+          "id": "full-commercial-data",
+          "kind": "claims",
+          "heading": "Data, Reporting and Operational Workflows",
+          "claims": [
+            "cl-contec",
+            "cl-data",
+            "cl-bluelion"
+          ]
+        },
+        {
+          "id": "full-product-discovery",
+          "kind": "claims",
+          "heading": "Research, Comparison and Prototyping",
+          "claims": [
+            "cl-research"
+          ]
+        },
+        {
+          "id": "full-commercial-table",
+          "kind": "table",
+          "heading": "A Career of Real Product Context",
+          "caption": "The work spans external products, internal users and independent products; these are distinct types of responsibility.",
+          "columns": [
+            "Role",
+            "Actual Work",
+            "Product Implication"
+          ],
+          "rows": [
+            [
+              "VistaPrint",
+              "Frontend and backend commercial payments",
+              "Customer-facing checkout and integration decisions"
+            ],
+            [
+              "Inventive",
+              "NetAssure product and deployment",
+              "Monitoring, support, alerts and commercial MVP"
+            ],
+            [
+              "Contec",
+              "Equipment repair/test and BI applications",
+              "Operator workflow, reports and data access"
+            ],
+            [
+              "MXToolbox",
+              "Flagship diagnostics and maintenance",
+              "R&D, specs, test and delivery for a real commercial product"
+            ],
+            [
+              "Revionics",
+              "Retail pricing and markdown software",
+              "Mission-critical data-dependent product"
+            ],
+            [
+              "Symphony Video",
+              "Distributed video, customer requirements and installation",
+              "Customer workflow and operational usability"
+            ],
+            [
+              "BlueLionHeart",
+              "Sensor analytics, monitoring and alerts",
+              "Domain problem translated into a product"
+            ],
+            [
+              "Derivco",
+              "Trading projects and common delivery framework",
+              "Velocity and reliability across teams"
+            ],
+            [
+              "SubZeroDev",
+              "Independent product studio, apps and reusable engines",
+              "End-to-end building, usability, iteration and release evidence"
+            ]
+          ]
+        },
+        {
+          "id": "full-commercial-metrics",
+          "kind": "metrics",
+          "heading": "Selected Historical Outcomes",
+          "metrics": [
+            "met-contec",
+            "met-video"
+          ]
+        },
+        {
+          "id": "full-commercial-boundary",
+          "kind": "text",
+          "heading": "Commercial Scale Without Invented Traffic",
+          "paragraphs": [
+            "VistaPrint and MXToolbox operate large commercial services. My payments and diagnostics work was real customer-facing engineering; the company-scale figures in the linked sources are context, not personal request rates or service SLOs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-air",
+      "title": "Product Air: When Correct Code Is Not a Good Product",
+      "blocks": [
+        {
+          "id": "full-air-context",
+          "kind": "text",
+          "heading": "The User Problem",
+          "paragraphs": [
+            "For my own browser basketball game, a user should be able to create a dunk routine, understand how to perform it and actually execute it. The game grew a visual authoring tool with versioned recipes, independent move lanes, a feasibility simulation and live input guidance. Then the important flaw appeared: the simulation could succeed while its instructions arrived too late for the player."
+          ]
+        },
+        {
+          "id": "full-air-loop",
+          "kind": "diagram",
+          "heading": "From Intent to Playable Feedback",
+          "caption": "Recipe intent, feasibility calculation, actual execution and observed feedback remain separate responsibilities.",
+          "source": "flowchart LR\n  R[Saved recipe] --> S[Feasibility simulation]\n  S --> P[Visual preview]\n  S --> G[Live input guidance]\n  G --> E[Player attempt]\n  E --> O[Observed timing and result]\n  O --> G\n  P --> R"
+        },
+        {
+          "id": "full-air-claim",
+          "kind": "claims",
+          "heading": "The Decision and Its Limits",
+          "claims": [
+            "cl-air"
+          ]
+        },
+        {
+          "id": "full-air-results",
+          "kind": "table",
+          "heading": "Reported Scripted Gameplay Results",
+          "caption": "Published December 26 case report; fixed artificial delays, different sample counts, not a controlled human trial.",
+          "columns": [
+            "Cue and Timing",
+            "Reaction Delay",
+            "Successful Attempts"
+          ],
+          "rows": [
+            [
+              "Original cue",
+              "0.1 s",
+              "0 of 11"
+            ],
+            [
+              "Corrected cue, initial timing",
+              "0.1 s",
+              "3 of 5"
+            ],
+            [
+              "Corrected cue, initial timing",
+              "0.2 s",
+              "0 successful"
+            ],
+            [
+              "Suggested timing with more room",
+              "0.1 s",
+              "9 of 15"
+            ],
+            [
+              "Suggested timing with more room",
+              "0.2 s",
+              "6 of 15"
+            ]
+          ]
+        },
+        {
+          "id": "full-air-lesson",
+          "kind": "text",
+          "heading": "The Product Lesson",
+          "paragraphs": [
+            "The goal was not to make a unit test green or to create a perfect-looking recipe. It was to make a routine a player could realistically perform. The changed timing and clearer guidance are measurable in scripted conditions, but the article explicitly records outstanding physical-device and manual interactive acceptance. This distinction is the point: engineering correctness and product usefulness are overlapping, not identical."
+          ]
+        },
+        {
+          "id": "full-air-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "met-air-before",
+            "met-air-after"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-leverage",
+      "title": "Building Blocks That Earn Their Keep",
+      "blocks": [
+        {
+          "id": "full-leverage-intro",
+          "kind": "text",
+          "paragraphs": [
+            "A useful abstraction starts with a real repeated problem. I have invested in reusable data-access code, delivery templates, application contracts, state engines and presentation components when the work demonstrated a shared need. The payoff should be better products and fewer repeated decisions, not a bigger framework for its own sake."
+          ]
+        },
+        {
+          "id": "full-leverage-commercial",
+          "kind": "claims",
+          "heading": "Commercial Leverage",
+          "claims": [
+            "cl-generator",
+            "cl-derivco"
+          ]
+        },
+        {
+          "id": "full-derivco-metrics",
+          "kind": "metrics",
+          "heading": "Division Adoption",
+          "metrics": [
+            "met-derivco-projects",
+            "met-derivco-teams"
+          ]
+        },
+        {
+          "id": "full-derivco-diagram",
+          "kind": "diagram",
+          "heading": "Reusable Delivery, Local Product Decisions",
+          "caption": "Historical division-wide change: shared building blocks supported different team workloads without becoming the application itself.",
+          "source": "flowchart TD\n  P[Repeated delivery problems] --> C[Common YAML templates]\n  C --> A[Application workloads]\n  C --> I[Infrastructure workloads]\n  C --> T[Testing and operations]\n  A --> E[Teams own product decisions]\n  I --> E\n  T --> E"
+        },
+        {
+          "id": "full-leverage-current",
+          "kind": "claims",
+          "heading": "Current Product and Platform Building Blocks",
+          "claims": [
+            "cl-game",
+            "cl-platform"
+          ]
+        },
+        {
+          "id": "full-ashby-abstractions",
+          "kind": "text",
+          "heading": "Where Our Approaches Meet",
+          "paragraphs": [
+            "Ashby's documented common analytics, policy, workflow and design-system components interest me because a feature can improve a capability that other features then inherit. I have spent much of my career doing this across different domains. I would learn the abstractions you already have instead of assuming my preferred tools or architectures should replace them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-application",
+      "title": "This Page Is a Real Product Example",
+      "blocks": [
+        {
+          "id": "full-application-problem",
+          "kind": "text",
+          "heading": "One Problem, Repeated Across Applications",
+          "paragraphs": [
+            "I had an existing portfolio, master CV, project evidence and job-discovery workflows. Rather than write every explanation from scratch, I built a structured application workflow and a reusable page renderer. The same candidate document serves a brief overview, curated evidence and a complete dossier. This page is one actual use of that system, not a demonstration invented for this role."
+          ]
+        },
+        {
+          "id": "full-application-architecture",
+          "kind": "diagram",
+          "heading": "One Document, Three Reading Modes",
+          "caption": "A structured document separates authored evidence from presentation. Approval and release are explicit boundaries.",
+          "source": "flowchart TD\n  J[Actual role requirements] --> E[Career and project evidence]\n  E --> D[Validated candidate document]\n  D --> O[30 second overview]\n  D --> I[Evidence view]\n  D --> F[Full dossier]\n  D --> V[Private browser review]\n  V --> P[Approved exact digest]\n  P --> L[Verified release]"
+        },
+        {
+          "id": "full-application-claim",
+          "kind": "claims",
+          "heading": "Built for an Actual Need",
+          "claims": [
+            "cl-app"
+          ]
+        },
+        {
+          "id": "full-application-metric",
+          "kind": "metrics",
+          "heading": "Shared Product Surface",
+          "metrics": [
+            "met-app-modes"
+          ]
+        },
+        {
+          "id": "full-application-limit",
+          "kind": "text",
+          "heading": "A Product, Not a Claim of Market Traction",
+          "paragraphs": [
+            "I use this system myself and maintain it alongside the website and portfolio. The public renderer validates exact content and checks all reading modes before publication. The larger Studio and workflow plans are distinct from the features that have actually been implemented."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-quality",
+      "title": "Product Reliability and Technical Foundation",
+      "blocks": [
+        {
+          "id": "full-reliability-proof",
+          "kind": "claims",
+          "heading": "Beyond the Happy Path",
+          "claims": [
+            "cl-reliability"
+          ]
+        },
+        {
+          "id": "full-stack-proof",
+          "kind": "claims",
+          "heading": "The Technology Stack",
+          "claims": [
+            "cl-stack",
+            "cl-learn"
+          ]
+        },
+        {
+          "id": "full-stack-table",
+          "kind": "table",
+          "heading": "Ashby's Stack and My Relevant Experience",
+          "caption": "Specific evidence rather than a blanket claim of equivalent ownership.",
+          "columns": [
+            "Area",
+            "Relevant Experience",
+            "Boundary"
+          ],
+          "rows": [
+            [
+              "TypeScript and Node.js",
+              "NetAssure, current product and engine work",
+              "Actual TypeScript client/backend and reusable rules"
+            ],
+            [
+              "React and UI",
+              "VistaPrint payments, independent portal and product interfaces",
+              "Angular also extensively used commercially"
+            ],
+            [
+              "PostgreSQL and relational data",
+              "Current applications, SQL Server, MariaDB/TypeORM, reporting",
+              "No measured claim about Ashby's SQL planner"
+            ],
+            [
+              "Redis",
+              "Commercial caching at Symphony Video",
+              "No claim of Ashby-specific Redis topology"
+            ],
+            [
+              "GraphQL",
+              "Adventures GitHub GraphQL transport",
+              "Consumer/integration rather than server ownership"
+            ],
+            [
+              "Infrastructure and quality",
+              "AWS, Azure, container deployment, CI/CD, acceptance tests",
+              "Direct product delivery, not a claim of Ashby's deployment cadence"
+            ]
+          ]
+        },
+        {
+          "id": "full-debugging",
+          "kind": "text",
+          "heading": "Engineering Fundamentals Transfer",
+          "paragraphs": [
+            "The advertised stack is familiar, but the more important match is knowing how to debug a problem across layers, understand how state changes, keep contracts useful and verify the outcome. My experience includes typed .NET and TypeScript, two generations of JavaScript frameworks, SQL and multiple cloud environments."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-work-style",
+      "title": "How I Work With Other Engineers",
+      "blocks": [
+        {
+          "id": "full-collaboration-claim",
+          "kind": "claims",
+          "heading": "Autonomy, Communication and Shared Judgment",
+          "claims": [
+            "cl-collab",
+            "cl-ai"
+          ]
+        },
+        {
+          "id": "full-work-principles",
+          "kind": "list",
+          "heading": "Practices I Would Bring",
+          "items": [
+            "Clarify the intended business or customer outcome before evaluating proposed solutions.",
+            "Write down consequential choices, tradeoffs and unresolved questions; communicate early when a decision affects another team.",
+            "Prototype and investigate with direct user or stakeholder feedback wherever available.",
+            "Pair with the right people and use review as a way to challenge assumptions, not as an approval ritual.",
+            "Use AI for leverage while retaining responsibility for correctness, design and what ships."
+          ]
+        },
+        {
+          "id": "full-work-ashby",
+          "kind": "text",
+          "heading": "Why the IC Role Matters",
+          "paragraphs": [
+            "I have led teams and mentored engineers, but I am intentionally applying for this Staff product IC role. I do not need an organizational title, direct reports, or sign-off authority to lead through the software I build. Ashby's focus on experienced peers, deliberate communication and work across the stack is an environment in which I can bring that combination of ownership and collaboration."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-requirements",
+      "title": "Role Requirements and Evidence",
+      "blocks": [
+        {
+          "id": "full-mapping-intro",
+          "kind": "text",
+          "paragraphs": [
+            "The following maps the role's actual expectations to relevant evidence rather than assigning a numerical applicant score. Direct evidence is established by documented work or my career account. Transferable evidence distinguishes similar experience from a particular practice or technology that the record does not establish."
+          ]
+        },
+        {
+          "id": "full-req-group-1",
+          "kind": "requirements",
+          "heading": "Hands-On Product Ownership",
+          "requirements": [
+            "r-ic",
+            "r-stack",
+            "r-spec",
+            "r-competitors",
+            "r-ambiguity"
+          ]
+        },
+        {
+          "id": "full-req-group-2",
+          "kind": "requirements",
+          "heading": "Customer Outcomes",
+          "requirements": [
+            "r-customers",
+            "r-usability",
+            "r-quality"
+          ]
+        },
+        {
+          "id": "full-req-group-3",
+          "kind": "requirements",
+          "heading": "Building Blocks and Leverage",
+          "requirements": [
+            "r-abstraction",
+            "r-analytics",
+            "r-infra",
+            "r-ai"
+          ]
+        },
+        {
+          "id": "full-req-group-4",
+          "kind": "requirements",
+          "heading": "Collaboration and Judgment",
+          "requirements": [
+            "r-autonomy",
+            "r-communication",
+            "r-feedback",
+            "r-balance",
+            "r-tenured",
+            "r-inclusive"
+          ]
+        },
+        {
+          "id": "full-req-group-5",
+          "kind": "requirements",
+          "heading": "Technical Foundation",
+          "requirements": [
+            "r-technologies",
+            "r-senior"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-conclusion",
+      "title": "What We Could Work On Together",
+      "blocks": [
+        {
+          "id": "full-close",
+          "kind": "text",
+          "paragraphs": [
+            "I would like to join a product area, understand the users and their constraints, build the feature end to end, and improve shared building blocks when the evidence warrants it. I bring the experience of shipping commercial products, owning technical decisions, learning unfamiliar domains and making reusable software serve an actual purpose.",
+            "The part I find compelling about Ashby is that your culture explicitly gives engineers the agency to do this. I would welcome a conversation about the product problems you want your next Staff engineer to own."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "overview-main",
+          "title": "Own the Problem, Build the Product",
+          "blocks": [
+            {
+              "id": "overview-intro",
+              "kind": "text",
+              "paragraphs": [
+                "Ashby asks Staff engineers to understand a customer problem, design the solution, ship it and improve the building blocks. That is what I do."
+              ]
+            },
+            {
+              "id": "overview-proof",
+              "kind": "claims",
+              "heading": "Why I Would Be Useful",
+              "claims": [
+                "cl-netassure",
+                "cl-vista",
+                "cl-derivco",
+                "cl-app"
+              ]
+            },
+            {
+              "id": "overview-close",
+              "kind": "text",
+              "paragraphs": [
+                "20+ years of hands-on engineering. I want to build with your team, not review from the sidelines."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "4–5 minutes",
+      "sections": [
+        {
+          "id": "evidence-intro",
+          "title": "A Hands-On Product Engineer",
+          "blocks": [
+            {
+              "id": "evidence-opening",
+              "kind": "text",
+              "paragraphs": [
+                "My strongest relevant history is full-stack commercial product ownership: understand users, make decisions, implement, release and improve. I have built the product as well as the infrastructure that makes delivery easier."
+              ]
+            },
+            {
+              "id": "evidence-netassure",
+              "kind": "claims",
+              "heading": "Commercial Product Built End to End",
+              "claims": [
+                "cl-netassure"
+              ]
+            },
+            {
+              "id": "evidence-netassure-metric",
+              "kind": "metrics",
+              "heading": "Commercial Outcome",
+              "metrics": [
+                "met-team"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evidence-commercial",
+          "title": "Real Customers and Operational Workflows",
+          "blocks": [
+            {
+              "id": "evidence-customer-proof",
+              "kind": "claims",
+              "heading": "Commercial Products",
+              "claims": [
+                "cl-vista",
+                "cl-mxtoolbox",
+                "cl-contec",
+                "cl-video"
+              ]
+            },
+            {
+              "id": "evidence-installation",
+              "kind": "metrics",
+              "heading": "Historical Delivery Outcome",
+              "metrics": [
+                "met-video"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evidence-product",
+          "title": "Product Decisions, Not Just Technical Decisions",
+          "blocks": [
+            {
+              "id": "evidence-air-intro",
+              "kind": "text",
+              "paragraphs": [
+                "Project Air is independent work, but it illustrates a concrete product issue: a valid simulated dunk was not a playable dunk when a user received instructions too late. A change to cue timing improved scripted outcomes; the case records remaining human and device validation."
+              ]
+            },
+            {
+              "id": "evidence-discovery",
+              "kind": "claims",
+              "heading": "Product Discovery",
+              "claims": [
+                "cl-research"
+              ]
+            },
+            {
+              "id": "evidence-air-claim",
+              "kind": "claims",
+              "heading": "The Product Judgment",
+              "claims": [
+                "cl-air"
+              ]
+            },
+            {
+              "id": "evidence-air-metrics",
+              "kind": "metrics",
+              "heading": "Reported Scripted Results",
+              "metrics": [
+                "met-air-before",
+                "met-air-after"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evidence-reuse",
+          "title": "Leverage Through Reusable Building Blocks",
+          "blocks": [
+            {
+              "id": "evidence-reuse-claims",
+              "kind": "claims",
+              "heading": "Commercial and Current Work",
+              "claims": [
+                "cl-generator",
+                "cl-derivco",
+                "cl-game"
+              ]
+            },
+            {
+              "id": "evidence-adoption",
+              "kind": "metrics",
+              "heading": "Derivco's Historical Adoption",
+              "metrics": [
+                "met-derivco-projects",
+                "met-derivco-teams"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evidence-this",
+          "title": "The Page You Are Reading",
+          "blocks": [
+            {
+              "id": "evidence-system",
+              "kind": "claims",
+              "heading": "My Application as a Product",
+              "claims": [
+                "cl-app"
+              ]
+            },
+            {
+              "id": "evidence-three-modes",
+              "kind": "diagram",
+              "heading": "One Evidence Model",
+              "caption": "Distinct views of one reviewed application document.",
+              "source": "flowchart LR\n  D[Candidate document] --> O[Overview]\n  D --> E[Evidence]\n  D --> F[Full dossier]"
+            }
+          ]
+        },
+        {
+          "id": "evidence-work",
+          "title": "A Familiar Stack and Collaborative Working Style",
+          "blocks": [
+            {
+              "id": "evidence-core",
+              "kind": "claims",
+              "heading": "Technical and Team Fit",
+              "claims": [
+                "cl-stack",
+                "cl-ai",
+                "cl-collab"
+              ]
+            },
+            {
+              "id": "evidence-boundaries",
+              "kind": "text",
+              "heading": "What I Would Learn",
+              "paragraphs": [
+                "I have GraphQL integration experience, not GraphQL server ownership. I have not claimed to have built Ashby's specific scheduling, query compiler or offer-signing components. I would learn your product primitives, research the problem with the team and build the right solution within your existing architecture."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
