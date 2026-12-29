@@ -1,0 +1,1467 @@
+{
+  "schemaVersion": 1,
+  "id": "ashby-engineering-leader-eu",
+  "slug": "ashby-engineering-leader",
+  "title": "Why We Should Work Together",
+  "description": "Hands-on engineering management, autonomous teams, commercial product ownership and reusable engineering leverage — mapped to Ashby’s Engineering Leader – EU role.",
+  "reviewedOn": "2026-12-29",
+  "role": {
+    "company": "Ashby",
+    "title": "Engineering Leader – EU",
+    "postingUrl": "https://jobs.ashbyhq.com/Ashby/7458d4e9-da2e-47bd-98cb-adfda43d42b2",
+    "retrievedOn": "2026-12-28"
+  },
+  "links": [
+    {
+      "label": "Job Listing",
+      "href": "https://jobs.ashbyhq.com/Ashby/7458d4e9-da2e-47bd-98cb-adfda43d42b2"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    },
+    {
+      "label": "Contact",
+      "href": "https://subzerodev.com/contact/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-derivco",
+      "title": "Derivco — Delivery Platform Adoption",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/derivco/",
+      "summary": "Commercial case study: version-controlled delivery framework developed with contributors and adopted across a division.",
+      "observedOn": "2026-12-27",
+      "limitation": "Approximately 430 projects, eight teams and 60 engineers are retained historical records/recollection; no measured delivery-time uplift or SaaS traffic claim."
+    },
+    {
+      "id": "ev-cv",
+      "title": "Published Professional CV",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/cvData.json",
+      "summary": "Professional history: staff-level delivery ownership at Derivco, VistaPrint, Inventive, Contec, MXToolbox, Revionics and Symphony Video; AWS/Azure, SQL and application development.",
+      "observedOn": "2026-12-27",
+      "limitation": "Candidate-authored career history; employment scope and documented technical responsibilities, not direct-report counts or individual performance outcomes."
+    },
+    {
+      "id": "ev-netassure",
+      "title": "NetAssure Commercial Architecture",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/netassure/",
+      "summary": "Network assurance: monitoring, device data, support cases, notifications, an Angular/TypeScript client, Node/Express API with MariaDB and AWS services.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical commercial work; retained code is not a currently operated service."
+    },
+    {
+      "id": "ev-netassure-code",
+      "title": "NetAssure API Source",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/web-client/server",
+      "summary": "Historical TypeScript/Express API, TypeORM with relational storage, API documentation, test and build scripts.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical source; not a new test execution or production qualification."
+    },
+    {
+      "id": "ev-netassure-notification",
+      "title": "NetAssure AWS Notification Service",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure/tree/master/NotificationService",
+      "summary": "Separately packaged AWS Lambda/SNS notification service.",
+      "observedOn": "2026-12-27",
+      "limitation": "Source evidence of notification integration, not current scale or complete event-driven architecture."
+    },
+    {
+      "id": "ev-github",
+      "title": "Declarative GitHub Governance",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitHub",
+      "summary": "OpenTofu repository standard, rulesets, per-repo differences, guarded plan/apply and one-command project scaffolding.",
+      "observedOn": "2026-12-27",
+      "limitation": "Documentation and source show policy mechanisms; deployed enforcement needs consumer-specific read-back."
+    },
+    {
+      "id": "ev-templates",
+      "title": "Reusable GitHub Actions Templates",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/GitHub-ActionTemplates",
+      "summary": "Shared build, testing, versioning, packaging and container workflows with policy checking and pinned callers.",
+      "observedOn": "2026-12-27",
+      "limitation": "Repository and documentation; not a measured organization-wide deployment frequency."
+    },
+    {
+      "id": "ev-ci-adoption",
+      "title": "October 5 Delivery Adoption Report",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/state-of-dev-2026-10-05/",
+      "summary": "Sixteen repositories adopted callable common workflows in one reported week.",
+      "observedOn": "2026-10-05",
+      "limitation": "Independent portfolio consumers; not sixteen commercial clients or teams."
+    },
+    {
+      "id": "ev-runners",
+      "title": "Shared Execution Infrastructure",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Runners",
+      "summary": "Windows/Linux runner lifecycle, reproducible tool setup, per-host configuration and operational documentation.",
+      "observedOn": "2026-12-27",
+      "limitation": "Shared independent portfolio execution infrastructure; not an external customer fleet."
+    },
+    {
+      "id": "ev-gitservice",
+      "title": "GitService — Controlled Repository Access",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitService",
+      "summary": "Capability intersection, per-repository and writable-path grants, revocation and operation audit.",
+      "observedOn": "2026-12-27",
+      "limitation": "Repository tool access boundary; not a hostile-code sandbox or certification of customer-data compliance."
+    },
+    {
+      "id": "ev-platform",
+      "title": "Reusable Application Hosting and Identity",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform",
+      "summary": "Shared hosting, authorization, tenancy, storage, notifications, events and observability conventions.",
+      "observedOn": "2026-12-27",
+      "limitation": "Public work in progress with packages released privately; no blanket production multi-tenant certification."
+    },
+    {
+      "id": "ev-agentkit",
+      "title": "AgentKit Delivery Workflow",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit",
+      "summary": "Written briefs, architecture, behavioral contracts, scoped work, independent review, test evidence and exact-head merge checks.",
+      "observedOn": "2026-12-27",
+      "limitation": "Source demonstrates tooling and contracts; adoption across own project estate is distinct from company-wide adoption."
+    },
+    {
+      "id": "ev-telemetry",
+      "title": "August 24 Engineering Telemetry",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/state-of-dev-2026-08-24/",
+      "summary": "324 primary sessions, including 219 housekeeping-only sessions, in a dated report; prompted automation of repeatable tasks.",
+      "observedOn": "2026-08-24",
+      "limitation": "Candidate's measured estate report, not a productivity uplift or causal experiment."
+    },
+    {
+      "id": "ev-memory",
+      "title": "MemoryKit Retrieval Qualification",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit/blob/main/docs/validation/semantic-qualification.md",
+      "summary": "Final selector passed 58/58 retrieval cases but cold p95 was 37.8 seconds against a 10-second readiness gate.",
+      "observedOn": "2026-11-05",
+      "limitation": "Single synthetic qualification run on shared laptop; cutover was deferred."
+    },
+    {
+      "id": "ev-composition",
+      "title": "Compositional Architecture Philosophy",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/ai-assisted-engineering-workflow/",
+      "summary": "Public engineering method: written specification, implementation and operational feedback with independent verification.",
+      "observedOn": "2026-12-27",
+      "limitation": "Authored methodology rather than proof of every claimed outcome."
+    },
+    {
+      "id": "ev-ensemble",
+      "title": "Ensemble Video — Product and Deployment History",
+      "access": "public",
+      "href": "https://subzerodev.com/consulting/case-studies/ensemble-video/",
+      "summary": "Commercial software engineering leadership and automated installation and upgrades; reported reduction from about six hours to about 30 minutes.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical candidate-reported durations, not an independently repeated benchmark or Ashby deployment equivalent."
+    },
+    {
+      "id": "ev-ashby-ai",
+      "title": "Ashby's Published AI Engineering Approach",
+      "access": "public",
+      "href": "https://www.ashbyhq.com/blog/engineering/ai-ashby-engineering-and-the-future",
+      "summary": "Ashby describes engineer accountability, shared abstractions, written collaboration, reusable AI skills and review tooling.",
+      "observedOn": "2026-12-27",
+      "limitation": "Employer context, not evidence of candidate experience."
+    },
+    {
+      "id": "ev-adventures-retries",
+      "title": "Adventures — External GitHub GraphQL Transport",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Adventures/blob/b6da213224bb6d8faa15d0a9c27d832233d437dd/server/src/discussions/github.ts",
+      "summary": "Bounded transport retries for retryable reads; createDiscussion is never retried because GraphQL offers no idempotency key and a lost response could duplicate the post.",
+      "observedOn": "2026-12-27",
+      "limitation": "Actual source inspected; no new execution or general circuit-breaker claim."
+    },
+    {
+      "id": "ev-derivco-onboarding",
+      "title": "Early Derivco Automation Proof",
+      "access": "public",
+      "href": "https://blog.subzerodev.com/three-cats-nine-stages-and-a-probation-period/",
+      "summary": "Historical onboarding pipeline case: building, testing, containerization, ARM provisioning and Kubernetes deployment.",
+      "observedOn": "2026-12-27",
+      "limitation": "Early scoped automation demonstration; distinct from the later division-wide migration."
+    },
+    {
+      "id": "ev-vista-scale",
+      "title": "Cimpress FY2023 Annual Report — Vista Commercial Scale",
+      "access": "public",
+      "href": "https://www.sec.gov/Archives/edgar/data/1262976/000126297623000085/a2023annualreportproxyst.htm",
+      "summary": "During the candidate’s VistaPrint tenure, the FY2023 annual report disclosed that the Vista business served more than 11 million small businesses annually. VistaPrint-branded e-commerce websites were a core part of that segment.",
+      "observedOn": "2026-12-27",
+      "limitation": "Contemporaneous company-segment disclosure, not the throughput of the particular payments services or an attribution of all customer volumes to the candidate."
+    },
+    {
+      "id": "ev-mxtoolbox-scale",
+      "title": "MXToolbox — Commercial Diagnostics and Monitoring Scale",
+      "access": "public",
+      "href": "https://mxtoolbox.com/aboutus.aspx",
+      "summary": "MxToolbox describes serving millions of technology professionals; its current site reports more than 55 million lookups monthly. The candidate reports working on the commercial flagship product during its earlier high-volume operation (2014–2016).",
+      "observedOn": "2026-12-27",
+      "limitation": "Current lookups are present-day company context, not a measured traffic figure from 2014–2016. The candidate’s role is documented in the published CV."
+    },
+    {
+      "id": "ev-catalogue",
+      "title": "Published Portfolio Catalogue",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Data/blob/main/published/portfolio/projects.json",
+      "summary": "Commercial and independent projects, including Contec BI, production Repairs and Manual Tests, Code Generator, AliaSQL and the distributed video patent.",
+      "observedOn": "2026-12-27",
+      "limitation": "Candidate-authored catalogue; historical source and employer-specific context are linked separately."
+    },
+    {
+      "id": "ev-contec-bi",
+      "title": "Contec – Commercial BI Repository",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/Contec-BusinessIntelligence/blob/ef77d9575d8167f02f424a5e635d95acfc3e7e90/Contec.Data/Repositories/BIReportsRepository.cs",
+      "summary": "Historical source includes BI report and site associations, parameterized SQL/Dapper operations and report metadata; portfolio records a six-month BI tool evaluation and PowerBI interface.",
+      "observedOn": "2026-12-27",
+      "limitation": "Historical reporting and data integration source; not a claim of responsibility for all enterprise information systems."
+    },
+    {
+      "id": "ev-patent",
+      "title": "US9262545B2 – Distributed Video Content Management and Sharing",
+      "access": "public",
+      "href": "https://patents.google.com/patent/US9262545B2/en",
+      "summary": "Named co-inventor on the patent granted in 2016, arising from earlier video content management work.",
+      "observedOn": "2026-12-27",
+      "limitation": "Co-invention, not sole authorship or measured production load."
+    },
+    {
+      "id": "ev-platform-outbox",
+      "title": "Platform – Durable Event Dispatch",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/src/SubZeroDev.Platform.Persistence/OutboxDispatcher.cs",
+      "summary": "Source implements migration gating, a bounded tick budget, transactional inbox duplicate suppression, deferred dispatch and capped retry backoff with poison handling.",
+      "observedOn": "2026-12-27",
+      "limitation": "Source evidence of reusable event infrastructure, not evidence of commercial customer traffic."
+    },
+    {
+      "id": "ev-platform-observability",
+      "title": "Platform – Shared Observability and Readiness",
+      "access": "public",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform/blob/d6e6cd878549a4497ac8ac0e37d29e506fb89058/docs/docs/observability.md",
+      "summary": "Documents OpenTelemetry traces/metrics, bounded structured logging with redaction, liveness versus readiness, and trace propagation across the outbox boundary.",
+      "observedOn": "2026-12-27",
+      "limitation": "Framework-level instrumentation and guardrails; not a claim of customer-specific SLO or compliance certification."
+    },
+    {
+      "id": "ev-job",
+      "title": "Ashby Engineering Leader – EU Vacancy",
+      "href": "https://jobs.ashbyhq.com/Ashby/7458d4e9-da2e-47bd-98cb-adfda43d42b2",
+      "access": "public",
+      "summary": "Official current position: hands-on engineering management, individual performance and development, high-trust autonomy, influence through technical coaching and selective work on supporting systems.",
+      "observedOn": "2026-12-28",
+      "limitation": "The posting describes the role and culture; it does not establish a particular team’s internal architecture or direct-report structure."
+    },
+    {
+      "id": "ev-leadership",
+      "title": "My Job Is to Remove Obstacles, Not Become One",
+      "href": "https://blog.subzerodev.com/my-job-is-to-remove-obstacles-not-become-one/",
+      "access": "public",
+      "summary": "Published December 26, 2026: my approach to management, giving engineers goals and context, autonomy, availability when judgment or escalation is needed, and removing blockers.",
+      "observedOn": "2026-12-28",
+      "limitation": "Personal account of leadership philosophy and experience; not a third-party performance review."
+    },
+    {
+      "id": "ev-ashby-communication",
+      "title": "Ashby’s Thoughtful Communication Practices",
+      "href": "https://www.ashbyhq.com/blog/culture/thoughtful-communication",
+      "access": "public",
+      "summary": "Ashby’s published rationale for protecting focus, intentional asynchronous communication, written decisions and reserving meetings for useful collaboration.",
+      "observedOn": "2026-12-28",
+      "limitation": "Employer-published practice, not my own past results."
+    },
+    {
+      "id": "ev-agentic-team",
+      "title": "The Agentic Team Is the System",
+      "href": "https://blog.subzerodev.com/the-agentic-team-is-the-system/",
+      "access": "public",
+      "summary": "My engineering approach to identifying repeatable operations, reusable tools, constrained agency, written context and independent review.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent work and philosophy, not evidence of managing human reports in the current portfolio."
+    },
+    {
+      "id": "ev-contract",
+      "title": "Versioned Cross-Process Service Contracts",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.ServiceContract",
+      "access": "public",
+      "summary": "Language-neutral contracts shared by independent implementations; generated interfaces and validation enforce boundaries.",
+      "observedOn": "2026-12-28",
+      "limitation": "Independent architecture; not a proposal to replace Ashby’s existing abstractions."
+    },
+    {
+      "id": "ev-azure-templates",
+      "title": "Reusable Azure DevOps Templates",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates",
+      "access": "public",
+      "summary": "Public generalized templates for application, infrastructure, tests and deployment, drawing from commercial delivery experience.",
+      "observedOn": "2026-12-28",
+      "limitation": "Historical/generalized public source, not a copy of private trading systems."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-years",
+      "statement": "Over 20 years of software engineering, including direct engineering team management as Director of Software Engineering at Symphony Video (2007–2013) and technical/team leadership at Derivco and VistaPrint.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble",
+        "ev-derivco"
+      ],
+      "caveat": "Career history; not a claim that every role was line management."
+    },
+    {
+      "id": "cl-management",
+      "statement": "At Symphony Video I directed the design and development of Ensemble Video, managed the development team and its projects, worked with customers to define requirements and deployment strategies, and improved delivery and support through automation.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble"
+      ],
+      "caveat": "Six-year director role; no undocumented headcount, reporting hierarchy or promotion metrics."
+    },
+    {
+      "id": "cl-leadership",
+      "statement": "My job as a manager is to remove obstacles, not become one. I give people outcomes and context, ask what they need, let them make technical decisions, and remain available for escalation, support and feedback. I wrote about this on December 26, 2026, from my experience on both sides of the manager-engineer relationship.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-leadership",
+        "ev-cv",
+        "ev-ensemble"
+      ],
+      "caveat": "Published personal account and philosophy, not a survey of past reports."
+    },
+    {
+      "id": "cl-derivco",
+      "statement": "At Derivco Sports I combined team management with technical delivery, coached developers in TDD and engineering practices, and initiated and championed reusable version-controlled Azure DevOps YAML with contributors across the division. Adoption reached approximately 430 projects, eight teams and 60 engineers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-azure-templates",
+        "ev-derivco-onboarding"
+      ],
+      "caveat": "Division adoption scope, not my direct reports or sole authorship."
+    },
+    {
+      "id": "cl-vista",
+      "statement": "At VistaPrint I led and coached an agile team maintaining critical commercial card-payment systems, architected and implemented new payment methods across frontend and backend, planned delivery, reviewed code, and acted as architectural escalation point.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-vista-scale"
+      ],
+      "caveat": "Direct commercial leadership and implementation; company-wide customer scale is not my own service throughput."
+    },
+    {
+      "id": "cl-mentoring",
+      "statement": "I mentored and supported engineers, reviewed designs and code, introduced reusable reference architectures, and coached development practices at Derivco, VistaPrint, Contec and MXToolbox. I helped grow the NetAssure project team to five developers. I have also interviewed and participated in hiring engineers, looking beyond technical skills at reasoning, communication, disagreement and collaboration. When engineers struggle, I investigate the underlying technical, context or management problem and give direct, constructive feedback. I have used training, scoped tasks, interface planning and pair programming to help engineers develop autonomy.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-netassure",
+        "ev-contec-bi"
+      ],
+      "caveat": "Candidate account of hiring participation, coaching and feedback practices; does not assert sole hiring authority, formal disciplinary processes or quantified promotion outcomes."
+    },
+    {
+      "id": "cl-net",
+      "statement": "At Inventive Group I independently architected and implemented commercial NetAssure, from Angular/TypeScript UI and Node/Express/MariaDB API to AWS Lambda/SNS notifications and integrations with Zabbix, Salesforce and telemetry. Its MVP attracted customers, opened a new business line and the project team grew to five developers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure",
+        "ev-netassure-code",
+        "ev-netassure-notification"
+      ],
+      "caveat": "A real commercial product I personally architected and implemented; no invented customer counts or revenue."
+    },
+    {
+      "id": "cl-ensemble",
+      "statement": "At Symphony Video I led commercial distributed-video delivery, collaborated directly with customers, and automated installer and upgrade workflows. The historical case study reports installation time dropping from about six hours to around 30 minutes. I am a named co-inventor on the distributed-video management patent.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble",
+        "ev-patent"
+      ],
+      "caveat": "Reported historical timings, not a new benchmark. Patent is co-invention."
+    },
+    {
+      "id": "cl-commercial",
+      "statement": "At Contec I set reference architectures and engineering standards, mentored engineers, evaluated reporting tooling and implemented Power BI integration. At MXToolbox I led R&D and product engineering for a commercial customer-facing diagnostics platform; at Revionics I engineered mission-critical retail pricing and markdown software. At BlueLionHeart I co-founded and led real-time IoT monitoring and alerting.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-contec-bi",
+        "ev-catalogue",
+        "ev-mxtoolbox-scale"
+      ],
+      "caveat": "Commercial systems and technical roles distinct from formal line management."
+    },
+    {
+      "id": "cl-leverage",
+      "statement": "I built reusable delivery infrastructure both in commercial teams and my own ecosystem: declarative repository standards, reusable CI/CD templates, shared execution hosts, and separate automated acceptance. A common improvement can benefit many consumers instead of each team recreating the same mechanism.",
+      "kind": "documented",
+      "evidence": [
+        "ev-derivco",
+        "ev-azure-templates",
+        "ev-github",
+        "ev-templates",
+        "ev-runners",
+        "ev-ci-adoption"
+      ],
+      "caveat": "Historical commercial adoption plus independent implementation; no claim to have achieved Ashby’s deployment cadence."
+    },
+    {
+      "id": "cl-architecture",
+      "statement": "My independent architecture separates common hosting, identity, authorization, event delivery, observability and service contracts from product-specific decisions. Versioned contracts and composition let independent products reuse a capability without copying or inheriting all its implementation.",
+      "kind": "documented",
+      "evidence": [
+        "ev-platform",
+        "ev-contract",
+        "ev-platform-outbox",
+        "ev-platform-observability"
+      ],
+      "caveat": "Implementation evidence from independent systems, not a claim of a commercial SaaS deployment at Ashby."
+    },
+    {
+      "id": "cl-ai-work",
+      "statement": "I use Codex and Claude Code daily. The work begins with the problem, decisions and acceptance criteria; implementation is bounded, challenged through independent reviews and verified at the exact revision with regression tests and CI. AI-assisted implementation does not transfer architectural or release accountability.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-agentkit",
+        "ev-composition",
+        "ev-agentic-team",
+        "ev-ashby-ai"
+      ],
+      "caveat": "Independent work; not a claim of managing a team of human engineers through this tooling."
+    },
+    {
+      "id": "cl-ai-controls",
+      "statement": "My supporting tooling includes AgentKit’s design-to-delivery workflow, controlled repository capabilities and audit in GitService, and durable scoped context in MemoryKit. I have held off a semantic retrieval cutover when the measured cold latency failed its acceptance threshold despite correct answers.",
+      "kind": "documented",
+      "evidence": [
+        "ev-agentkit",
+        "ev-gitservice",
+        "ev-memory"
+      ],
+      "caveat": "Independent implementation and synthetic qualification. No claimed AI productivity percentage or external adoption."
+    },
+    {
+      "id": "cl-focus",
+      "statement": "I have built tooling to minimize repeatable housekeeping and make decisions durable in repositories. In one reported week 219 of 324 primary agent sessions were spent entirely on housekeeping; that prompted a shift toward deterministic tools for repeated operations.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-telemetry",
+        "ev-agentkit",
+        "ev-agentic-team"
+      ],
+      "caveat": "Historical measurement of my own agent sessions, not human work hours or a promised productivity gain."
+    },
+    {
+      "id": "cl-stack",
+      "statement": "My direct commercial and independent work spans TypeScript, JavaScript, Node/Express, Angular, React, SQL Server, PostgreSQL, MariaDB and Redis caching; with C#/.NET, cloud delivery and infrastructure automation across AWS and Azure. I have also integrated with the GitHub GraphQL API in Adventures.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure",
+        "ev-netassure-code",
+        "ev-platform",
+        "ev-catalogue",
+        "ev-adventures-retries"
+      ],
+      "caveat": "Direct experience with much of the stack; GraphQL API integration is distinct from designing Ashby’s GraphQL backend."
+    },
+    {
+      "id": "cl-proposal",
+      "statement": "At Ashby I would start by learning the team’s existing engineering practices, observing what slows engineers down, coaching on the decisions that matter, and taking on carefully chosen enablement work that removes friction without putting the manager on the product critical path.",
+      "kind": "proposed",
+      "evidence": [
+        "ev-job",
+        "ev-leadership",
+        "ev-derivco",
+        "ev-ashby-communication"
+      ],
+      "caveat": "Approach to discuss, not a commitment to change Ashby’s operating model or a claim of prior results there."
+    },
+    {
+      "id": "cl-education",
+      "statement": "B.S. Computer Science, cum laude, minor in Management Information Systems; named co-inventor of a granted distributed-video patent.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-patent"
+      ],
+      "caveat": "Documented qualifications; not a claim of individual invention of the entire system."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "m-career",
+      "value": "20+",
+      "label": "Years in Software Engineering",
+      "scope": "Commercial and independent engineering; leadership roles since 2007.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-director",
+      "value": "6",
+      "label": "Years as Engineering Director",
+      "scope": "Symphony Video, 2007–2013.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-cv",
+        "ev-ensemble"
+      ]
+    },
+    {
+      "id": "m-projects",
+      "value": "~430",
+      "label": "Projects in Delivery Standardization",
+      "scope": "Derivco trading-division adoption, not individual ownership.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-teams",
+      "value": "8",
+      "label": "Teams in Division Scope",
+      "scope": "Division adoption, not direct reports.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-engineers",
+      "value": "~60",
+      "label": "Engineers in Division Scope",
+      "scope": "Cross-team adoption reach, not management headcount.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-team",
+      "value": "5",
+      "label": "NetAssure Team Size",
+      "scope": "Commercial product team grew to five developers.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-netassure",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "m-before",
+      "value": "~6 h",
+      "label": "Historical Installation Before Automation",
+      "scope": "Symphony Video reported installation duration before packaging/deployment improvements.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-ensemble"
+      ]
+    },
+    {
+      "id": "m-after",
+      "value": "~30 min",
+      "label": "Historical Installation After Automation",
+      "scope": "Symphony Video reported installation duration following packaging/deployment improvements.",
+      "asOf": "2026-12-28",
+      "evidence": [
+        "ev-ensemble"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r-hands-on",
+      "group": "Engineering Management and Technical Depth",
+      "text": "Be hands-on as an engineering manager while staying off the product critical path"
+    },
+    {
+      "id": "r-develop",
+      "group": "Engineering Management and Technical Depth",
+      "text": "Build the team and develop skills so engineers own large, loosely defined projects"
+    },
+    {
+      "id": "r-performance",
+      "group": "Engineering Management and Technical Depth",
+      "text": "Focus on individual performance, difficult feedback and development"
+    },
+    {
+      "id": "r-hire",
+      "group": "Engineering Management and Technical Depth",
+      "text": "Recognize exceptional engineers, recruit them and develop them"
+    },
+    {
+      "id": "r-high-bar",
+      "group": "Engineering Management and Technical Depth",
+      "text": "Maintain high engineering standards and give detailed feedback, even to strong engineers"
+    },
+    {
+      "id": "r-technical",
+      "group": "Engineering Management and Technical Depth",
+      "text": "Hold in-depth conversations across infrastructure, backend and frontend; keep coding skills current"
+    },
+    {
+      "id": "r-specs",
+      "group": "Ownership, Coaching and Culture",
+      "text": "Coach product and technical specifications without taking final decisions away from ICs"
+    },
+    {
+      "id": "r-autonomy",
+      "group": "Ownership, Coaching and Culture",
+      "text": "Empower ICs to independently drive product and technical decisions"
+    },
+    {
+      "id": "r-empathy",
+      "group": "Ownership, Coaching and Culture",
+      "text": "Empathetic communication, bring others along on change and remain open to feedback"
+    },
+    {
+      "id": "r-product",
+      "group": "Ownership, Coaching and Culture",
+      "text": "Understand product, business and design, enable good decisions without controlling every decision"
+    },
+    {
+      "id": "r-focus",
+      "group": "Ownership, Coaching and Culture",
+      "text": "Protect focus time, deliberate communication, high-trust minimal process"
+    },
+    {
+      "id": "r-diversity",
+      "group": "Ownership, Coaching and Culture",
+      "text": "Build an inclusive and diverse team and a sustainable working environment"
+    },
+    {
+      "id": "r-improve",
+      "group": "Engineering Leverage",
+      "text": "Identify recurring team problems and personally build tooling to improve them"
+    },
+    {
+      "id": "r-noncritical",
+      "group": "Engineering Leverage",
+      "text": "Debug a customer issue, ship a small fix or improve demo data and DevEx without becoming a delivery dependency"
+    },
+    {
+      "id": "r-building-blocks",
+      "group": "Engineering Leverage",
+      "text": "Invest in abstractions, tools and reusable components that compound across product work"
+    },
+    {
+      "id": "r-ai",
+      "group": "Engineering Leverage",
+      "text": "Use AI-powered engineering tooling while remaining responsible for code and quality"
+    },
+    {
+      "id": "r-stack",
+      "group": "Engineering Leverage",
+      "text": "Technical grounding in typed languages, debugging, abstraction and learning; TypeScript, React, GraphQL, Node, Postgres, Redis are current stack, not mandatory"
+    },
+    {
+      "id": "r-learn",
+      "group": "Engineering Leverage",
+      "text": "Build own on-ramp and feedback loops in a high-autonomy environment"
+    },
+    {
+      "id": "r-team",
+      "group": "Engineering Management and Technical Depth",
+      "text": "Help Director of Engineering manage the growing European engineering team"
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "r-hands-on",
+      "status": "direct",
+      "summary": "Director-level ownership and hands-on delivery at Symphony Video; team leadership and direct implementation at VistaPrint and Derivco.",
+      "claims": [
+        "cl-years",
+        "cl-management",
+        "cl-vista",
+        "cl-derivco",
+        "cl-leadership"
+      ],
+      "boundary": "Formal approach depends on team context; no claim to have already operated inside Ashby."
+    },
+    {
+      "requirement": "r-develop",
+      "status": "direct",
+      "summary": "Commercial mentoring, coaching, standards and team growth; philosophy of deliberate autonomy and support.",
+      "claims": [
+        "cl-management",
+        "cl-mentoring",
+        "cl-derivco",
+        "cl-leadership"
+      ],
+      "boundary": "Examples of individual promotion outcomes are not quantified."
+    },
+    {
+      "requirement": "r-performance",
+      "status": "direct",
+      "summary": "Direct constructive feedback and diagnosed causes of underperformance; training, incremental architecture tasks and hands-on pairing to help engineers improve.",
+      "claims": [
+        "cl-management",
+        "cl-mentoring",
+        "cl-leadership"
+      ],
+      "boundary": "Candidate-confirmed practices; no claim of formal disciplinary outcomes or exclusive ownership of performance cycles."
+    },
+    {
+      "requirement": "r-hire",
+      "status": "direct",
+      "summary": "Direct participation in interviewing and hiring engineers; assesses technical competence, reasoning, communication, collaboration and response to disagreement; develops engineers through coaching.",
+      "claims": [
+        "cl-mentoring",
+        "cl-net",
+        "cl-management"
+      ],
+      "boundary": "Candidate-confirmed hiring participation; no unsupported claim of sole hiring authority or a number of hires."
+    },
+    {
+      "requirement": "r-high-bar",
+      "status": "direct",
+      "summary": "Commercial review, escalation and mentoring; TDD; architecture and exact-revision acceptance evidence in independent work.",
+      "claims": [
+        "cl-vista",
+        "cl-derivco",
+        "cl-mentoring",
+        "cl-ai-work"
+      ],
+      "boundary": "No unverified employment performance outcomes."
+    },
+    {
+      "requirement": "r-technical",
+      "status": "direct",
+      "summary": "Hands-on commercial NetAssure and VistaPrint across UI/API/infra and data, plus current platform and automation implementations.",
+      "claims": [
+        "cl-net",
+        "cl-vista",
+        "cl-commercial",
+        "cl-stack",
+        "cl-architecture"
+      ],
+      "boundary": "Technology experience established; no claim of familiarity with Ashby’s codebase."
+    },
+    {
+      "requirement": "r-specs",
+      "status": "direct",
+      "summary": "Commercial architecture and coaching with a stated philosophy of enabling autonomy and technical escalation; current reviewable design contracts.",
+      "claims": [
+        "cl-leadership",
+        "cl-vista",
+        "cl-mentoring",
+        "cl-ai-work"
+      ],
+      "boundary": "Designing and coaching are documented; proposed Ashby operating boundaries are explicitly future-facing."
+    },
+    {
+      "requirement": "r-autonomy",
+      "status": "direct",
+      "summary": "Management philosophy explicitly supports clear goals and context, delegated technical decisions and available support.",
+      "claims": [
+        "cl-leadership",
+        "cl-management",
+        "cl-mentoring"
+      ],
+      "boundary": "Philosophy and professional account; no invented survey or quantitative autonomy metric."
+    },
+    {
+      "requirement": "r-empathy",
+      "status": "direct",
+      "summary": "Customer-facing requirements work; commercial cross-team adoption with contributors; explicitly available, autonomy-supporting management approach.",
+      "claims": [
+        "cl-management",
+        "cl-derivco",
+        "cl-leadership",
+        "cl-mentoring"
+      ],
+      "boundary": "Specific communication outcomes are not numerically measured."
+    },
+    {
+      "requirement": "r-product",
+      "status": "direct",
+      "summary": "NetAssure product and customer acquisition; Symphony Video customer requirements and commercial architecture; VistaPrint payments and BlueLionHeart.",
+      "claims": [
+        "cl-net",
+        "cl-management",
+        "cl-vista",
+        "cl-commercial",
+        "cl-leadership"
+      ],
+      "boundary": "Commercial product outcomes, not a claim of holding a product manager title."
+    },
+    {
+      "requirement": "r-focus",
+      "status": "direct",
+      "summary": "Leadership philosophy and written technical decisions; reduce avoidable work with reusable tooling and reviewable intent.",
+      "claims": [
+        "cl-leadership",
+        "cl-focus",
+        "cl-ai-work",
+        "cl-derivco"
+      ],
+      "boundary": "Commercial agile experience is not a claim that previous employers used Ashby’s exact operating model."
+    },
+    {
+      "requirement": "r-diversity",
+      "status": "transferable",
+      "summary": "Managerial approach emphasizes respect, support, removing barriers and engineering autonomy.",
+      "claims": [
+        "cl-leadership",
+        "cl-management"
+      ],
+      "boundary": "No claimed formal DEI program or measured hiring demographic outcomes."
+    },
+    {
+      "requirement": "r-improve",
+      "status": "direct",
+      "summary": "Derivco reusable pipelines, Symphony installation automation, modern shared platform, CI and AgentKit.",
+      "claims": [
+        "cl-derivco",
+        "cl-ensemble",
+        "cl-leverage",
+        "cl-ai-work"
+      ],
+      "boundary": "Explicit commercial examples and independent development, not hypothetical employment outcomes."
+    },
+    {
+      "requirement": "r-noncritical",
+      "status": "direct",
+      "summary": "Commercial engineering across customer systems, diagnostics and deployment automation; independent developer tooling.",
+      "claims": [
+        "cl-vista",
+        "cl-commercial",
+        "cl-ensemble",
+        "cl-net",
+        "cl-leverage",
+        "cl-proposal"
+      ],
+      "boundary": "Examples of demo-data generation at Ashby are not claimed."
+    },
+    {
+      "requirement": "r-building-blocks",
+      "status": "direct",
+      "summary": "Reusable delivery and service primitives; architectural boundaries distinguish shared capability from product decisions.",
+      "claims": [
+        "cl-leverage",
+        "cl-architecture",
+        "cl-derivco"
+      ],
+      "boundary": "Not a proposed migration to my frameworks."
+    },
+    {
+      "requirement": "r-ai",
+      "status": "direct",
+      "summary": "Daily AI-assisted engineering, architecture-first decisions, bounded change, independent reviews and evidence-gated acceptance.",
+      "claims": [
+        "cl-ai-work",
+        "cl-ai-controls",
+        "cl-focus"
+      ],
+      "boundary": "Not a claim of replacing human mentorship with agents."
+    },
+    {
+      "requirement": "r-stack",
+      "status": "direct",
+      "summary": "Direct TypeScript, React, Node, PostgreSQL, Redis caching, .NET and full-stack/cloud experience.",
+      "claims": [
+        "cl-stack",
+        "cl-net",
+        "cl-vista",
+        "cl-architecture"
+      ],
+      "boundary": "No specific expertise in Ashby’s GraphQL internals asserted."
+    },
+    {
+      "requirement": "r-learn",
+      "status": "direct",
+      "summary": "Independent commercial product ownership, BI tooling evaluation, architecture and reusable delivery work, current iterative engineering with evidence-based acceptance.",
+      "claims": [
+        "cl-net",
+        "cl-commercial",
+        "cl-derivco",
+        "cl-ai-controls"
+      ],
+      "boundary": "No promise of a fixed onboarding timeline."
+    },
+    {
+      "requirement": "r-team",
+      "status": "direct",
+      "summary": "Six years directing software engineering plus later managing and coaching commercial teams in Spain and US.",
+      "claims": [
+        "cl-years",
+        "cl-management",
+        "cl-derivco",
+        "cl-vista"
+      ],
+      "boundary": "European team’s exact composition and role scope to be discussed."
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-overlap",
+      "title": "The Leadership Overlap",
+      "blocks": [
+        {
+          "id": "f-intro",
+          "kind": "text",
+          "paragraphs": [
+            "Your description of managers who stay technically involved yet do not become the approval step for every decision is remarkably close to the manager I have tried to be. I wrote about it on December 26: my job is to remove obstacles, not become one. I did not arrive at that philosophy from a management textbook. I arrived at it by spending years as an engineer, then being responsible for teams of engineers."
+          ]
+        },
+        {
+          "id": "f-intro2",
+          "kind": "text",
+          "paragraphs": [
+            "I see engineering leadership as two complementary responsibilities: developing engineers who can take ownership of difficult problems, and building an environment in which that ownership is practical. The manager supplies context, coaching, escalation and feedback. The engineer makes informed decisions and delivers. The manager still understands the system well enough to help when the engineer needs it."
+          ]
+        },
+        {
+          "id": "f-scope",
+          "kind": "metrics",
+          "metrics": [
+            "m-career",
+            "m-director",
+            "m-projects",
+            "m-teams",
+            "m-engineers",
+            "m-team"
+          ]
+        },
+        {
+          "id": "f-foundation",
+          "kind": "claims",
+          "claims": [
+            "cl-leadership",
+            "cl-years",
+            "cl-management",
+            "cl-education"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-people",
+      "title": "Managing as an Engineer",
+      "blocks": [
+        {
+          "id": "f-symphony",
+          "kind": "text",
+          "paragraphs": [
+            "For six years at Symphony Video, I directed software engineering for Ensemble Video. I managed the development team and its projects, worked with customers to understand requirements, and stayed involved in product architecture and delivery. Later at Derivco I combined team management with technically demanding trading-division work, and at VistaPrint I led and coached an agile payments team while implementing new payment methods myself."
+          ]
+        },
+        {
+          "id": "f-autonomy",
+          "kind": "text",
+          "paragraphs": [
+            "When someone has the expertise to do a job, I do not want them to depend on me for every decision. I want to know what they are trying to accomplish, that they have the context they need, and whether something is in their way. When they need feedback, a technical conversation or an escalation, I want to be available. Autonomy without support is abandonment; support without autonomy becomes micromanagement."
+          ]
+        },
+        {
+          "id": "f-feedback",
+          "kind": "text",
+          "paragraphs": [
+            "Technical feedback and coaching were part of my roles: design reviews, code reviews, TDD, escalation, shared engineering standards and mentoring. When an engineer struggles, I first look at the technical, context or management cause. I am direct about where they can improve and lead by example. For architecture work, I have helped define interfaces, split the implementation into manageable tasks and pair-programmed through the difficult aspects. The aim is to develop the engineer's own judgment, not dependence on mine."
+          ]
+        },
+        {
+          "id": "f-people-boundary",
+          "kind": "text",
+          "paragraphs": [
+            "I have interviewed and participated in hiring engineers. Technical ability matters, but I also look at reasoning, communication, collaboration and how someone handles disagreement. The same respect for autonomy applies to feedback: understand the problem, remove obstacles and help the engineer improve. I distinguish this experience from unquantified formal hiring authority, disciplinary processes or promotion outcomes."
+          ]
+        },
+        {
+          "id": "f-coaching",
+          "kind": "diagram",
+          "caption": "Engineering Ownership With Managerial Support",
+          "source": "flowchart TD\nA[\"Business Problem and Context\"] --> B[\"Engineer Owns the Approach\"]\nB --> C[\"Design and Feedback\"]\nC --> D[\"Engineer Owns Delivery\"]\nE[\"Manager Removes Blockers\"] --> B\nE --> C\nE --> D"
+        },
+        {
+          "id": "f-lead-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-management",
+            "cl-leadership",
+            "cl-mentoring",
+            "cl-vista"
+          ]
+        },
+        {
+          "id": "f-people-fit",
+          "kind": "requirements",
+          "requirements": [
+            "r-hands-on",
+            "r-develop",
+            "r-performance",
+            "r-hire",
+            "r-high-bar",
+            "r-team",
+            "r-specs",
+            "r-autonomy",
+            "r-empathy",
+            "r-diversity"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-derivco",
+      "title": "Leverage Instead of Management Overhead",
+      "blocks": [
+        {
+          "id": "f-der",
+          "kind": "text",
+          "paragraphs": [
+            "At Derivco, the opportunity was a recurring engineering problem: the division’s delivery pipelines were configured separately in Azure DevOps. I initiated and championed moving them to reusable, version-controlled YAML. We co-developed and dogfooded patterns for application builds, infrastructure, testing and operations. Other teams could adopt the shared mechanism and retain ownership of their product. Approximately 430 projects, eight teams and 60 engineers were in the division’s adoption scope, not my reporting structure."
+          ]
+        },
+        {
+          "id": "f-der-map",
+          "kind": "diagram",
+          "caption": "Shared Delivery Patterns Across Autonomous Teams",
+          "source": "flowchart TD\nA[\"Recurring Delivery Work\"] --> B[\"Versioned Common Templates\"]\nB --> C[\"Application Build and Test\"]\nB --> D[\"Infrastructure and Deployment\"]\nC --> E[\"Team-Owned Product Changes\"]\nD --> E"
+        },
+        {
+          "id": "f-lesson",
+          "kind": "text",
+          "paragraphs": [
+            "I value tools that remove avoidable decisions, not tools that remove the engineer’s authority to make meaningful decisions. The recurring decisions around validation, packaging and deployment can become reusable mechanisms. Product design, architecture tradeoffs and the actual implementation still belong to the people doing the work."
+          ]
+        },
+        {
+          "id": "f-der-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-derivco",
+            "cl-leverage",
+            "cl-mentoring"
+          ]
+        },
+        {
+          "id": "f-leverage-fit",
+          "kind": "requirements",
+          "requirements": [
+            "r-improve",
+            "r-noncritical",
+            "r-building-blocks",
+            "r-focus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-product",
+      "title": "Product Ownership With Real Commercial Impact",
+      "blocks": [
+        {
+          "id": "f-net",
+          "kind": "text",
+          "paragraphs": [
+            "NetAssure is a useful example of the kind of ownership I value. At Inventive Group, I independently architected and implemented a commercial network-assurance product. I designed the Angular/TypeScript frontend, Node/Express API with MariaDB and TypeORM, integrations with Zabbix and Salesforce, and a separate AWS Lambda/SNS notification service. I also made delivery repeatable through Docker, ECS, TeamCity and Octopus Deploy. The MVP attracted customers, opened a new business line and the project team grew to five developers."
+          ]
+        },
+        {
+          "id": "f-net-map",
+          "kind": "diagram",
+          "caption": "NetAssure Commercial Integration Architecture",
+          "source": "flowchart TD\nA[\"Angular and TypeScript Client\"] --> B[\"Node and Express API\"]\nB --> C[\"MariaDB and TypeORM\"]\nB --> D[\"Zabbix and Salesforce\"]\nB --> E[\"AWS Lambda and SNS Notifications\"]"
+        },
+        {
+          "id": "f-net-lesson",
+          "kind": "text",
+          "paragraphs": [
+            "This was a business problem, not an exercise built solely to demonstrate technology. I had to understand the requirements, select the architecture, work through practical integration boundaries and deliver a product useful enough to create new business. It is the kind of experience I want to help other engineers develop: not just completion of a list of tickets, but ownership of a useful result."
+          ]
+        },
+        {
+          "id": "f-commercial",
+          "kind": "text",
+          "paragraphs": [
+            "That is not my only commercial product experience. Symphony Video involved distributed video management and customer deployments, including installation automation. VistaPrint involved critical payments across frontend and backend, MXToolbox commercial diagnostics, Revionics mission-critical retail pricing, Contec internal business systems and data integration, and BlueLionHeart real-time cloud-based IoT monitoring. They required different decisions, but consistently reinforced the importance of understanding the domain, maintaining feedback loops and staying close to real implementation."
+          ]
+        },
+        {
+          "id": "f-install",
+          "kind": "metrics",
+          "metrics": [
+            "m-before",
+            "m-after"
+          ]
+        },
+        {
+          "id": "f-product-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-net",
+            "cl-ensemble",
+            "cl-vista",
+            "cl-commercial",
+            "cl-stack"
+          ]
+        },
+        {
+          "id": "f-product-fit",
+          "kind": "requirements",
+          "requirements": [
+            "r-product",
+            "r-technical",
+            "r-stack",
+            "r-learn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-shared",
+      "title": "Build the Tools That Let Engineers Build",
+      "blocks": [
+        {
+          "id": "f-shared",
+          "kind": "text",
+          "paragraphs": [
+            "My current independent ecosystem makes engineering leverage tangible. Repository-level standards and reusable CI templates establish common delivery mechanics. Shared runner infrastructure and independent acceptance automate repetitive validation. The application platform provides common identity, authorization, events and observability; independent products retain their own decisions. Versioned service contracts let components share boundaries without requiring them to inherit an entire framework."
+          ]
+        },
+        {
+          "id": "f-shared2",
+          "kind": "text",
+          "paragraphs": [
+            "This resembles your published emphasis on common components, tooling and small teams delivering more useful functionality. I am not proposing to replace what you already have. I would rather learn which recurring problems your engineers experience and, where useful, make the next similar task simpler. A manager can do that without taking ownership away from the product team."
+          ]
+        },
+        {
+          "id": "f-shared-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-leverage",
+            "cl-architecture",
+            "cl-focus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-ai",
+      "title": "AI With Human Judgment and Accountability",
+      "blocks": [
+        {
+          "id": "f-ai",
+          "kind": "text",
+          "paragraphs": [
+            "Your published engineering AI philosophy is another point of overlap. I use Codex and Claude Code every day, but I own the direction, the design and what ultimately ships. The better a model becomes at producing plausible code, the more important verification becomes. We should not trade a strong engineer’s judgment for a high volume of unexamined output."
+          ]
+        },
+        {
+          "id": "f-ai2",
+          "kind": "text",
+          "paragraphs": [
+            "My process begins with the problem, the expensive-to-change decisions and explicit acceptance criteria. The work is bounded. I challenge designs and implementation with independent reviews, including different models, then require regression tests and exact-head checks. I make durable documentation and acceptance evidence part of the project, not disposable text in an agent session."
+          ]
+        },
+        {
+          "id": "f-ai-map",
+          "kind": "diagram",
+          "caption": "Human-Owned Decisions and Independent Verification",
+          "source": "flowchart TD\nA[\"Problem and Design Decisions\"] --> B[\"Bounded Implementation\"]\nB --> C[\"Independent Review\"]\nC --> D[\"Regression Evidence and CI\"]\nD --> E[\"Human Acceptance and Delivery\"]\nC -->|Correction| B"
+        },
+        {
+          "id": "f-ai3",
+          "kind": "text",
+          "paragraphs": [
+            "AgentKit, GitService and MemoryKit are concrete tooling: reusable task and acceptance workflows, capability-scoped audited repository access, and durable inspectable context. One of the useful lessons was that repeating housekeeping with an LLM is not necessarily good use of an LLM; a measured week in my own development led me toward deterministic tooling for repetitive tasks. And when a semantic retrieval implementation met correctness cases but failed the latency threshold, I did not accept the cutover simply because some tests passed."
+          ]
+        },
+        {
+          "id": "f-ai-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-ai-work",
+            "cl-ai-controls",
+            "cl-focus"
+          ]
+        },
+        {
+          "id": "f-ai-fit",
+          "kind": "requirements",
+          "requirements": [
+            "r-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-proposal",
+      "title": "How We Could Work Together",
+      "blocks": [
+        {
+          "id": "f-proposal",
+          "kind": "text",
+          "paragraphs": [
+            "I would begin by understanding the people, product and existing engineering environment rather than introducing a management process. I would want to hear where engineers have the autonomy they need, where they repeatedly ask for help, what work is needlessly complicated and which decisions are difficult to reverse. I would make myself useful through feedback, removing dependencies and a small set of technically meaningful improvements chosen with the team."
+          ]
+        },
+        {
+          "id": "f-approach",
+          "kind": "list",
+          "items": [
+            "Create shared understanding of expected outcomes and why they matter; leave the approach with the engineer.",
+            "Protect focus while making it easy to ask for feedback, technical advice or escalation.",
+            "Look at challenges in delivered work with the engineer; distinguish skill development, unclear requirements and systemic friction.",
+            "Choose enablement work with clear users, a measurable outcome and no unnecessary dependency on the manager.",
+            "Use written context, constructive independent review and reliable delivery evidence to support decision quality."
+          ],
+          "heading": "Principles for the First Conversations"
+        },
+        {
+          "id": "f-p-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-proposal",
+            "cl-leadership",
+            "cl-derivco"
+          ]
+        },
+        {
+          "id": "f-close",
+          "kind": "text",
+          "paragraphs": [
+            "I am interested in a role where people leadership and technical engineering are mutually reinforcing. I would welcome a conversation about the European engineering team, how you coach experienced engineers, and which recurring engineering problems are worth solving together."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "ov-overlap",
+          "title": "The Overlap",
+          "blocks": [
+            {
+              "id": "o-intro",
+              "kind": "text",
+              "paragraphs": [
+                "Your description of engineering managers who enable engineers rather than direct every decision is very close to how I have approached management for years. My job is to remove obstacles, not become one."
+              ]
+            },
+            {
+              "id": "o-points",
+              "kind": "list",
+              "items": [
+                "**People Leadership:** Six years directing engineering at Symphony Video, later team leadership at Derivco and VistaPrint, plus direct interviewing, hiring participation and coaching.",
+                "**Engineering Leverage:** Derivco’s shared delivery standardization reached approximately 430 projects, eight teams and 60 engineers.",
+                "**Hands-On Product Ownership:** Independently architected and implemented commercial NetAssure, whose MVP opened a new business line.",
+                "**Responsible AI:** Daily AI-assisted engineering, human-owned decisions, independent review and verified delivery."
+              ]
+            },
+            {
+              "id": "o-close",
+              "kind": "text",
+              "paragraphs": [
+                "I would like to help your engineers do their best work, stay close to the technology and make recurring engineering problems easier to solve."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "4–5 minutes",
+      "sections": [
+        {
+          "id": "mid-lead",
+          "title": "Engineering Leadership Without Micromanagement",
+          "blocks": [
+            {
+              "id": "e-start",
+              "kind": "text",
+              "paragraphs": [
+                "Your description of engineering managers who coach, enable autonomy and remain technically involved is unusually close to my own philosophy. I published an article on December 26 titled My Job Is to Remove Obstacles, Not Become One. It reflects the way I approached management after many years as an engineer: give people useful context, remove blockers and let them exercise their judgment. Remain available when they need technical feedback or decisions, rather than becoming an approval gate."
+              ]
+            },
+            {
+              "id": "e-scope",
+              "kind": "metrics",
+              "metrics": [
+                "m-career",
+                "m-director",
+                "m-projects",
+                "m-teams"
+              ]
+            },
+            {
+              "id": "e-management",
+              "kind": "text",
+              "paragraphs": [
+                "I spent six years as Director of Software Engineering at Symphony Video, managing development of its commercial distributed-video product and collaborating directly with customers. At Derivco I combined team management and technical delivery, and at VistaPrint I led and coached an agile commercial payments team while continuing to design and implement new payment methods across frontend and backend. Mentoring, reviews, escalation and engineering standards are documented across these roles. I have interviewed and participated in hiring engineers, assessing how they think and collaborate beyond technical competence. When engineers struggle, I look for the underlying cause, give direct constructive feedback and use training, small tasks, interface planning and pair programming to develop their independence."
+              ]
+            },
+            {
+              "id": "e-lead-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-leadership",
+                "cl-management",
+                "cl-vista",
+                "cl-mentoring"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-leverage",
+          "title": "Leverage Rather Than Overhead",
+          "blocks": [
+            {
+              "id": "e-der",
+              "kind": "text",
+              "paragraphs": [
+                "In Derivco’s Trading Division, I initiated and championed a shift from GUI-configured Azure DevOps pipelines to reusable, version-controlled YAML. Contributors co-developed and tested templates for application delivery, infrastructure, testing and operations. Across the division the adoption covered approximately 430 projects, eight teams and 60 engineers. That was the reach of the standardization, not my management headcount."
+              ]
+            },
+            {
+              "id": "e-principle",
+              "kind": "text",
+              "paragraphs": [
+                "The practical principle is the one you describe in your role: once you recognize work that keeps repeating, build something that makes the next occurrence easier. Do not have the manager manually approve each decision or keep recreating the same solution. The tools should make the team more capable, not more dependent on the person who built them."
+              ]
+            },
+            {
+              "id": "e-der-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-derivco",
+                "cl-leverage"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-product",
+          "title": "Hands-On Product Ownership",
+          "blocks": [
+            {
+              "id": "e-net",
+              "kind": "text",
+              "paragraphs": [
+                "NetAssure was a commercial network-assurance product I independently architected and implemented. Its Angular/TypeScript frontend, Node/Express API, MariaDB data layer, Zabbix/Salesforce integrations and independent Lambda/SNS notification service supported a real customer problem. The MVP attracted customers and opened a new business line. The team grew to five developers. This is the kind of complete ownership I would want engineers to develop, rather than merely executing an isolated specification someone else wrote."
+              ]
+            },
+            {
+              "id": "e-commercial",
+              "kind": "text",
+              "paragraphs": [
+                "At Symphony Video, deployment automation reduced the historically reported time to install from roughly six hours to thirty minutes. At VistaPrint my work included hands-on React/.NET commercial card payments; at MXToolbox I led R&D for commercial diagnostics; at Contec I set reference architectures and built analytics integration; at Revionics I worked on data-intensive retail pricing. I remain active in TypeScript/Node, React, C#/.NET, PostgreSQL and broader infrastructure work. Redis was part of my Symphony Video caching experience."
+              ]
+            },
+            {
+              "id": "e-commercial-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-net",
+                "cl-ensemble",
+                "cl-commercial",
+                "cl-stack"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-ai",
+          "title": "Responsible AI and Reusable Engineering Systems",
+          "blocks": [
+            {
+              "id": "e-ai",
+              "kind": "text",
+              "paragraphs": [
+                "Your engineering writing about AI, ownership and thoughtful communication resonates with my current work. I use Codex and Claude Code daily, but responsibility stays with me. Work starts with the problem, the important decisions and acceptance criteria. Independent reviews challenge the design and implementation; regression tests and exact-head CI evidence are required before acceptance."
+              ]
+            },
+            {
+              "id": "e-ai-map",
+              "kind": "diagram",
+              "caption": "Engineering Judgment and Independent Verification",
+              "source": "flowchart TD\nA[\"Design and Acceptance Contract\"] --> B[\"Bounded Implementation\"]\nB --> C[\"Independent Review\"]\nC --> D[\"Regression Evidence and CI\"]\nD --> E[\"Human Acceptance\"]"
+            },
+            {
+              "id": "e-tools",
+              "kind": "text",
+              "paragraphs": [
+                "My independently developed tooling supports the process: versioned contracts, reusable CI and runner infrastructure, constrained repository access, AgentKit’s workflow and durable scoped context in MemoryKit. The same perspective applies to engineers rather than LLMs: automate the repetitious work, keep meaningful decisions with the person who owns the problem, and give them practical mechanisms to verify results. Human coaching and judgment are not tasks I would hand over to a model."
+              ]
+            },
+            {
+              "id": "e-ai-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-ai-work",
+                "cl-ai-controls",
+                "cl-architecture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mid-close",
+          "title": "How We Could Work Together",
+          "blocks": [
+            {
+              "id": "e-close",
+              "kind": "text",
+              "paragraphs": [
+                "I would like to bring both sides of my experience to your European team: helping engineers become more capable and independent, and remaining technically useful without sitting on the critical path. I would start by learning the team’s current practices and constraints, then working together on feedback, coaching and the repeatable work that deserves better tooling."
+              ]
+            },
+            {
+              "id": "e-proposal",
+              "kind": "claims",
+              "claims": [
+                "cl-proposal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
