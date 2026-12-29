@@ -171,6 +171,14 @@
       "limitation": "Not proof of production SLOs, automatic rollback or formal on-call rotations."
     },
     {
+      "id": "ev-commercial-reliability",
+      "title": "Commercial Production Support and Service Targets",
+      "access": "approved-summary",
+      "summary": "Candidate confirmed personally handling production incidents/support at MXToolbox and VistaPrint, production support at Derivco, and defined SLOs for EnsembleVideo at Symphony Video.",
+      "observedOn": "2026-12-29",
+      "limitation": "Candidate-confirmed career experience; exact targets, error-budget practice and rotation mechanics were not supplied."
+    },
+    {
       "id": "ev-monitor",
       "title": "Health Recovery Implementation",
       "access": "public",
@@ -316,16 +324,17 @@
     },
     {
       "id": "cl-reliability",
-      "statement": "I have operated across commercial network monitoring and product support, including NetAssure device/service status and notification workflows, MXToolbox commercial diagnostics, and critical VistaPrint payments. Current DockerWatchDog code listens to health events, avoids duplicate recovery and waits for health before recycling dependents; the UI and webhooks expose recovery state.",
-      "summary": "Commercial monitoring and recovery work plus implemented health-driven container recovery.",
+      "statement": "I personally handled commercial production incidents and support at MXToolbox and VistaPrint, and I also did production support at Derivco. At Symphony Video, SLOs were defined for EnsembleVideo, the commercial video product. NetAssure included network monitoring and notification workflows. Current DockerWatchDog code listens to health events, avoids duplicate recovery and waits for health before recycling dependents; the UI and webhooks expose recovery state.",
+      "summary": "Production support at MXToolbox, VistaPrint and Derivco; defined SLOs for Symphony Video’s EnsembleVideo; implemented health-driven recovery.",
       "kind": "candidate-report",
       "evidence": [
+        "ev-commercial-reliability",
         "ev-netassure",
         "ev-watchdog",
         "ev-monitor",
         "ev-cv"
       ],
-      "caveat": "These examples demonstrate reliability engineering, but do not by themselves establish formal error-budget ownership, SLO thresholds or an on-call rotation."
+      "caveat": "The exact SLO values, formal error-budget ownership and specific rotation mechanics were not supplied."
     },
     {
       "id": "cl-netassure",
@@ -608,7 +617,7 @@
     {
       "requirement": "r-incidents",
       "status": "transferable",
-      "summary": "Commercial operating and recovery examples and health-driven systemic automation support this; formal incident-review ownership is not established.",
+      "summary": "Commercial production incident/support responsibility at MXToolbox, VistaPrint and Derivco plus health-driven systemic automation; formal incident-review leadership is not separately established.",
       "claims": [
         "cl-reliability",
         "cl-acceptance",
@@ -673,12 +682,12 @@
     {
       "requirement": "r-slo",
       "status": "partial",
-      "summary": "Commercial operational experience, monitoring, alerts and recovery plus implementation of health handling are practical foundations.",
+      "summary": "Production incidents/support at MXToolbox, VistaPrint and Derivco, with defined SLOs for EnsembleVideo at Symphony Video. Current health-driven recovery further demonstrates reliability work.",
       "claims": [
         "cl-reliability",
         "cl-acceptance"
       ],
-      "boundary": "Formal SLO/error-budget thresholds and on-call rotation ownership not claimed without evidence."
+      "boundary": "Formal error-budget ownership, exact SLO targets and specific on-call scheduling are not claimed without evidence."
     },
     {
       "requirement": "r-rfc",
@@ -943,7 +952,7 @@
           "id": "full-reliability-practice",
           "kind": "text",
           "paragraphs": [
-            "The operational discussion I would want to have is what failure users actually notice, what signals are useful, and which actions are safe to automate. A service-level target and its error budget should guide an operational decision, rather than become a dashboard nobody reads. I have real monitoring and operational experience; I am not presenting unverified error-budget ownership as a credential."
+            "The operational discussion I would want to have is what failure users actually notice, what signals are useful, and which actions are safe to automate. A service-level target and its error budget should guide an operational decision, rather than become a dashboard nobody reads. I handled production issues and support at MXToolbox, VistaPrint and Derivco, and worked in the EnsembleVideo environment at Symphony Video where SLOs were defined. I am not presenting unverified error-budget ownership or specific target values as credentials."
           ],
           "heading": "Make Incidents and Reliability Decisions Concrete"
         },
