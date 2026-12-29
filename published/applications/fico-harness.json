@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": 1,
+  "id": "fico-principal-harness-engineer",
+  "slug": "fico-harness",
+  "title": "Why We Should Work Together",
+  "description": "Hands-on harness engineering, agentic delivery, verifiable controls, engineering telemetry and commercial technical leadership.",
+  "reviewedOn": "2026-12-29",
+  "role": {
+    "company": "FICO",
+    "title": "Principal Harness Engineer",
+    "retrievedOn": "2026-12-29",
+    "postingUrl": "https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-Bulgaria/Principal-Harness-Engineer_32353"
+  },
+  "links": [
+    {
+      "label": "Job Listing",
+      "href": "https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-Bulgaria/Principal-Harness-Engineer_32353"
+    },
+    {
+      "label": "AgentKit",
+      "href": "https://agentkit.subzerodev.com/"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    },
+    {
+      "label": "Contact",
+      "href": "https://subzerodev.com/contact/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-job",
+      "title": "FICO Principal Harness Engineer",
+      "access": "public",
+      "summary": "Official requisition 32353: a hands-on principal engineering role building the environment around software agents.",
+      "observedOn": "2026-12-29",
+      "href": "https://fico.wd1.myworkdayjobs.com/External/job/Work-from-Home-Bulgaria/Principal-Harness-Engineer_32353"
+    },
+    {
+      "id": "ev-cv",
+      "title": "Professional CV",
+      "access": "public",
+      "summary": "Commercial leadership, software architecture, engineering standards, product delivery and production support.",
+      "observedOn": "2026-12-29",
+      "href": "https://portfolio.subzerodev.com/cv/"
+    },
+    {
+      "id": "ev-portfolio",
+      "title": "Project Portfolio",
+      "access": "public",
+      "summary": "Commercial and independent systems, technologies and scope.",
+      "observedOn": "2026-12-29",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "id": "ev-agentkit",
+      "title": "AgentKit Documentation",
+      "access": "public",
+      "summary": "Installed, reusable development harness with commands for design, implementation, review and delivery.",
+      "observedOn": "2026-12-29",
+      "href": "https://agentkit.subzerodev.com/"
+    },
+    {
+      "id": "ev-agent-source",
+      "title": "AgentKit Source",
+      "access": "public",
+      "summary": "Canonical shared rules, skills, implementation, tests, and versioned releases.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
+    },
+    {
+      "id": "ev-rules",
+      "title": "Shared Agent Contract",
+      "access": "public",
+      "summary": "Project-specific rules build on a shared contract, with explicit delivery, scope, review and escalation behavior.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/AGENTS.shared.md"
+    },
+    {
+      "id": "ev-next",
+      "title": "Contract-Driven Slice Execution",
+      "access": "public",
+      "summary": "Bounded test-first work, PR review, exact-head CI and merge; stop for genuine blockers.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/skills/next/SKILL.md"
+    },
+    {
+      "id": "ev-merge",
+      "title": "Fail-Closed Merge Gate",
+      "access": "public",
+      "summary": "The merge tool checks exact-head status, review threads and authority constraints.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/tools/merge-pull-request.ts"
+    },
+    {
+      "id": "ev-redteam",
+      "title": "Independent Review Procedure",
+      "access": "public",
+      "summary": "Adversarial design or deliverable review with a recorded budget and explicit scope.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/skills/redteam/SKILL.md"
+    },
+    {
+      "id": "ev-llm-review",
+      "title": "Automated Claude Code Review",
+      "access": "public",
+      "summary": "Reusable installation command for PR-triggered model review using the Claude Code GitHub Action.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/skills/install-review/SKILL.md"
+    },
+    {
+      "id": "ev-evaluation",
+      "title": "Workflow Evaluation Harness",
+      "access": "public",
+      "summary": "Opt-in planning replay packets, three fixed case types, transcript evidence, grades and digests.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/tools/evaluate-workflow.ts",
+      "limitation": "Human grades are attestations; this is not a calibrated automated benchmark of all agent behavior."
+    },
+    {
+      "id": "ev-usage",
+      "title": "Session Usage Instrumentation",
+      "access": "public",
+      "summary": "Transcript-derived Claude account usage and explicit Codex rollout measurement.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/tools/measure-session.ts",
+      "limitation": "Provider-specific coverage; no fabricated billed cost where unavailable."
+    },
+    {
+      "id": "ev-codex",
+      "title": "Codex Session Measurement",
+      "access": "public",
+      "summary": "Cumulative token-count snapshots, provider provenance, coverage and unavailable metrics.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/docs/codex-session-usage.md"
+    },
+    {
+      "id": "ev-security",
+      "title": "Third-Party Skill Intake",
+      "access": "public",
+      "summary": "Quarantine, inspection, explicit approval of exact revision, reapproval and revocation boundaries.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/docs/skill-security.md",
+      "limitation": "Inspection is not execution or a certification of safety."
+    },
+    {
+      "id": "ev-security-story",
+      "title": "Skill Intake, Not Skill Trust",
+      "access": "public",
+      "summary": "Public explanation of separating inspection, authorization, byte identity and revision reapproval.",
+      "observedOn": "2026-12-29",
+      "href": "https://blog.subzerodev.com/skill-intake-not-skill-trust/"
+    },
+    {
+      "id": "ev-skill-fix",
+      "title": "Recurring Security Failure into a Regression",
+      "access": "public",
+      "summary": "PR 705 tightens command detection, adds a regression and records remaining limitations.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/pull/705"
+    },
+    {
+      "id": "ev-memory",
+      "title": "MemoryKit",
+      "access": "public",
+      "summary": "Durable, inspectable memory and provenance using SQLite/Markdown, CLI and MCP.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.MemoryKit"
+    },
+    {
+      "id": "ev-local",
+      "title": "Bounded Local Implementation",
+      "access": "public",
+      "summary": "Isolated worktree, restricted commands, bounded attempts and independent snapshot review.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/blob/main/docs/local-implementer.md",
+      "limitation": "Worktree isolation is not an operating-system security sandbox."
+    },
+    {
+      "id": "ev-gitservice",
+      "title": "GitService",
+      "access": "public",
+      "summary": "Repository-scoped access, capability controls, audit and revocation.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitService"
+    },
+    {
+      "id": "ev-gov",
+      "title": "Declarative Repository Governance",
+      "access": "public",
+      "summary": "OpenTofu repository policy, branch rules and guarded changes.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitHub"
+    },
+    {
+      "id": "ev-actions",
+      "title": "Shared Delivery Workflows",
+      "access": "public",
+      "summary": "Reusable CI/CD workflows and composite actions, including artifact policy.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/GitHub-ActionTemplates"
+    },
+    {
+      "id": "ev-build",
+      "title": "Docker-BuildAgent",
+      "access": "public",
+      "summary": "Versioned container toolchain with five documented build types.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/Docker-BuildAgent"
+    },
+    {
+      "id": "ev-runners",
+      "title": "Reusable Runner Infrastructure",
+      "access": "public",
+      "summary": "Windows and Linux runner management and lifecycle.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Runners"
+    },
+    {
+      "id": "ev-acceptance",
+      "title": "Reproducible Product Acceptance",
+      "access": "public",
+      "summary": "Disposable Hyper-V VM acceptance of installation, launch and removal; collected machine-readable results.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Automation"
+    },
+    {
+      "id": "ev-contract",
+      "title": "ServiceContract",
+      "access": "public",
+      "summary": "Generated and versioned service and document contracts; source arity and schema drift tests.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.ServiceContract"
+    },
+    {
+      "id": "ev-contract-test",
+      "title": "Runtime Contract Verification",
+      "access": "public",
+      "summary": "Generated closed schemas compiled with Ajv; invalid campaign kinds and schema drift are rejected.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.ServiceContract/blob/main/tests/generate-content.test.ts"
+    },
+    {
+      "id": "ev-contract-change",
+      "title": "Cross-Repository Contract Evolution",
+      "access": "public",
+      "summary": "PR 38 adds an optional borrowing field derived from the upstream engine, with positive and negative schema tests.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.ServiceContract/pull/38"
+    },
+    {
+      "id": "ev-consumer-test",
+      "title": "Real Consumer Verification",
+      "access": "public",
+      "summary": "Engine PR 843 records compatibility checks against Adventures and Platform, old and new save/replay behavior.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GameEngine/pull/843"
+    },
+    {
+      "id": "ev-derivco",
+      "title": "Derivco Division Delivery Adoption",
+      "access": "approved-summary",
+      "summary": "Candidate career history: co-developed reusable delivery standards adopted across approximately 430 projects, eight teams and 60 engineers.",
+      "observedOn": "2026-12-29",
+      "limitation": "Historical adoption scope, not a measured productivity gain or direct-report count."
+    },
+    {
+      "id": "ev-azure",
+      "title": "Reusable Azure DevOps Templates",
+      "access": "public",
+      "summary": "Public generalized ARM, YAML, testing, infrastructure and deployment template examples.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates",
+      "limitation": "Generalized exemplar, not former employer source."
+    },
+    {
+      "id": "ev-netassure",
+      "title": "Commercial Network-Assurance Product",
+      "access": "public",
+      "summary": "Historical public source of independently architected commercial customer-facing monitoring and alerts.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure"
+    },
+    {
+      "id": "ev-atlas",
+      "title": "Project Atlas V2",
+      "access": "public",
+      "summary": "Published architecture narrative of the shared product, service, engineering and delivery ecosystem.",
+      "observedOn": "2026-12-29",
+      "href": "https://blog.subzerodev.com/emergent-architecture-and-the-master-plan-i-never-wrote-v2/",
+      "limitation": "Date-specific candidate audit; not commercial deployment statistics."
+    },
+    {
+      "id": "ev-state",
+      "title": "State of Dev: August 24",
+      "access": "public",
+      "summary": "Reported agent workload, repository activity, context pressure and session/tool-call telemetry.",
+      "observedOn": "2026-12-29",
+      "href": "https://blog.subzerodev.com/state-of-dev-2026-08-24/"
+    },
+    {
+      "id": "ev-atlas-metrics",
+      "title": "Six-Month Portfolio Audit",
+      "access": "approved-summary",
+      "summary": "Candidate technical audit: 4,814 merged PRs across the original 64-repository inventory, 23 June to 23 December 2026.",
+      "observedOn": "2026-12-29",
+      "limitation": "Historical scoped merge events, not normalized labor productivity or an external quality benchmark."
+    },
+    {
+      "id": "ev-agent-prs",
+      "title": "AgentKit Pull Request History",
+      "access": "public",
+      "summary": "Public history used to calculate observed elapsed creation-to-merge times from the 30 most recent closed owner PRs returned on December 29.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit/pulls?q=is%3Apr+is%3Aclosed+author%3AThe-Running-Dev",
+      "limitation": "Not a causal productivity experiment; elapsed creation-to-merge is not active reviewer time, survival or defect escape."
+    },
+    {
+      "id": "ev-engine-prs",
+      "title": "GameEngine Pull Request History",
+      "access": "public",
+      "summary": "Public history used to calculate observed elapsed creation-to-merge times from the 30 most recent closed owner PRs returned on December 29.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GameEngine/pulls?q=is%3Apr+is%3Aclosed+author%3AThe-Running-Dev",
+      "limitation": "Not a causal productivity experiment; elapsed creation-to-merge is not active reviewer time, survival or defect escape."
+    },
+    {
+      "id": "ev-contract-prs",
+      "title": "ServiceContract Pull Request History",
+      "access": "public",
+      "summary": "Public history used to calculate observed elapsed creation-to-merge times from the 30 most recent closed owner PRs returned on December 29.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.ServiceContract/pulls?q=is%3Apr+is%3Aclosed+author%3AThe-Running-Dev",
+      "limitation": "Not a causal productivity experiment; elapsed creation-to-merge is not active reviewer time, survival or defect escape."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-harness",
+      "statement": "I have not simply adopted AI coding agents. I have built the engineering infrastructure that makes their work repeatable, verifiable, maintainable and governable across an entire software ecosystem. AgentKit is the shared method and executable tooling: clarified problem, written design and contract, implementation slice, scoped tests, independent review and protected delivery. I operate it with both Claude Code and Codex.",
+      "summary": "I have built and use an engineering harness, not just prompts.",
+      "kind": "documented",
+      "evidence": [
+        "ev-agentkit",
+        "ev-agent-source",
+        "ev-rules",
+        "ev-next",
+        "ev-atlas"
+      ]
+    },
+    {
+      "id": "cl-context",
+      "statement": "Instructions and context should be versioned and purposeful. My harness installs canonical skills, shared instructions and repository-specific rules; its decision log and accepted MemoryKit entries restore relevant context with provenance. The design is reconciled after implementation, and recurring mistakes become explicit lessons or controls rather than more generic instructions.",
+      "summary": "Shared skills, project context, design decisions and accepted memory are reusable across repositories.",
+      "kind": "documented",
+      "evidence": [
+        "ev-rules",
+        "ev-agent-source",
+        "ev-memory",
+        "ev-next"
+      ]
+    },
+    {
+      "id": "cl-gates",
+      "statement": "I build executable checks for what can be proven: scope, exact build identity, generated contract drift, test outcomes and release eligibility. AgentKit delegates merging to a fail-closed tool that checks the exact head and open review threads; GitHub rules and the shared artifact/CI workflows are a separate layer of protection. Unresolved decisions or persistent failures stop for a human.",
+      "summary": "Deterministic gates and protected merges make evidence necessary before release.",
+      "kind": "documented",
+      "evidence": [
+        "ev-merge",
+        "ev-rules",
+        "ev-next",
+        "ev-gov",
+        "ev-actions"
+      ]
+    },
+    {
+      "id": "cl-review",
+      "statement": "I use independent adversarial review for questions that cannot be reduced to a type or invariant. AgentKit has a red-team command and review ledger, plus an installable Claude Code PR-review workflow. I regularly use different model vendors for implementation and challenge. Neither a model verdict nor the mere presence of green tests replaces evidence tied to the intended change.",
+      "summary": "Independent cross-model critique complements deterministic checks.",
+      "kind": "documented",
+      "evidence": [
+        "ev-redteam",
+        "ev-llm-review",
+        "ev-next",
+        "ev-rules"
+      ]
+    },
+    {
+      "id": "cl-evaluation",
+      "statement": "I built an opt-in workflow evaluation harness with controlled planning replays and explicit rubric criteria, traceable source revision, transcript evidence, usage information and recorded human grades. I also meter Claude sessions and explicit Codex transcripts. I distinguish measured context and usage from estimates or missing billed cost.",
+      "summary": "Reproducible evaluation packets and provider-aware telemetry provide evidence rather than anecdote.",
+      "kind": "documented",
+      "evidence": [
+        "ev-evaluation",
+        "ev-usage",
+        "ev-codex",
+        "ev-state"
+      ]
+    },
+    {
+      "id": "cl-security",
+      "statement": "I treat external instructions as untrusted input. AgentKit Skill Intake quarantines a skill, inspects it, records approval of its exact revision, and requires reapproval when it changes. GitService adds scoped repository capabilities and audit/revocation. Bounded execution, least privilege and human approval address the risks of agents gaining authority they were never given. A source scan cannot establish safety by itself.",
+      "summary": "Immutable skill review, scoped access and explicit authorization address autonomous-agent risk.",
+      "kind": "documented",
+      "evidence": [
+        "ev-security",
+        "ev-security-story",
+        "ev-gitservice",
+        "ev-local",
+        "ev-skill-fix"
+      ]
+    },
+    {
+      "id": "cl-steering",
+      "statement": "When a flaw recurs I want the environment changed so the next run catches it. The skill-inspection correction in PR 705 is a concrete example: command detection missed a piped invocation, the fix adds a targeted negative regression, and remaining limitations are documented rather than treated as solved. My engineering contracts similarly turn known incompatibilities into build failures.",
+      "summary": "Systemic corrections turn observed errors into reusable safeguards.",
+      "kind": "documented",
+      "evidence": [
+        "ev-skill-fix",
+        "ev-contract-test",
+        "ev-rules"
+      ]
+    },
+    {
+      "id": "cl-delivery",
+      "statement": "Repository policy in OpenTofu, shared GitHub workflows, Docker-BuildAgent, Windows/Linux runners and disposable VM acceptance let projects share delivery plumbing while retaining product-specific tests. I move fast checks earlier, use integration and release checks on real artifacts, and keep expensive acceptance separate.",
+      "summary": "Shared build, CI, policy, runner and acceptance infrastructure is already working across the estate.",
+      "kind": "documented",
+      "evidence": [
+        "ev-gov",
+        "ev-actions",
+        "ev-build",
+        "ev-runners",
+        "ev-acceptance"
+      ]
+    },
+    {
+      "id": "cl-contract",
+      "statement": "ServiceContract projects versioned schemas from the source of truth, checks arity and drift, and tests compiled schemas against invalid as well as valid payloads. Changes are coordinated with actual consuming repositories; the engine compatibility PR shows how I preserve replay and check dependent products before release. This is contract and consumer-integration testing, not prior Pact adoption.",
+      "summary": "Generated contract checks and real consumer compatibility are already part of my platform.",
+      "kind": "documented",
+      "evidence": [
+        "ev-contract",
+        "ev-contract-test",
+        "ev-contract-change",
+        "ev-consumer-test"
+      ],
+      "caveat": "I have not used Pact or equivalent consumer-driven API contract tooling in commercial work; I would evaluate that complementary technique."
+    },
+    {
+      "id": "cl-metrics",
+      "statement": "I track engineering activity at the PR and agent-session levels, not merely lines of generated code. My December 23 technical portfolio audit recorded 4,814 merged PR events across a 64-repository scope; an August telemetry report recorded 324 primary sessions, 28,574 calls and 65 h 31 min of agent execution. A fresh December 29 sample of 30 closed owner PRs per repository shows median creation-to-merge of about 17 minutes in AgentKit, 12 in GameEngine and 6 in ServiceContract (29 merged of 30 closed). This is an observed delivery signal, not a claim that review took that long or that a merged change never regressed.",
+      "summary": "I already instrument sessions and engineering activity; real PR records permit cycle-time analysis.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-atlas-metrics",
+        "ev-atlas",
+        "ev-state",
+        "ev-usage",
+        "ev-codex",
+        "ev-agent-prs",
+        "ev-engine-prs",
+        "ev-contract-prs"
+      ],
+      "caveat": "I track PR-level metrics; exact cost per merged PR, size-normalized reviewer time, escaped-defect and post-merge survival figures are not published here because their scoped measurements have not been independently recovered."
+    },
+    {
+      "id": "cl-commercial",
+      "statement": "At Derivco Sports, I initiated the move from GUI-configured Azure DevOps pipelines to version-controlled YAML. We co-developed reusable build, test, infrastructure and deployment templates and adopted the patterns across approximately 430 projects, eight teams and 60 engineers. My earlier work at Contec, MXToolbox and Symphony Video also established engineering standards and CI/CD. This is a commercial example of changing the environment instead of continuously repairing individual outputs.",
+      "summary": "Commercial delivery standardization at approximately 430 projects, eight teams and 60 engineers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-derivco",
+        "ev-azure",
+        "ev-cv"
+      ],
+      "caveat": "Historical adoption scope, not current users or a measured speedup."
+    },
+    {
+      "id": "cl-products",
+      "statement": "I have designed, built and supported customer-facing commercial products and internal systems: VistaPrint card payments from frontend to backend; MXToolbox diagnostics and R&D; NetAssure network monitoring and alerts; Revionics retail pricing; EnsembleVideo distributed video with service targets; and BlueLionHeart sensor ingestion and alerts. I handled production support at VistaPrint, MXToolbox and Derivco. That background is why reliability and maintainability are design concerns for me.",
+      "summary": "20+ years of hands-on engineering, commercial delivery, architecture and production responsibility.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-portfolio",
+        "ev-netassure"
+      ]
+    },
+    {
+      "id": "cl-people",
+      "statement": "I work with other engineers to understand the business problem before selecting a technical solution. I prefer pairing, written decisions, practical examples and feedback that removes obstacles rather than imposing a solution out of ego. Technical leadership is about enabling people to make better decisions, and the platform must be useful enough to adopt.",
+      "summary": "Engineering standards come from collaboration, clear context and a useful common path.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco",
+        "ev-azure",
+        "ev-portfolio"
+      ]
+    },
+    {
+      "id": "cl-extensions",
+      "statement": "My custom engineering checks enforce scope, schema drift and release authority. I have not yet built dedicated codemods or custom static-analysis/linter rules. I would select such controls where an actual repeated problem justifies them, and measure false positives and maintenance cost before widening enforcement.",
+      "summary": "Dedicated codemods and custom static-analysis rules are a specific extension, not existing experience.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-rules",
+        "ev-merge",
+        "ev-contract-test"
+      ],
+      "caveat": "No dedicated codemod or custom static-analysis rule implementation claimed."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "met-estate",
+      "value": "4,814",
+      "label": "Merged PR Events",
+      "scope": "Historical audit, Jun 23–Dec 23 2026; 64-repository scope, not normalized developer productivity.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-atlas-metrics",
+        "ev-atlas"
+      ]
+    },
+    {
+      "id": "met-agentpr",
+      "value": "17 min",
+      "label": "AgentKit Median Time to Merge",
+      "scope": "30 most recent closed owner PRs returned Dec 29; 30 merged; elapsed creation-to-merge, rounded.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-agent-prs"
+      ]
+    },
+    {
+      "id": "met-enginepr",
+      "value": "12 min",
+      "label": "GameEngine Median Time to Merge",
+      "scope": "30 most recent closed owner PRs returned Dec 29; 30 merged; elapsed creation-to-merge, rounded.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-engine-prs"
+      ]
+    },
+    {
+      "id": "met-contractpr",
+      "value": "6 min",
+      "label": "ServiceContract Median Time to Merge",
+      "scope": "30 most recent closed owner PRs returned Dec 29; 29 merged; elapsed creation-to-merge of merged subset, rounded.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-contract-prs"
+      ]
+    },
+    {
+      "id": "met-projects",
+      "value": "~430",
+      "label": "Commercial Projects",
+      "scope": "Derivco historical delivery-standard adoption scope.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-teams",
+      "value": "8",
+      "label": "Engineering Teams",
+      "scope": "Derivco historical adoption scope.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-engineers",
+      "value": "~60",
+      "label": "Engineers",
+      "scope": "Derivco historical adoption scope; not direct reports.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-sessions",
+      "value": "324",
+      "label": "Primary Agent Sessions",
+      "scope": "Reported week of August 24, 2026.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-state"
+      ]
+    },
+    {
+      "id": "met-calls",
+      "value": "28,574",
+      "label": "Tool Calls",
+      "scope": "Reported week of August 24, 2026; not model calls.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-state"
+      ]
+    },
+    {
+      "id": "met-runtime",
+      "value": "65 h 31 min",
+      "label": "Recorded Agent Execution",
+      "scope": "Reported week of August 24, 2026, not developer wall-clock hours.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-state"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r-harness",
+      "group": "Responsibilities",
+      "text": "Design, deploy and support harness guidance, feedback loops, guardrails and shared context."
+    },
+    {
+      "id": "r-guides",
+      "group": "Responsibilities",
+      "text": "Maintain agent instructions, reusable skills, architecture guidance, references and codemods."
+    },
+    {
+      "id": "r-sensors",
+      "group": "Responsibilities",
+      "text": "Build automated feedback: linters, analysis, architecture tests, verification and LLM reviewers."
+    },
+    {
+      "id": "r-authority",
+      "group": "Responsibilities",
+      "text": "Define quality gates, agent merge authority, release criteria and human escalation."
+    },
+    {
+      "id": "r-eval",
+      "group": "Responsibilities",
+      "text": "Build LLM evaluation and safety testing infrastructure, including service contract testing where appropriate."
+    },
+    {
+      "id": "r-steer",
+      "group": "Responsibilities",
+      "text": "Turn recurring errors into systemic controls; reconcile repository docs, specs and context."
+    },
+    {
+      "id": "r-control-placement",
+      "group": "Responsibilities",
+      "text": "Place checks at economical points from pre-commit through integration and ongoing monitoring."
+    },
+    {
+      "id": "r-observability",
+      "group": "Responsibilities",
+      "text": "Observe PR cost, merge time, size-adjusted reviews, escaped defects and post-merge durability."
+    },
+    {
+      "id": "r-partner",
+      "group": "Responsibilities",
+      "text": "Translate product and platform specifications and acceptance criteria into enforceable controls."
+    },
+    {
+      "id": "r-mentor",
+      "group": "Responsibilities",
+      "text": "Mentor engineers in harness practice and responsible use of AI."
+    },
+    {
+      "id": "r-education",
+      "group": "Qualifications",
+      "text": "Computer science education or related architecture, engineering and testing experience."
+    },
+    {
+      "id": "r-architect",
+      "group": "Qualifications",
+      "text": "Architecture and design in large, complex codebases; testing and maintainability."
+    },
+    {
+      "id": "r-agents",
+      "group": "Qualifications",
+      "text": "Hands-on Claude Code, Codex or similar coding agents."
+    },
+    {
+      "id": "r-tooling",
+      "group": "Qualifications",
+      "text": "Build modern engineering tooling, CI/CD, containers, observability and agent instruction conventions."
+    },
+    {
+      "id": "r-spec",
+      "group": "Qualifications",
+      "text": "Spec-driven development, context engineering, agent orchestration, fitness functions and developer platforms."
+    },
+    {
+      "id": "r-systems",
+      "group": "Qualifications",
+      "text": "Systems thinking and encode recurring engineering expectations into repeatable rules."
+    },
+    {
+      "id": "r-tradeoffs",
+      "group": "Qualifications",
+      "text": "Judgment between deterministic validation and inferential AI review."
+    },
+    {
+      "id": "r-quality",
+      "group": "Qualifications",
+      "text": "Own release criteria and quality gates."
+    },
+    {
+      "id": "r-security",
+      "group": "Qualifications",
+      "text": "Understand prompt injection, tool scope, sandbox/permissions and agent audit trails."
+    },
+    {
+      "id": "r-contract",
+      "group": "Qualifications",
+      "text": "Experience with consumer or contract testing approaches such as Pact."
+    },
+    {
+      "id": "r-communication",
+      "group": "Qualifications",
+      "text": "Communicate architectural decisions and drive engineering standards across teams."
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "r-harness",
+      "status": "direct",
+      "summary": "AgentKit is a working harness operated across an interconnected ecosystem.",
+      "claims": [
+        "cl-harness",
+        "cl-context",
+        "cl-security"
+      ]
+    },
+    {
+      "requirement": "r-guides",
+      "status": "partial",
+      "summary": "Shared and repository-specific instructions, skills, architecture and references are direct. Dedicated codemods are not yet part of my experience.",
+      "claims": [
+        "cl-harness",
+        "cl-context",
+        "cl-extensions"
+      ]
+    },
+    {
+      "requirement": "r-sensors",
+      "status": "partial",
+      "summary": "Direct custom invariant and verification gates, architecture/contract checks and independent model review; dedicated custom lint/static-analysis rules are not yet built.",
+      "claims": [
+        "cl-gates",
+        "cl-review",
+        "cl-extensions"
+      ]
+    },
+    {
+      "requirement": "r-authority",
+      "status": "direct",
+      "summary": "Exact-head protected merge, predefined gates and conditional human escalation.",
+      "claims": [
+        "cl-gates",
+        "cl-delivery"
+      ]
+    },
+    {
+      "requirement": "r-eval",
+      "status": "direct",
+      "summary": "Workflow evaluation, transcript evidence, model review, schema and actual consumer integration tests.",
+      "claims": [
+        "cl-evaluation",
+        "cl-contract",
+        "cl-security"
+      ]
+    },
+    {
+      "requirement": "r-steer",
+      "status": "direct",
+      "summary": "Regression-backed feedback and decision record reconciliation.",
+      "claims": [
+        "cl-steering",
+        "cl-context"
+      ]
+    },
+    {
+      "requirement": "r-control-placement",
+      "status": "direct",
+      "summary": "Local verification, CI gates, pinned artifacts and separate real acceptance.",
+      "claims": [
+        "cl-delivery",
+        "cl-gates"
+      ]
+    },
+    {
+      "requirement": "r-observability",
+      "status": "direct",
+      "summary": "PR tracking, session usage, recorded estate throughput and fresh cycle-time sample.",
+      "claims": [
+        "cl-metrics",
+        "cl-evaluation"
+      ],
+      "boundary": "Exact individual metrics are not all published with a recovered cohort and denominator; no invented numeric outcomes."
+    },
+    {
+      "requirement": "r-partner",
+      "status": "direct",
+      "summary": "Commercial collaboration and contract-driven engineering slices, acceptance and release gates.",
+      "claims": [
+        "cl-harness",
+        "cl-people",
+        "cl-commercial"
+      ]
+    },
+    {
+      "requirement": "r-mentor",
+      "status": "direct",
+      "summary": "Commercial coaching and developer enablement, current published harness practices.",
+      "claims": [
+        "cl-people",
+        "cl-commercial",
+        "cl-harness"
+      ]
+    },
+    {
+      "requirement": "r-education",
+      "status": "direct",
+      "summary": "BS Computer Science, Cum Laude; more than 20 years of software engineering.",
+      "claims": [
+        "cl-products",
+        "cl-commercial"
+      ]
+    },
+    {
+      "requirement": "r-architect",
+      "status": "direct",
+      "summary": "Commercial system architecture; current shared product ecosystem and deterministic engineering tests.",
+      "claims": [
+        "cl-products",
+        "cl-delivery",
+        "cl-contract"
+      ]
+    },
+    {
+      "requirement": "r-agents",
+      "status": "direct",
+      "summary": "Both are supported and used in my own harness.",
+      "claims": [
+        "cl-harness",
+        "cl-review"
+      ]
+    },
+    {
+      "requirement": "r-tooling",
+      "status": "direct",
+      "summary": "AgentKit, shared workflows, BuildAgent, runner and acceptance infrastructure and telemetry.",
+      "claims": [
+        "cl-harness",
+        "cl-delivery",
+        "cl-evaluation"
+      ]
+    },
+    {
+      "requirement": "r-spec",
+      "status": "direct",
+      "summary": "Written contracts, slices, scoped context, reusable deterministic gates and shared platforms.",
+      "claims": [
+        "cl-harness",
+        "cl-context",
+        "cl-gates",
+        "cl-delivery"
+      ]
+    },
+    {
+      "requirement": "r-systems",
+      "status": "direct",
+      "summary": "Failure-to-regression steering and Derivco reusable delivery standards.",
+      "claims": [
+        "cl-steering",
+        "cl-commercial"
+      ]
+    },
+    {
+      "requirement": "r-tradeoffs",
+      "status": "direct",
+      "summary": "Repeatable machine checks and independent red-team review; measured usage and human grading where appropriate.",
+      "claims": [
+        "cl-gates",
+        "cl-review",
+        "cl-evaluation"
+      ]
+    },
+    {
+      "requirement": "r-quality",
+      "status": "direct",
+      "summary": "Exact-head merge verification, guarded repository policy and product release acceptance.",
+      "claims": [
+        "cl-gates",
+        "cl-delivery"
+      ]
+    },
+    {
+      "requirement": "r-security",
+      "status": "direct",
+      "summary": "Untrusted skill intake, revision approval and scoped access; explicit limits of worktree isolation.",
+      "claims": [
+        "cl-security",
+        "cl-steering"
+      ]
+    },
+    {
+      "requirement": "r-contract",
+      "status": "direct",
+      "summary": "Generated API and document contracts with automated verification, including real downstream regression qualification.",
+      "claims": [
+        "cl-contract"
+      ],
+      "boundary": "No commercial Pact or formal consumer-driven API contract tool experience; Pact is a complementary approach I would evaluate."
+    },
+    {
+      "requirement": "r-communication",
+      "status": "direct",
+      "summary": "Technical leadership across Derivco, VistaPrint and multiple prior commercial teams; current documentation and standards.",
+      "claims": [
+        "cl-people",
+        "cl-commercial",
+        "cl-products"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-why",
+      "title": "Build the Environment Around the Agent",
+      "blocks": [
+        {
+          "id": "full-intro",
+          "kind": "text",
+          "paragraphs": [
+            "FICO is looking for someone who builds the engineering environment around AI agents, rather than treating generated code as the finished product. That is precisely the work I have been doing. I have not simply adopted AI coding agents. I have built the engineering infrastructure that makes their work repeatable, verifiable, maintainable and governable across an entire software ecosystem.",
+            "I want to work with engineers who see predictable quality and trust as design problems. The interesting question is not whether a model can write a file; it is whether the surrounding system allows a team to trust the outcome without auditing everything manually."
+          ]
+        },
+        {
+          "id": "full-scope",
+          "kind": "metrics",
+          "metrics": [
+            "met-estate",
+            "met-projects",
+            "met-teams",
+            "met-engineers"
+          ],
+          "heading": "Relevant Scope"
+        }
+      ]
+    },
+    {
+      "id": "full-kit",
+      "title": "AgentKit: A Working Engineering Harness",
+      "blocks": [
+        {
+          "id": "full-kit-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-harness",
+            "cl-context",
+            "cl-gates"
+          ],
+          "heading": "Guidance, Context and Authority"
+        },
+        {
+          "id": "full-loop",
+          "kind": "diagram",
+          "heading": "Contract-Driven Delivery Loop",
+          "caption": "AgentKit’s shared process: explicit specifications, scoped implementation, checks, independent review, protected delivery and a documented lesson loop.",
+          "source": "flowchart TD\n  A[Problem and constraints] --> B[Brief design and contract]\n  B --> C[Executable implementation slice]\n  C --> D[Agent implementation]\n  D --> E[Deterministic checks]\n  E --> F[Independent review]\n  F --> G{Release criteria met}\n  G -->|Yes| H[Protected merge]\n  G -->|No| I[Correct or escalate]\n  I --> C\n  H --> J[Decision and lesson record]\n  J --> B"
+        },
+        {
+          "id": "full-layers",
+          "kind": "table",
+          "heading": "What Each Layer Enforces",
+          "caption": "Different constraints require different mechanisms.",
+          "columns": [
+            "Layer",
+            "Mechanism",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "Guidance and context",
+              "Versioned shared instructions, skills, specs and accepted memory",
+              "AgentKit and MemoryKit"
+            ],
+            [
+              "Scope and implementation",
+              "Bounded slices, named files and tests",
+              "AgentKit workflow"
+            ],
+            [
+              "Deterministic control",
+              "Type/contract checks, exact-head CI and repository policy",
+              "AgentKit and GitHub governance"
+            ],
+            [
+              "Inferential control",
+              "Independent model review and adversarial design challenge",
+              "Review workflow and ledger"
+            ],
+            [
+              "Release authority",
+              "Fail closed on unmet checks or unresolved threads",
+              "Merge tool and branch rules"
+            ],
+            [
+              "Learning",
+              "Regressions, documented decisions and revised controls",
+              "Skill Intake PR 705"
+            ]
+          ]
+        },
+        {
+          "id": "full-review",
+          "kind": "claims",
+          "claims": [
+            "cl-review",
+            "cl-steering"
+          ],
+          "heading": "Make Repeat Failures Systemic Fixes"
+        }
+      ]
+    },
+    {
+      "id": "full-security",
+      "title": "Trust Is an Architecture Problem",
+      "blocks": [
+        {
+          "id": "full-security-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-security"
+          ],
+          "heading": "Untrusted Inputs and Bounded Authority"
+        },
+        {
+          "id": "full-skill",
+          "kind": "diagram",
+          "heading": "Third-Party Skill Intake",
+          "caption": "Review grants permission to use captured reference text; it does not install or execute code or certify safety.",
+          "source": "flowchart TD\n  A[Untrusted skill] --> B[Quarantine exact bytes]\n  B --> C[Inspect and report]\n  C --> D{Human approval of revision}\n  D -->|No| E[Do not release text]\n  D -->|Yes| F[Return reference text]\n  F --> G{Revision changed}\n  G -->|Yes| B\n  G -->|No| H[Keep scope bounded]"
+        },
+        {
+          "id": "full-trust",
+          "kind": "text",
+          "paragraphs": [
+            "Each tool should have only the capabilities needed to fulfill its task. Unknown identity, unresolved authorization and missing evidence must stop an operation. A code scan or a model review reduces uncertainty; it does not create authorization. I would apply the same principle to FICO’s existing controls rather than assume that my tooling can simply be dropped into a different organization."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-contracts",
+      "title": "Contracts and Quality at the Boundary",
+      "blocks": [
+        {
+          "id": "full-contract",
+          "kind": "claims",
+          "claims": [
+            "cl-contract",
+            "cl-delivery"
+          ],
+          "heading": "Service Contracts and Reproducible Release Evidence"
+        },
+        {
+          "id": "full-contract-flow",
+          "kind": "diagram",
+          "heading": "Contract Evolution Across Consumers",
+          "caption": "The contract is projected from the engine source; generated schema verification and real downstream tests expose drift or incompatible changes before release.",
+          "source": "flowchart TD\n  A[Source of truth] --> B[Generated versioned contract]\n  B --> C[Schema and invariants]\n  B --> D[Downstream consumer tests]\n  C --> E{Compatibility verified}\n  D --> E\n  E -->|Yes| F[Pinned release]\n  E -->|No| G[Correct and retest]"
+        },
+        {
+          "id": "full-pact",
+          "kind": "text",
+          "paragraphs": [
+            "Pact would complement my current approach by allowing consumers to record concrete interactions and have a provider verify those expectations before deployment. I already exercise real consumer compatibility and generated schema contracts. I would evaluate Pact where independently changing HTTP consumers need more granular behavior guarantees; I have not used the product or formal commercial consumer-driven API contract testing yet."
+          ],
+          "heading": "Where Consumer-Driven Contracts Fit"
+        }
+      ]
+    },
+    {
+      "id": "full-measure",
+      "title": "Measure the Engineering System",
+      "blocks": [
+        {
+          "id": "full-meter",
+          "kind": "claims",
+          "claims": [
+            "cl-evaluation",
+            "cl-metrics"
+          ],
+          "heading": "Observe and Compare"
+        },
+        {
+          "id": "full-telemetry",
+          "kind": "metrics",
+          "metrics": [
+            "met-sessions",
+            "met-calls",
+            "met-runtime"
+          ],
+          "heading": "Reported Agent Workload"
+        },
+        {
+          "id": "full-timing",
+          "kind": "metrics",
+          "metrics": [
+            "met-agentpr",
+            "met-enginepr",
+            "met-contractpr"
+          ],
+          "heading": "Current GitHub Cycle-Time Sample"
+        },
+        {
+          "id": "full-cycle-chart",
+          "kind": "diagram",
+          "heading": "Median Creation-to-Merge Time",
+          "caption": "Minutes, rounded; 30 most recent closed owner PRs returned per repository on December 29. ServiceContract had 29 merged; the other two had 30. Merged subset only; not active reviewer duration or quality.",
+          "source": "xychart-beta\n  title \"Median Creation-to-Merge Time in Minutes\"\n  x-axis [\"AgentKit\", \"GameEngine\", \"ServiceContract\"]\n  y-axis \"Minutes\" 0 --> 20\n  bar [17, 12, 6]"
+        },
+        {
+          "id": "full-metric-boundaries",
+          "kind": "table",
+          "heading": "Metrics and What They Establish",
+          "caption": "A real metric is attached to a cohort and its denominator; proposed measurements are not reported as results.",
+          "columns": [
+            "Signal",
+            "Existing Evidence",
+            "Interpretation"
+          ],
+          "rows": [
+            [
+              "Throughput",
+              "4,814 historical merged PR events",
+              "Breadth of delivery, not quality or team equivalence"
+            ],
+            [
+              "Elapsed cycle time",
+              "Recent closed-PR sample",
+              "Creation to merge, not coding or reviewer labor"
+            ],
+            [
+              "Review velocity",
+              "PR sizes and review data are trackable",
+              "Distinguish inline/model reviews from formal review events"
+            ],
+            [
+              "Cost per merged PR",
+              "Session-level telemetry and PR tracking",
+              "Join explicit cohorts; never invent invoice cost"
+            ],
+            [
+              "Escaped defects and survival",
+              "Regression and issue history",
+              "Define release-related defect and observation window, not simply merge rate"
+            ]
+          ]
+        },
+        {
+          "id": "full-measure-points",
+          "kind": "text",
+          "paragraphs": [
+            "A useful harness should evolve through measured outcomes: cost per accepted change, review latency vs change size, where defects escape, and whether accepted changes survive. Those are different from token count or PR volume. I would first align the metrics with your teams and ground them in deployable outcomes rather than reward the creation of more code."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-commercial",
+      "title": "Commercial Engineering Before AI",
+      "blocks": [
+        {
+          "id": "full-commercial-proof",
+          "kind": "claims",
+          "claims": [
+            "cl-commercial",
+            "cl-products",
+            "cl-people"
+          ],
+          "heading": "Engineering Standards at Commercial Scale"
+        },
+        {
+          "id": "full-career",
+          "kind": "table",
+          "heading": "Relevant Commercial Experience",
+          "caption": "Selected evidence of engineering and product responsibility, rather than an exhaustive tool list.",
+          "columns": [
+            "Role",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "Derivco Sports",
+              "Reusable Azure DevOps delivery, standards, TDD, adoption across eight teams, production support"
+            ],
+            [
+              "VistaPrint",
+              "Hands-on commercial payments, architecture, team coaching and production incidents"
+            ],
+            [
+              "Inventive Group",
+              "NetAssure commercial architecture, AWS delivery, customer discovery and a small team"
+            ],
+            [
+              "Contec Holdings",
+              "Cross-team reference architectures and engineering standards"
+            ],
+            [
+              "MXToolbox",
+              "Flagship commercial diagnostics, testing, CI/CD and production support"
+            ],
+            [
+              "Revionics",
+              "Commercial retail pricing and database systems"
+            ],
+            [
+              "Symphony Video",
+              "Engineering direction, customer requirements, distributed video, delivery and SLOs"
+            ],
+            [
+              "BlueLionHeart",
+              "Sensor ingestion, AWS processing and alert strategy"
+            ]
+          ]
+        },
+        {
+          "id": "full-leadership",
+          "kind": "text",
+          "paragraphs": [
+            "The principle has not changed because AI is involved. At Derivco the best standard was the one teams wanted to use, not the one a lead could mandate. I start with the problem and the business context before a proposed solution; I remove obstacles, pair where useful, and turn the recurring issues into shared engineering improvements."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-fit",
+      "title": "Requirement-to-Evidence Map",
+      "blocks": [
+        {
+          "id": "full-fit-intro",
+          "kind": "text",
+          "paragraphs": [
+            "I have mapped the published responsibilities and qualifications below. A partial composite match means the underlying engineering work is demonstrated but a specific technique is new; it does not erase the relevant experience. No claim of previous FICO adoption."
+          ]
+        },
+        {
+          "id": "full-r-resp",
+          "kind": "requirements",
+          "requirements": [
+            "r-harness",
+            "r-guides",
+            "r-sensors",
+            "r-authority",
+            "r-eval",
+            "r-steer",
+            "r-control-placement",
+            "r-observability",
+            "r-partner",
+            "r-mentor"
+          ],
+          "heading": "Responsibilities"
+        },
+        {
+          "id": "full-r-qual",
+          "kind": "requirements",
+          "requirements": [
+            "r-education",
+            "r-architect",
+            "r-agents",
+            "r-tooling",
+            "r-spec",
+            "r-systems",
+            "r-tradeoffs",
+            "r-quality",
+            "r-security",
+            "r-contract",
+            "r-communication"
+          ],
+          "heading": "Qualifications"
+        },
+        {
+          "id": "full-extensions",
+          "kind": "claims",
+          "claims": [
+            "cl-extensions"
+          ],
+          "heading": "Specific Extensions I Would Evaluate"
+        }
+      ]
+    },
+    {
+      "id": "full-close",
+      "title": "What We Could Work On Together",
+      "blocks": [
+        {
+          "id": "full-close-text",
+          "kind": "text",
+          "paragraphs": [
+            "I would enjoy learning where FICO’s current harness prevents defects, where deterministic checks are too expensive or brittle, and where the models need better context or authority boundaries. Then we can choose the controls that actually make the engineering system better. I bring the experience of having built a working harness and the commercial experience of getting shared engineering practices used by other teams.",
+            "The aim is the same: quality that can be demonstrated by the system, with humans accountable for the choices that require judgment."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "overview-main",
+          "title": "Build the Harness, Not Just the Code",
+          "blocks": [
+            {
+              "id": "overview-intro",
+              "kind": "text",
+              "paragraphs": [
+                "I have not simply adopted AI coding agents. I have built the engineering infrastructure that makes their work repeatable, verifiable, maintainable and governable across an entire software ecosystem."
+              ]
+            },
+            {
+              "id": "overview-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-harness",
+                "cl-gates",
+                "cl-commercial"
+              ],
+              "heading": "Relevant Proof"
+            },
+            {
+              "id": "overview-close",
+              "kind": "text",
+              "paragraphs": [
+                "AgentKit is the working evidence. My commercial background at Derivco shows that shared engineering practices can be adopted at division scale. I would like to build the next generation of that infrastructure with FICO."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "5–7 minutes",
+      "blocks": [
+        "full-intro",
+        "full-scope",
+        "full-kit-claims",
+        "full-loop",
+        "full-review",
+        "full-security-proof",
+        "full-skill",
+        "full-contract",
+        "full-contract-flow",
+        "full-pact",
+        "full-meter",
+        "full-timing",
+        "full-cycle-chart",
+        "full-commercial-proof",
+        "full-close-text"
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
