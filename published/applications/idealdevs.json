@@ -1,0 +1,1121 @@
+{
+  "schemaVersion": 1,
+  "id": "idealdevs-staff-platform-engineer",
+  "slug": "idealdevs",
+  "title": "Why We Should Work Together",
+  "description": "Shared developer platforms, reusable delivery, infrastructure as code, hands-on technical leadership and reliable engineering for multiple squads.",
+  "reviewedOn": "2026-12-29",
+  "role": {
+    "company": "Idealdevs",
+    "title": "Staff Platform Engineer",
+    "retrievedOn": "2026-12-29",
+    "postingUrl": "https://idealdevs.io/careers/staff-platform-engineer-remote-europe"
+  },
+  "links": [
+    {
+      "label": "Job Listing",
+      "href": "https://idealdevs.io/careers/staff-platform-engineer-remote-europe"
+    },
+    {
+      "label": "Portfolio",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/The-Running-Dev"
+    },
+    {
+      "label": "Contact",
+      "href": "https://subzerodev.com/contact/"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-job",
+      "title": "Idealdevs Staff Platform Engineer",
+      "access": "public",
+      "summary": "Official role, hands-on technical leadership, developer platform, infrastructure and reliability responsibilities.",
+      "observedOn": "2026-12-29",
+      "href": "https://idealdevs.io/careers/staff-platform-engineer-remote-europe"
+    },
+    {
+      "id": "ev-cv",
+      "title": "Published Professional CV",
+      "access": "public",
+      "summary": "Commercial and independent career chronology, architecture, infrastructure, mentoring and product responsibility.",
+      "observedOn": "2026-12-29",
+      "href": "https://portfolio.subzerodev.com/cv/",
+      "limitation": "Candidate-authored career history; former employer operational dashboards are not public."
+    },
+    {
+      "id": "ev-portfolio",
+      "title": "Published Project Portfolio",
+      "access": "public",
+      "summary": "Full project catalogue with commercial and independent systems, technologies and scope.",
+      "observedOn": "2026-12-29",
+      "href": "https://portfolio.subzerodev.com/"
+    },
+    {
+      "id": "ev-derivco",
+      "title": "Derivco Division Delivery Adoption",
+      "access": "approved-summary",
+      "summary": "Initiated and co-developed reusable delivery pipelines and templates across approximately 430 projects, eight teams and 60 engineers.",
+      "observedOn": "2026-12-29",
+      "limitation": "Candidate career history. Historical adoption scope, not a measured productivity gain or direct reports."
+    },
+    {
+      "id": "ev-azure",
+      "title": "Reusable Azure DevOps Templates",
+      "access": "public",
+      "summary": "Public generalized ARM infrastructure, build, deployment, testing and operations templates.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/Demo-AzureDevOps-Templates",
+      "limitation": "Generalized exemplar, not former employer source or deployment telemetry."
+    },
+    {
+      "id": "ev-iac",
+      "title": "Commercial IaC and Kubernetes Experience",
+      "access": "public",
+      "summary": "Commercial AWS CloudFormation, Azure ARM and production AKS experience confirmed by the candidate; current OpenTofu modules are inspectable.",
+      "observedOn": "2026-12-29",
+      "href": "https://portfolio.subzerodev.com/",
+      "limitation": "No claim of equivalent years in the exact Terraform binary or GCP; production AKS tenure not quantified."
+    },
+    {
+      "id": "ev-governance",
+      "title": "Declarative Repository Governance",
+      "access": "public",
+      "summary": "OpenTofu modules automate repository configuration, rulesets and plan safeguards.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitHub"
+    },
+    {
+      "id": "ev-guard",
+      "title": "Target-Scoped OpenTofu Plan Guards",
+      "access": "public",
+      "summary": "A saved plan is checked for unauthorized edits/destruction before applying those exact bytes.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitHub/blob/17e4a98d603edafaa6bdb771583cbad350dabba4/docs/docs/08-plan-guards.md"
+    },
+    {
+      "id": "ev-modules",
+      "title": "Repository Infrastructure Module",
+      "access": "public",
+      "summary": "Declarative GitHub resources, archival behavior, repository-ID-bound policy preconditions and branch/ruleset governance.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.GitHub/blob/17e4a98d603edafaa6bdb771583cbad350dabba4/modules/repository/main.tf"
+    },
+    {
+      "id": "ev-actions",
+      "title": "Reusable GitHub Workflows",
+      "access": "public",
+      "summary": "Shared workflows and composite actions cover CI, packaging, images, artifact policy, docs and service deployment.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/GitHub-ActionTemplates"
+    },
+    {
+      "id": "ev-artifact",
+      "title": "Artifact Policy Gate",
+      "access": "public",
+      "summary": "Trusted checker reads immutable Git objects and verifies repository identity, expected policy digest and approved references.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/GitHub-ActionTemplates/blob/5001d465d4eeeeeb281a8d3a7eb01a75b4bde9b8/docs/artifact-policy-gate.md"
+    },
+    {
+      "id": "ev-build",
+      "title": "Docker-BuildAgent",
+      "access": "public",
+      "summary": "Documented reusable containerized build toolchain and common build command for multiple project types.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/Docker-BuildAgent"
+    },
+    {
+      "id": "ev-build-types",
+      "title": "Five Build Types",
+      "access": "public",
+      "summary": "Documented docker, node, node-in-docker, node-template and forge build modes.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/Docker-BuildAgent/blob/0944e45a3e1dd9855dc1dc9bc68bc6cee94835c8/documentation/docs/build-types.md"
+    },
+    {
+      "id": "ev-runners",
+      "title": "Self-Hosted Runner Management",
+      "access": "public",
+      "summary": "Windows/Linux self-hosted GitHub Actions runners; host inventory, controlled slots and lifecycle operations.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Runners"
+    },
+    {
+      "id": "ev-runner-host",
+      "title": "Runner Host Lifecycle",
+      "access": "public",
+      "summary": "Plan and Status are read-only; Apply prepares changes; ownership state and ongoing operations fail closed.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Runners/blob/bfee104d6e3277f81e7166afd6e0ee43151cb851/docs/host-management.md"
+    },
+    {
+      "id": "ev-automation",
+      "title": "Reproducible Windows Acceptance",
+      "access": "public",
+      "summary": "Disposable Hyper-V VM scenario runner, machine-readable verdicts, logs and screenshots; release packaging and signing tools.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Automation"
+    },
+    {
+      "id": "ev-watchdog",
+      "title": "Docker Watchdog",
+      "access": "public",
+      "summary": "Docker events and health checks drive restart and dependent restart behavior; scheduled image update and status UI.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog",
+      "limitation": "Not proof of production SLOs, automatic rollback or formal on-call rotations."
+    },
+    {
+      "id": "ev-monitor",
+      "title": "Health Recovery Implementation",
+      "access": "public",
+      "summary": "TypeScript health monitor deduplicates per-container recovery and waits for health before restarting dependents.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog/blob/0162c62e2b75680193033ea14a25a826c101f506/apps/api/src/engine/health-monitor.service.ts"
+    },
+    {
+      "id": "ev-tofu-deploy",
+      "title": "Declarative Deployment Root",
+      "access": "public",
+      "summary": "Source shows pinned providers, encrypted state and declarative tunnel/stack configuration.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.DockerWatchDog/blob/0162c62e2b75680193033ea14a25a826c101f506/deploy/main.tf"
+    },
+    {
+      "id": "ev-netassure",
+      "title": "NetAssure Commercial Product",
+      "access": "public",
+      "summary": "Historical public source of commercial network-assurance app built at Inventive: Angular/TypeScript, Node API, device monitoring, integrations and notifications.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/Demo-NetAssure",
+      "limitation": "Historical source; no contemporary uptime or throughput claims."
+    },
+    {
+      "id": "ev-platform",
+      "title": "Reusable Application Platform",
+      "access": "public",
+      "summary": "Cross-product hosting, authorization, tenancy, service boundaries and observability framework.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.Platform",
+      "limitation": "Independent product platform, not external compliance certification."
+    },
+    {
+      "id": "ev-agentkit",
+      "title": "Contract-Driven Engineering",
+      "access": "public",
+      "summary": "Agent-assisted delivery with explicit problem briefs, design, tests, independent review, skill intake and acceptance gates.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/The-Running-Dev/SubZeroDev.AgentKit"
+    },
+    {
+      "id": "ev-intake",
+      "title": "Skill Intake, Not Skill Trust",
+      "access": "public",
+      "summary": "Public explanation of separating inspection, authorization, byte identity and revision reapproval.",
+      "observedOn": "2026-12-29",
+      "href": "https://blog.subzerodev.com/skill-intake-not-skill-trust/"
+    },
+    {
+      "id": "ev-atlas",
+      "title": "Project Atlas V2",
+      "access": "public",
+      "summary": "Architecture narrative explains the shared products, hosting/automation and dependency structure across the SubZeroDev ecosystem.",
+      "observedOn": "2026-12-29",
+      "href": "https://blog.subzerodev.com/emergent-architecture-and-the-master-plan-i-never-wrote-v2/",
+      "limitation": "Date-specific portfolio snapshot, not commercial customer/adoption metrics."
+    },
+    {
+      "id": "ev-win",
+      "title": "WinGet Open-Source Contributions",
+      "access": "public",
+      "summary": "Merged package-maintenance pull requests provide real public evidence of review and automation discipline.",
+      "observedOn": "2026-12-29",
+      "href": "https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3AThe-Running-Dev",
+      "limitation": "Career record reports 91 merged PRs; no current live recount asserted."
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-derivco",
+      "statement": "At Derivco Sports I initiated the move away from GUI-configured Azure DevOps pipelines toward version-controlled YAML. I collaborated with contributors to build and use reusable application, testing, infrastructure and operations templates. We worked across individual needs without forcing every project to rediscover build and deployment decisions. Adoption reached approximately 430 projects, eight teams and 60 engineers.",
+      "summary": "I helped establish shared delivery patterns adopted by about 430 projects, eight teams and 60 engineers.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-derivco",
+        "ev-azure",
+        "ev-cv"
+      ],
+      "caveat": "Historical adoption scope from my career history, not a measured efficiency percentage or direct-report count."
+    },
+    {
+      "id": "cl-iac",
+      "statement": "I have built infrastructure as code in commercial AWS using CloudFormation and Azure using ARM templates, alongside production AKS work. I use Terraform-compatible OpenTofu today for declarative GitHub governance and service deployment; modules, provider pinning, encrypted state and guarded plans are practical infrastructure work. My cloud depth is strongest in AWS and Azure.",
+      "summary": "Commercial AWS CloudFormation and Azure ARM; production AKS; inspectable Terraform-compatible OpenTofu modules.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-iac",
+        "ev-azure",
+        "ev-modules",
+        "ev-guard",
+        "ev-tofu-deploy"
+      ],
+      "caveat": "I do not claim expert-level commercial Terraform specifically, multi-year production Kubernetes tenure without the dates, or GCP experience. The IaC principles and actual HCL work transfer."
+    },
+    {
+      "id": "cl-governance",
+      "statement": "My independent delivery platform represents repository configuration and main-branch rules declaratively in OpenTofu. New repository operations validate a saved plan against a narrow transition before apply; unrelated destructive changes are rejected. The same bytes checked are applied. Governance lives in reusable modules rather than relying on manual settings and memory.",
+      "summary": "Repository standards are implemented once, guarded before apply and reused across projects.",
+      "kind": "documented",
+      "evidence": [
+        "ev-governance",
+        "ev-guard",
+        "ev-modules"
+      ]
+    },
+    {
+      "id": "cl-build",
+      "statement": "I created shared CI/CD workflows and the Docker-BuildAgent toolchain so projects call a common build and publish implementation. The container carries multiple language runtimes; a single build command handles five documented build types. Self-hosted runners execute alongside GitHub-managed triggers, logs, checks and artifacts, and the runner management layer handles lifecycle and drift deliberately.",
+      "summary": "Shared workflow templates, a standard build container and controlled Windows/Linux runner lifecycle are working building blocks.",
+      "kind": "documented",
+      "evidence": [
+        "ev-actions",
+        "ev-build",
+        "ev-build-types",
+        "ev-runners",
+        "ev-runner-host"
+      ]
+    },
+    {
+      "id": "cl-acceptance",
+      "statement": "I use machine-readable acceptance scenarios that exercise install, launch and uninstall in disposable Windows VMs, with logs, screenshots and a recorded verdict; individual applications define their own scenario. I prefer a reusable acceptance harness to one-off manual testing. My delivery method ties changes to tests and reviewed evidence rather than treating agent output as trusted.",
+      "summary": "Disposable VM acceptance, per-product scenarios and independent review turn release standards into checks.",
+      "kind": "documented",
+      "evidence": [
+        "ev-automation",
+        "ev-agentkit"
+      ]
+    },
+    {
+      "id": "cl-security",
+      "statement": "I implement controls at reusable boundaries: exact reviewed artifact references and policy digest checks in CI, repository identity binding, guarded changes, constrained agent operations and authorization boundaries. The application platform supplies shared identity/tenancy and security concepts; the AgentKit skill intake path explicitly separates acquisition, inspection and permission.",
+      "summary": "Shared guardrails for repository identity, reviewed artifacts, tenancy and bounded approvals.",
+      "kind": "documented",
+      "evidence": [
+        "ev-artifact",
+        "ev-modules",
+        "ev-platform",
+        "ev-agentkit",
+        "ev-intake"
+      ],
+      "caveat": "These are implemented mechanisms, not a claim of owning SOC 2 or ISO 27001 certification."
+    },
+    {
+      "id": "cl-reliability",
+      "statement": "I have operated across commercial network monitoring and product support, including NetAssure device/service status and notification workflows, MXToolbox commercial diagnostics, and critical VistaPrint payments. Current DockerWatchDog code listens to health events, avoids duplicate recovery and waits for health before recycling dependents; the UI and webhooks expose recovery state.",
+      "summary": "Commercial monitoring and recovery work plus implemented health-driven container recovery.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-netassure",
+        "ev-watchdog",
+        "ev-monitor",
+        "ev-cv"
+      ],
+      "caveat": "These examples demonstrate reliability engineering, but do not by themselves establish formal error-budget ownership, SLO thresholds or an on-call rotation."
+    },
+    {
+      "id": "cl-netassure",
+      "statement": "I independently architected and implemented the commercial NetAssure application at Inventive Group. The Angular and TypeScript client, Node/Express API on MariaDB, Zabbix, Salesforce and Lambda/SNS notification service shipped using Docker/ECS, TeamCity and Octopus Deploy. The MVP attracted customers, opened a new business line and the project team grew to five developers.",
+      "summary": "I owned a real commercial product end to end, including AWS delivery and operational integrations.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-netassure",
+        "ev-cv"
+      ],
+      "caveat": "Five developers reflects project-team growth, not claims about externally measured uptime or throughput."
+    },
+    {
+      "id": "cl-commercial",
+      "statement": "At Contec I set technical standards and reusable deployment architectures across teams, modernized Git/GitHub and TeamCity/Octopus, and delivered applications on AWS EC2/RDS/S3. At MXToolbox I led R&D on its commercial diagnostics site and continuous deployment, using AWS and DynamoDB. At Symphony Video I built install and upgrade packages and CI infrastructure to improve support and installation.",
+      "summary": "I have implemented delivery infrastructure and application standards in multiple real commercial organizations.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-portfolio"
+      ]
+    },
+    {
+      "id": "cl-coaching",
+      "statement": "I lead by understanding what someone is attempting before arguing for a technology. At Derivco I coached engineers in TDD and standards and co-developed the reusable framework; at VistaPrint I aligned frontend and backend payment integrations and mentored the team. I use interface-first design, pairing and smaller tasks when a person needs support, and make the common path usable rather than mandating abstractions no one wants.",
+      "summary": "Hands-on technical influence through pairing, reference implementations and practical standards; not just management.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-derivco"
+      ]
+    },
+    {
+      "id": "cl-software",
+      "statement": "I am a hands-on engineer, not a YAML-only infrastructure operator. I have built in C#/.NET, TypeScript, React, Angular, Node and SQL as well as PowerShell and Bash. NetAssure and VistaPrint are commercial examples. DockerWatchDog implements its API, health handling and UI in TypeScript; AgentKit, shared workflow tools and the application platform show software abstractions beyond pipelines.",
+      "summary": "20+ years of development and architecture, including substantive commercial TypeScript/.NET and operational tooling.",
+      "kind": "documented",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure",
+        "ev-watchdog",
+        "ev-agentkit",
+        "ev-platform"
+      ]
+    },
+    {
+      "id": "cl-docs",
+      "statement": "I work through written contracts and explicit design decisions, then executable slices, tests, review and delivery. I publish practical architecture and developer tool documentation and have contributed reviewed open-source package updates. Platform standards communicate the invariant and leave teams the freedom to decide the details of their business product.",
+      "summary": "Documented contracts, reviewable decisions, technical writing and accepted open-source contributions.",
+      "kind": "documented",
+      "evidence": [
+        "ev-atlas",
+        "ev-agentkit",
+        "ev-build",
+        "ev-win"
+      ]
+    },
+    {
+      "id": "cl-cost",
+      "statement": "I prefer reducing recurring delivery effort by sharing the work and avoiding unnecessary reconfiguration. The templates and runner lifecycle make repetition explicit and manageable; my independent workload separates build, test and acceptance operations. I would evaluate cost per build, idle capacity and utilization against actual workload before adjusting policies.",
+      "summary": "Reduce duplicated delivery work; investigate runner utilization and cost with measurements rather than make up savings.",
+      "kind": "inference",
+      "evidence": [
+        "ev-derivco",
+        "ev-runners",
+        "ev-build"
+      ],
+      "caveat": "I have not supplied audited infrastructure rightsizing, allocation or unit-economics savings figures."
+    },
+    {
+      "id": "cl-client",
+      "statement": "I have guided commercial product and client work: Inventive brought new customer business through the MVP, Contec defined reference architectures, and Symphony Video worked with clients directly to translate their requirements into implementation. My independent consultancy/product studio continues this style of end-to-end technical responsibility.",
+      "summary": "Commercial client-facing architecture, product delivery and technical leadership across engagements.",
+      "kind": "candidate-report",
+      "evidence": [
+        "ev-cv",
+        "ev-netassure",
+        "ev-portfolio"
+      ],
+      "caveat": "I do not label stakeholder collaboration as a formal CTO advisory engagement unless it was one."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "met-projects",
+      "value": "~430",
+      "label": "Division Projects",
+      "scope": "Derivco historical shared delivery scope, 2019–2022; approximate, candidate-reported.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-teams",
+      "value": "8",
+      "label": "Engineering Teams",
+      "scope": "Derivco division adoption scope, not direct reports.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-engineers",
+      "value": "~60",
+      "label": "Engineers",
+      "scope": "Derivco division adoption scope, not exclusive ownership.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-derivco",
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-build-types",
+      "value": "5",
+      "label": "Documented Build Types",
+      "scope": "Docker-BuildAgent documented types, not benchmark results.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-build-types"
+      ]
+    },
+    {
+      "id": "met-career",
+      "value": "20+",
+      "label": "Years in Software Engineering",
+      "scope": "Published career chronology: commercial and independent engineering.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-cv"
+      ]
+    },
+    {
+      "id": "met-netassure",
+      "value": "5",
+      "label": "NetAssure Project Developers",
+      "scope": "MVP team growth from career record, not direct-report count.",
+      "asOf": "2026-12-29",
+      "evidence": [
+        "ev-netassure",
+        "ev-cv"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r-roadmap",
+      "group": "Platform Responsibilities",
+      "text": "Set direction for shared developer infrastructure on AWS/GCP."
+    },
+    {
+      "id": "r-modules",
+      "group": "Platform Responsibilities",
+      "text": "Build reusable Terraform modules, Kubernetes baselines and deployment pipelines."
+    },
+    {
+      "id": "r-observability",
+      "group": "Platform Responsibilities",
+      "text": "Define common observability, secrets and infrastructure security practices."
+    },
+    {
+      "id": "r-adoption",
+      "group": "Platform Responsibilities",
+      "text": "Gain adoption through written designs, documentation and pairing with delivery squads."
+    },
+    {
+      "id": "r-incidents",
+      "group": "Platform Responsibilities",
+      "text": "Lead incident learning and turn recurring problems into systemic fixes."
+    },
+    {
+      "id": "r-cto",
+      "group": "Platform Responsibilities",
+      "text": "Advise clients on platform direction during discovery and architecture engagements."
+    },
+    {
+      "id": "r-experience",
+      "group": "Required Qualifications",
+      "text": "Eight or more years of platform, infrastructure or SRE work, including several years of production Kubernetes."
+    },
+    {
+      "id": "r-terraform",
+      "group": "Required Qualifications",
+      "text": "Expert Terraform and a major cloud: AWS or GCP."
+    },
+    {
+      "id": "r-golden",
+      "group": "Required Qualifications",
+      "text": "Internal developer platforms adopted by other engineering teams."
+    },
+    {
+      "id": "r-coding",
+      "group": "Required Qualifications",
+      "text": "Strong software engineering beyond YAML/scripting; Go or TypeScript preferred."
+    },
+    {
+      "id": "r-slo",
+      "group": "Required Qualifications",
+      "text": "Define and operate SLOs, error budgets and on-call practices."
+    },
+    {
+      "id": "r-rfc",
+      "group": "Required Qualifications",
+      "text": "Clear written communication and a default toward RFCs/documentation."
+    },
+    {
+      "id": "r-compliance",
+      "group": "Preferred Qualifications",
+      "text": "Multi-tenant platform security and compliance such as ISO 27001/SOC 2."
+    },
+    {
+      "id": "r-cost",
+      "group": "Preferred Qualifications",
+      "text": "Cost engineering, rightsizing, allocation and unit economics."
+    },
+    {
+      "id": "r-opensource",
+      "group": "Preferred Qualifications",
+      "text": "Open-source infrastructure tooling contributions."
+    },
+    {
+      "id": "r-consultancy",
+      "group": "Preferred Qualifications",
+      "text": "Prior consulting or multi-client work."
+    },
+    {
+      "id": "r-ic",
+      "group": "Operating Context",
+      "text": "Hands-on Staff role with influence across squads rather than direct reports."
+    }
+  ],
+  "mappings": [
+    {
+      "requirement": "r-roadmap",
+      "status": "direct",
+      "summary": "I have shaped shared platforms, led reference architectures and owned commercial AWS delivery. My cloud history is AWS/Azure.",
+      "claims": [
+        "cl-derivco",
+        "cl-commercial",
+        "cl-governance",
+        "cl-build"
+      ]
+    },
+    {
+      "requirement": "r-modules",
+      "status": "transferable",
+      "summary": "OpenTofu modules are public and commercial IaC included AWS CloudFormation, Azure ARM and AKS deployments. Shared CI/CD adoption is direct.",
+      "claims": [
+        "cl-iac",
+        "cl-derivco",
+        "cl-governance",
+        "cl-build"
+      ],
+      "boundary": "Terraform-specific senior commercial ownership and Kubernetes baseline tenure beyond documented experience are not claimed."
+    },
+    {
+      "requirement": "r-observability",
+      "status": "direct",
+      "summary": "Shared policy, authorization, monitoring, recovery and delivery safeguards are relevant direct work.",
+      "claims": [
+        "cl-security",
+        "cl-reliability",
+        "cl-governance"
+      ]
+    },
+    {
+      "requirement": "r-adoption",
+      "status": "direct",
+      "summary": "Division-wide delivery adoption and coaching/pairing plus public documentation are the core evidence.",
+      "claims": [
+        "cl-derivco",
+        "cl-coaching",
+        "cl-docs"
+      ]
+    },
+    {
+      "requirement": "r-incidents",
+      "status": "transferable",
+      "summary": "Commercial operating and recovery examples and health-driven systemic automation support this; formal incident-review ownership is not established.",
+      "claims": [
+        "cl-reliability",
+        "cl-acceptance",
+        "cl-governance"
+      ]
+    },
+    {
+      "requirement": "r-cto",
+      "status": "transferable",
+      "summary": "Commercial client problem discovery, reference architecture and consultancy work translate directly to technical advice.",
+      "claims": [
+        "cl-client",
+        "cl-commercial",
+        "cl-netassure"
+      ],
+      "boundary": "No unsupported CTO-specific title or executive mandate."
+    },
+    {
+      "requirement": "r-experience",
+      "status": "partial",
+      "summary": "Infrastructure and delivery work spans multiple commercial roles and independent platform work; production AKS is confirmed.",
+      "claims": [
+        "cl-commercial",
+        "cl-derivco",
+        "cl-iac",
+        "cl-build"
+      ],
+      "boundary": "I do not infer a specific number of Kubernetes production years."
+    },
+    {
+      "requirement": "r-terraform",
+      "status": "partial",
+      "summary": "Deep AWS commercial delivery, CloudFormation, ARM and real OpenTofu/HCL usage; no need to claim GCP for an AWS-or-GCP requirement.",
+      "claims": [
+        "cl-iac",
+        "cl-governance",
+        "cl-netassure",
+        "cl-commercial"
+      ],
+      "boundary": "Exact expert-level Terraform commercial experience is not asserted."
+    },
+    {
+      "requirement": "r-golden",
+      "status": "direct",
+      "summary": "430 projects/eight teams/~60 engineers with reusable commercial delivery patterns; current shared tools reinforce the pattern.",
+      "claims": [
+        "cl-derivco",
+        "cl-build",
+        "cl-governance"
+      ]
+    },
+    {
+      "requirement": "r-coding",
+      "status": "direct",
+      "summary": "TypeScript and C#/.NET hands-on software work, Node APIs and React applications; TypeScript is the stated preferred alternative.",
+      "claims": [
+        "cl-software",
+        "cl-netassure",
+        "cl-build"
+      ]
+    },
+    {
+      "requirement": "r-slo",
+      "status": "partial",
+      "summary": "Commercial operational experience, monitoring, alerts and recovery plus implementation of health handling are practical foundations.",
+      "claims": [
+        "cl-reliability",
+        "cl-acceptance"
+      ],
+      "boundary": "Formal SLO/error-budget thresholds and on-call rotation ownership not claimed without evidence."
+    },
+    {
+      "requirement": "r-rfc",
+      "status": "direct",
+      "summary": "Contract-first implementation and written ADRs, architecture documents, reviews, public documentation and training.",
+      "claims": [
+        "cl-docs",
+        "cl-coaching",
+        "cl-acceptance"
+      ]
+    },
+    {
+      "requirement": "r-compliance",
+      "status": "partial",
+      "summary": "Shared identity, tenancy, authorization and artifact/approval controls; no claim of owning the certification process.",
+      "claims": [
+        "cl-security",
+        "cl-governance"
+      ]
+    },
+    {
+      "requirement": "r-cost",
+      "status": "transferable",
+      "summary": "Reusable pipelines and runner lifecycle prevent repeat work and create a basis for measurement, not an asserted financial outcome.",
+      "claims": [
+        "cl-cost",
+        "cl-build",
+        "cl-derivco"
+      ],
+      "boundary": "No audited cost, allocation or unit-economic measurements."
+    },
+    {
+      "requirement": "r-opensource",
+      "status": "direct",
+      "summary": "Public shared workflows, BuildAgent, runner code and open-source contributions.",
+      "claims": [
+        "cl-build",
+        "cl-governance",
+        "cl-docs"
+      ]
+    },
+    {
+      "requirement": "r-consultancy",
+      "status": "direct",
+      "summary": "Inventive client delivery, Symphony Video customer requirements and independent consultancy.",
+      "claims": [
+        "cl-client",
+        "cl-commercial",
+        "cl-netassure"
+      ]
+    },
+    {
+      "requirement": "r-ic",
+      "status": "direct",
+      "summary": "Technical direction, direct implementation, pairing and common infrastructure; I prefer to stay close to the work.",
+      "claims": [
+        "cl-coaching",
+        "cl-software",
+        "cl-derivco"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "full-why",
+      "title": "Make the Common Path the Easy Path",
+      "blocks": [
+        {
+          "id": "full-intro",
+          "kind": "text",
+          "paragraphs": [
+            "Idealdevs describes a platform team whose work makes delivery squads faster without taking control away from them. That is the part of the role that interests me. The platform is an internal product: its users are engineers, and adoption is a better signal than having another well-intentioned standard.",
+            "I want to work as a hands-on Staff Engineer. My default is to understand the business or delivery problem, implement a reusable solution to the repeating parts, and leave the customer-specific decisions with the teams. I have done this in commercial teams and continue to build this way in my own systems."
+          ]
+        },
+        {
+          "id": "full-key-metrics",
+          "kind": "metrics",
+          "metrics": [
+            "met-projects",
+            "met-teams",
+            "met-engineers",
+            "met-career"
+          ],
+          "heading": "Relevant Career Scope"
+        }
+      ]
+    },
+    {
+      "id": "full-commercial",
+      "title": "Commercial Delivery at Division Scale",
+      "blocks": [
+        {
+          "id": "full-derivco",
+          "kind": "claims",
+          "claims": [
+            "cl-derivco",
+            "cl-coaching"
+          ],
+          "heading": "Derivco: Adoption Rather Than Mandate"
+        },
+        {
+          "id": "full-derivco-diagram",
+          "kind": "diagram",
+          "heading": "Reusable Delivery Pattern",
+          "caption": "Conceptual reconstruction of the commercial delivery pattern. The figures are historical scope, not a run or performance measurement.",
+          "source": "flowchart TD\n  A[Application teams] --> B[Version-controlled YAML]\n  B --> C[Shared build and test templates]\n  B --> D[Infrastructure and deployment templates]\n  C --> E[Delivery workflows]\n  D --> E"
+        },
+        {
+          "id": "full-derivco-detail",
+          "kind": "text",
+          "paragraphs": [
+            "The shape matters more than the pipeline language. Build configuration belonged in source control; application, infrastructure and test tasks were reusable; exceptions remained reviewable in each project. Adoption had to make engineering easier, not merely satisfy my preference for a tool."
+          ],
+          "heading": "What I Would Bring to Twelve Squads"
+        },
+        {
+          "id": "full-commercial-history",
+          "kind": "claims",
+          "claims": [
+            "cl-commercial",
+            "cl-netassure",
+            "cl-client"
+          ],
+          "heading": "Earlier Commercial Delivery and Client Ownership"
+        },
+        {
+          "id": "full-mvp-metric",
+          "kind": "metrics",
+          "metrics": [
+            "met-netassure"
+          ],
+          "heading": "Commercial Product Outcome"
+        }
+      ]
+    },
+    {
+      "id": "full-golden",
+      "title": "A Working Developer Platform",
+      "blocks": [
+        {
+          "id": "full-golden-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-governance",
+            "cl-build",
+            "cl-acceptance"
+          ],
+          "heading": "Repository to Release"
+        },
+        {
+          "id": "full-platform-diagram",
+          "kind": "diagram",
+          "heading": "Shared Delivery Architecture",
+          "caption": "Public independent tooling relationships; separation of repository and workflow policy, execution, build and acceptance.",
+          "source": "flowchart TD\n  A[Repository definition] --> B[OpenTofu governance]\n  B --> C[Repository and rulesets]\n  C --> D[Shared CI workflows]\n  D --> E[Self-hosted runners]\n  E --> F[BuildAgent toolchain]\n  F --> G[Build artifacts]\n  G --> H[Product acceptance]\n  H --> I[Release gate]"
+        },
+        {
+          "id": "full-build-types",
+          "kind": "metrics",
+          "metrics": [
+            "met-build-types"
+          ],
+          "heading": "One Standard Build Interface"
+        },
+        {
+          "id": "full-platform-table",
+          "kind": "table",
+          "heading": "What Each Layer Owns",
+          "caption": "Independent platform components and practical responsibility.",
+          "columns": [
+            "Layer",
+            "Responsibility",
+            "Why It Matters"
+          ],
+          "rows": [
+            [
+              "Governance",
+              "Declarative repository and required checks",
+              "Scalable standards without manual settings"
+            ],
+            [
+              "Workflows",
+              "Shared CI and release behavior",
+              "Common decisions implemented in one place"
+            ],
+            [
+              "Build environment",
+              "Versioned reusable toolchain",
+              "Reproducible developer and CI jobs"
+            ],
+            [
+              "Runners",
+              "Controlled slot lifecycle and ownership",
+              "Explicit execution capacity and drift"
+            ],
+            [
+              "Acceptance",
+              "Per-product test scenario and verdict",
+              "Common verifiable release evidence"
+            ]
+          ]
+        },
+        {
+          "id": "full-boundaries",
+          "kind": "text",
+          "paragraphs": [
+            "These are not a diagram of Idealdevs. They are the patterns I have implemented and would discuss with your engineers. We would start by learning where teams are blocked, then decide which interface should be standardized, what the supported escape hatch looks like and who owns its maintenance."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-iac",
+      "title": "Infrastructure as Code and Cloud",
+      "blocks": [
+        {
+          "id": "full-cloud-experience",
+          "kind": "claims",
+          "claims": [
+            "cl-iac"
+          ],
+          "heading": "Different Tools, Shared Infrastructure Principles"
+        },
+        {
+          "id": "full-plan-diagram",
+          "kind": "diagram",
+          "heading": "Guarded Infrastructure Change",
+          "caption": "Actual plan-guard approach from the public governance repository: validate the saved plan then apply that same plan if in scope.",
+          "source": "flowchart TD\n  A[Proposed repository definition] --> B[Saved OpenTofu plan]\n  B --> C{Plan within allowed scope}\n  C -->|Yes| D[Apply checked plan]\n  C -->|No| E[Stop and report]"
+        },
+        {
+          "id": "full-transfer",
+          "kind": "text",
+          "paragraphs": [
+            "I would not ask you to move AWS/GCP or Terraform infrastructure to my preferred tools. CloudFormation, ARM and Terraform-compatible OpenTofu give me transferable experience with resource dependencies, reusable variables and modules, lifecycle, reproducibility, review and drift. I would learn the existing conventions and extend them. I would pair on your Terraform and Kubernetes baselines and qualify changes with the same standards I expect for application code."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-reliability",
+      "title": "Reliability, Security and Release Judgment",
+      "blocks": [
+        {
+          "id": "full-reliability-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-reliability",
+            "cl-security"
+          ],
+          "heading": "Operational Safety by Design"
+        },
+        {
+          "id": "full-recovery-diagram",
+          "kind": "diagram",
+          "heading": "Health-Driven Recovery",
+          "caption": "DockerWatchDog behavior illustrated at a high level. This is not a claim of rollback or an externally measured SLO.",
+          "source": "flowchart TD\n  A[Unhealthy container event] --> B{Recovery already in progress}\n  B -->|Yes| C[Skip duplicate]\n  B -->|No| D[Restart container]\n  D --> E[Wait for healthy state]\n  E --> F[Restart configured dependents]"
+        },
+        {
+          "id": "full-reliability-practice",
+          "kind": "text",
+          "paragraphs": [
+            "The operational discussion I would want to have is what failure users actually notice, what signals are useful, and which actions are safe to automate. A service-level target and its error budget should guide an operational decision, rather than become a dashboard nobody reads. I have real monitoring and operational experience; I am not presenting unverified error-budget ownership as a credential."
+          ],
+          "heading": "Make Incidents and Reliability Decisions Concrete"
+        },
+        {
+          "id": "full-cost",
+          "kind": "claims",
+          "claims": [
+            "cl-cost"
+          ],
+          "heading": "Capacity and Cost"
+        }
+      ]
+    },
+    {
+      "id": "full-leadership",
+      "title": "Technical Leadership Without Direct Reports",
+      "blocks": [
+        {
+          "id": "full-lead-claims",
+          "kind": "claims",
+          "claims": [
+            "cl-coaching",
+            "cl-software",
+            "cl-docs"
+          ],
+          "heading": "How I Work With Other Engineers"
+        },
+        {
+          "id": "full-method",
+          "kind": "list",
+          "items": [
+            "Start with developer and client problems, not a proposed tool or architecture.",
+            "Write down the shared invariant, define what stays product-specific, and build a useful first path with the teams.",
+            "Pair on adoption, use repeatable tests and give developers the context needed to operate the system.",
+            "Use observable results and actual team feedback to decide whether to extend or simplify the platform."
+          ],
+          "heading": "A Practical Collaboration Model"
+        },
+        {
+          "id": "full-why-ic",
+          "kind": "text",
+          "paragraphs": [
+            "I have managed teams in the past, but I want my work to be judged on what we make easier, more reliable and maintainable together. The hands-on scope, written decisions and client discovery in this role are a good match for that preference."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "full-fit",
+      "title": "Requirement-to-Evidence Map",
+      "blocks": [
+        {
+          "id": "full-fit-intro",
+          "kind": "text",
+          "paragraphs": [
+            "I have mapped the published responsibilities, required qualifications, preferences and hands-on operating context to the strongest relevant evidence. A direct match is distinct from a transferable technique or an unconfirmed product-specific requirement. No numerical applicant score."
+          ]
+        },
+        {
+          "id": "full-role-req",
+          "kind": "requirements",
+          "requirements": [
+            "r-roadmap",
+            "r-modules",
+            "r-observability",
+            "r-adoption",
+            "r-incidents",
+            "r-cto"
+          ],
+          "heading": "Platform Responsibilities"
+        },
+        {
+          "id": "full-must-req",
+          "kind": "requirements",
+          "requirements": [
+            "r-experience",
+            "r-terraform",
+            "r-golden",
+            "r-coding",
+            "r-slo",
+            "r-rfc"
+          ],
+          "heading": "Required Qualifications"
+        },
+        {
+          "id": "full-pref-req",
+          "kind": "requirements",
+          "requirements": [
+            "r-compliance",
+            "r-cost",
+            "r-opensource",
+            "r-consultancy",
+            "r-ic"
+          ],
+          "heading": "Preferred Qualifications and Operating Context"
+        }
+      ]
+    },
+    {
+      "id": "full-conclusion",
+      "title": "What We Could Work On Together",
+      "blocks": [
+        {
+          "id": "full-close",
+          "kind": "text",
+          "paragraphs": [
+            "Your delivery squads deserve infrastructure that is reliable enough to trust and straightforward enough to use. I would bring the commercial experience of building reusable delivery patterns with other teams, the software engineering depth to implement the tools, and a working portfolio of declarative governance, runners, reusable CI and acceptance tooling. I would bring the same willingness to understand the problem before suggesting a solution.",
+            "I would like to discuss your current delivery bottlenecks, infrastructure conventions and how you measure the usefulness of the platform. That is a more useful conversation than a list of products I have touched."
+          ]
+        }
+      ]
+    }
+  ],
+  "views": {
+    "overview": {
+      "readingTime": "30 seconds",
+      "sections": [
+        {
+          "id": "overview-main",
+          "title": "Build the Platform Engineers Want to Use",
+          "blocks": [
+            {
+              "id": "overview-intro",
+              "kind": "text",
+              "paragraphs": [
+                "Idealdevs wants one reusable delivery platform across twelve squads, not another layer of process. I have built that kind of platform with other engineers."
+              ]
+            },
+            {
+              "id": "overview-proof",
+              "kind": "claims",
+              "claims": [
+                "cl-derivco",
+                "cl-build",
+                "cl-iac",
+                "cl-coaching"
+              ],
+              "heading": "Relevant Proof"
+            },
+            {
+              "id": "overview-close",
+              "kind": "text",
+              "paragraphs": [
+                "I am a hands-on architect and software engineer. I want to make the safe, repeatable way to deliver software the easiest one. The Evidence and Full Dossier explain the implementation, scope and exact experience boundaries."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "evidence": {
+      "readingTime": "5–7 minutes",
+      "blocks": [
+        "full-intro",
+        "full-key-metrics",
+        "full-derivco",
+        "full-derivco-diagram",
+        "full-derivco-detail",
+        "full-golden-claims",
+        "full-platform-diagram",
+        "full-build-types",
+        "full-platform-table",
+        "full-cloud-experience",
+        "full-plan-diagram",
+        "full-reliability-claims",
+        "full-reliability-practice",
+        "full-lead-claims",
+        "full-close"
+      ]
+    },
+    "full": {
+      "readingTime": "Self-paced"
+    }
+  }
+}
