@@ -406,7 +406,8 @@
               "Starter Project",
               "Learning",
               "SQL Server",
-              "Database"
+              "Database",
+              "SQL"
             ]
           },
           {
@@ -477,7 +478,8 @@
               "Docker",
               "TeamCity",
               "Zabbix",
-              "Salesforce"
+              "Salesforce",
+              "SQL"
             ]
           },
           {
@@ -523,7 +525,8 @@
               "TypeScript",
               "PostgreSQL",
               "PWA",
-              "Docker"
+              "Docker",
+              "SQL"
             ]
           }
         ]
@@ -824,7 +827,8 @@
               "Database",
               "Versioning",
               "Open Source",
-              "Migration"
+              "Migration",
+              "SQL"
             ]
           },
           {
@@ -874,7 +878,8 @@
               "TypeScript",
               "Dependency Graph",
               "Authentication",
-              "Portfolio Management"
+              "Portfolio Management",
+              "SQL"
             ]
           }
         ]
@@ -1212,7 +1217,8 @@
               "Git",
               "CLI",
               "AI Agents",
-              "Provenance"
+              "Provenance",
+              "SQL"
             ]
           },
           {
@@ -1490,7 +1496,8 @@
               "Signed Evidence",
               "Offline Verification",
               "Security",
-              ".NET"
+              ".NET",
+              "SQL"
             ]
           }
         ]
