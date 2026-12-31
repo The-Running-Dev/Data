@@ -5649,7 +5649,7 @@
      "kind": "text",
      "heading": "Additional Product Examples",
      "paragraphs": [
-      "[SubZeroDev.DiscordBot](https://github.com/The-Running-Dev/SubZeroDev.DiscordBot) implements its initial channel-maintenance slice with explicit confirmation, permission rechecks, rate-limit and interrupted-state tests. Its PR reports 43 passing tests and a partial real-server acceptance run stopped before completion; no release or completed live clear is claimed. [Life in the Fast Lane](https://game-of-life.subzerodev.com/) is a redesigned public presentation and shared documentation deployment for an existing simulation design, explicitly in development, not a completed playable game."
+      "[SubZeroDev.DiscordBot](https://github.com/The-Running-Dev/SubZeroDev.DiscordBot) implements its initial channel-maintenance slice with explicit confirmation, permission rechecks, rate-limit and interrupted-state tests. Its PR reports 43 passing tests and a partial real-server acceptance run stopped before completion; no release or completed live clear is claimed. [Goose in the Bus Lane](https://goose-in-the-bus-lane.subzerodev.com/) is a redesigned public presentation and shared documentation deployment for an existing simulation design, explicitly in development, not a completed playable game."
      ]
     }
    ]
